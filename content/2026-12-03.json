@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-03",
+  "label": "2026년 12월 3일 (목)",
+  "issue": 66,
+  "generatedAt": "2026-12-02T23:00:44.600Z",
+  "headline": "정년 연장 법제화 가시화와 IT 업계의 AI 인재 확보 경쟁 심화",
+  "lede": "여당과 야당이 정년 연장 법안을 본격적으로 추진하며 노동 시장의 구조적 변화가 예고되고 있습니다. 한편, IT 업계는 AI 기술 도입을 위한 실무 인재 확보와 조직 내 AI 역량 강화에 집중하고 있습니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "[속보]\"1968년생 61세, 1973년생 65세까지 근무\"…與, '2037년 정년 65세' 로드맵 제시",
+          "source": "KBC광주방송",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JTU0zZ2xQLXFKMzF3SnZRRFNCNE04dUd5bktmU2V2WUR1TUFobjg1Y0VYU3pjQlhnMF9ENkdmakZYLVNiN1JKMDVpRUpSTWxQQmdJaVlRYm1YcWh6SDlIWA?oc=5",
+          "publishedAt": "2026-12-02T08:35:43.000Z",
+          "category": "law",
+          "summary": "여당이 2037년까지 정년을 65세로 연장하는 로드맵을 제시하며 관련 법안 발의를 추진하고 있습니다. 노사 간 합의가 불발된 상황에서 정치권이 입법을 주도하고 있어 향후 임금 체계 개편과 채용 시장에 큰 변화가 예상됩니다.",
+          "impact": "정년 연장에 따른 인건비 부담 증가와 세대 간 고용 갈등 가능성을 고려하여 중장기적인 임금 체계 및 인력 운영 전략을 재검토해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "직원 400명 심야 소집한 DL 회장…직장 내 괴롭힘 판단 쟁점은",
+          "source": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04TWphTkZyNEJJNDdiSFhKYlRBOW56WjBEOXhlaXdlZlRSbmNNd24zR3NWOXQ0cFpWX1VxYVRVbUVzY2JHWUphMGxmSUlRdEt4ZllYRENyUXc0QjkxWEs0c1N6bw?oc=5",
+          "publishedAt": "2026-12-02T21:00:00.000Z",
+          "category": "case",
+          "summary": "DL그룹 회장의 심야 직원 소집이 직장 내 괴롭힘 논란으로 번지며 경찰 수사가 착수되었습니다. 조직 내 상명하복식 문화와 경영진의 리더십 방식이 법적 리스크로 이어질 수 있음을 보여주는 사례입니다.",
+          "impact": "조직 내 괴롭힘 예방 가이드라인을 점검하고, 수평적이고 건강한 조직 문화를 조성하기 위한 리더십 교육을 강화해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "경제6단체 \"일률적 법정 정년연장, 채용 위축\"",
+          "source": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UbHh1bVRaTEgxRExIbzVVandpVUNPaVZpTDE1U1FlRjFlbjNTUlhtREp0dXRYY1VtVEd0NDJWQ0ZKUWN3THZxRTVMZURFNU8xYWF2LW1BcklmLVBNNDFWZmlSME1CeEU?oc=5",
+          "publishedAt": "2026-12-02T20:58:00.000Z",
+          "category": "market",
+          "summary": "경제6단체가 일률적인 법정 정년 연장이 기업의 신규 채용을 위축시킬 것이라며 입법 중단을 촉구했습니다. 이들은 정년 연장 대신 임금 체계 개편과 재고용 방식을 대안으로 제시하고 있습니다.",
+          "impact": "정년 연장 논의가 채용 시장의 경직성으로 이어질 수 있으므로, 우수 인재 확보를 위한 유연한 보상 및 채용 브랜딩 전략이 필요합니다."
+        },
+        {
+          "title": "게임업계 종사자 63.6% “주 52시간제 유연화에 긍정적”",
+          "source": "국민일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHMXgtYWlCUXFWbmJGaXBveUdiOWdnV3ZmVWxPVFNKUjVpcHJUeWpWRFg1WjBDb290bTR2MDBTTXNvSHdmNVpWV041OWxHNFpzZEwzamY0dDI?oc=5",
+          "publishedAt": "2026-12-02T07:12:07.000Z",
+          "category": "market",
+          "summary": "게임업계 종사자 63.6%가 주 52시간제 유연화에 긍정적인 반응을 보였습니다. IT 업계 특성상 프로젝트 단위의 업무 몰입이 필요한 만큼, 유연근무제에 대한 구성원들의 요구가 높음을 시사합니다.",
+          "impact": "유연근무제 도입 및 운영 시 구성원의 만족도와 업무 효율성을 동시에 고려한 제도 설계가 필요합니다."
+        },
+        {
+          "title": "AI 인재 확보 나선 크래프톤…‘AI 펠로우십’ 5기 모집",
+          "source": "디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyMTRxMFhsaEVzLV93aTZGYlJUS0NFVU9mdVg0M0hmSENvRU5WbXhCYk1uVEd2UjBsZUd6ZXo2Rk0xY1hwNkVaOF8wOWw5dVRlbVRpRXhWczVLV3dFVWExTklLTXI?oc=5",
+          "publishedAt": "2026-12-02T08:58:21.000Z",
+          "category": "market",
+          "summary": "크래프톤이 AI 인재 확보를 위해 'AI 펠로우십' 5기를 모집하며 미래 기술 인력 양성에 나섰습니다. IT 기업들이 자체적인 인재 육성 프로그램을 통해 핵심 역량을 내재화하려는 움직임이 활발합니다.",
+          "impact": "AI 기술 도입이 가속화됨에 따라 우리 회사도 실무 인재 확보를 위한 인턴십이나 산학 협력 등 채용 파이프라인을 다각화해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "\"제조업 AX 전환 문제해결형 실무 인재 확보해야\"",
+          "source": "울산신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6b0pzZDNub1owM08tTHB0SkRfZU4tUjdRMFU0NjVQRlJwWS1NWExVX3loeTMwTGpRRmZpN2hMVUNWQW9mZGx6SFg5NTJZdF85ZXZuUk1vRG85SDNWVWJmcUM0Y19HMXQtZ19MZmVR0gFyQVVfeXFMUG8yNUxiZktzcGZyZWQ3N1JPV3JWZVFuZGhyZ0pjNEJ6TE9odW1iajNrVXpZbG5MS1RrQVZrN01ORHl0LU81S3RYTzZLTFlQZ2RSQWJDeVBvajAxVHk0RlZWY29wX3dxNFgzXy03QTNLWUZB?oc=5",
+          "publishedAt": "2026-12-02T11:14:00.000Z",
+          "category": "trend",
+          "summary": "제조업을 중심으로 AI 전환(AX)이 가속화되면서 문제 해결형 실무 인재 확보가 기업의 핵심 과제로 떠올랐습니다. 단순 숙련 인력을 넘어 AI 기술을 현업에 적용할 수 있는 융합형 인재의 중요성이 커지고 있습니다.",
+          "impact": "전사적 AI 활용 역량을 높이기 위해 기존 인력의 재교육(Reskilling)과 AI 활용 능력을 갖춘 인재 채용을 병행해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "\"AI 광고로 영업익 확대·고객 기반 확대…매드업, 목표가 유지\" [클릭 e종목]",
+          "source": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLZXVqZEVRd0VTdjFyZzN6bG1yMGMtMm5KSEpCNE1zVGFFeUR6TnZyVHFHNFQ0NnpydTVVSVl4dm1oU2o5QjQxcUJHYl9oZ0NTdFZ0QUFhdXRqUHE0Y3VOUQ?oc=5",
+          "publishedAt": "2026-12-02T22:05:00.000Z",
+          "category": "industry",
+          "summary": "매드업이 AI 광고 솔루션을 통해 영업이익과 고객 기반을 확대하며 목표가를 유지했습니다. AI 기술이 마케팅 성과에 직접적인 영향을 미치는 사례가 늘고 있습니다.",
+          "impact": "AI 기반 마케팅 솔루션의 성장이 가속화됨에 따라, 관련 기술을 다룰 수 있는 엔지니어 및 데이터 분석가 채용 경쟁이 더욱 심화될 것으로 보입니다."
+        },
+        {
+          "title": "르몽, 외식 점주용 AI 직원 '마몽' 출시",
+          "source": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekVWRXNsM1FZeUMzOUpkTmIwRXVGV1pTaTl1QmpCdDRuZW9iMzlpSFIzbVpaeDV0QUtZR0xEZmRRakhENlFKN1ZrNV9MVW1HYjFESDZqbU50YTQxdHhSUlo5VlBvVkJYZ1d2bjRBOU4zck1VN21STEdvOVlkS1hveg?oc=5",
+          "publishedAt": "2026-12-02T14:44:08.000Z",
+          "category": "industry",
+          "summary": "르몽이 외식 점주를 위한 AI 직원 '마몽'을 출시했습니다. 리뷰 답글 작성, 홍보 영상 제작 등 반복적인 마케팅 업무를 AI가 대체하는 서비스가 확산되고 있습니다.",
+          "impact": "SaaS 시장에서 AI 에이전트 서비스가 보편화됨에 따라, 우리 제품의 차별화된 AI 기능 고도화와 사용자 경험 개선이 시급합니다."
+        },
+        {
+          "title": "서강대MOT-LG CNS, AI 시대 미래 인재 양성 협력",
+          "source": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHWXhEb3NzZkxwOXc3UURZZkRXY2lyMjdGRVp2WURDYm44SnN3RklHNmRDcndjZTRsSzBXdngxS3p3bFNmbnpfQ3B3Yl9yUQ?oc=5",
+          "publishedAt": "2026-12-02T13:42:08.000Z",
+          "category": "industry",
+          "summary": "서강대MOT와 LG CNS가 AI 시대 미래 인재 양성을 위한 협력을 강화했습니다. 기업과 대학 간의 산학 협력이 AI 실무 인재 공급의 주요 통로가 되고 있습니다.",
+          "impact": "산업계의 AI 인재 수요가 급증하고 있으므로, 우수 인재 선점을 위한 산학 연계 프로그램 참여를 검토할 필요가 있습니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "인사기획",
+      "note": "정년 연장 논의에 대비하여 중장기적인 인력 운영 계획과 임금 체계 개편 방향을 선제적으로 수립해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "AI 실무 인재 확보 경쟁이 심화됨에 따라 산학 협력 및 자체 육성 프로그램을 통해 채용 파이프라인을 강화해야 합니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "전사적 AI 전환을 위해 구성원들의 AI 활용 역량을 높이는 재교육 프로그램을 도입해야 합니다."
+    },
+    {
+      "part": "노무",
+      "note": "직장 내 괴롭힘 예방을 위한 리더십 가이드라인을 재정비하고, 유연근무제 운영 시 법적 리스크를 점검해야 합니다."
+    }
+  ]
+}
