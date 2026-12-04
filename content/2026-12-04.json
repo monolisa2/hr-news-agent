@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-04",
+  "label": "2026년 12월 4일 (금)",
+  "issue": 67,
+  "generatedAt": "2026-12-04T01:05:05.924Z",
+  "headline": "정년연장·휴게시간 법 개정과 AI 전환 속 HR 대응 방안",
+  "lede": "12월 10일 시행되는 4시간 근무 시 휴게시간 없이 조기 퇴근할 수 있는 제도 개편과 정년 65세 단계적 연장 법안 발의 등 인사·노무 법제 이슈가 부각되었습니다. 또한 AI 확산에 따른 마케팅 직군 채용 시장의 변화와 딥페이크·오너 리스크에 따른 조직문화 관리, 경쟁 SaaS 업계의 AI 투자 동향을 종합적으로 점검합니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "반차 쓰고 4시간 일한 날 바로 퇴근…12월 10일부터 가능",
+          "source": "제민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zQmQ1enVJRVlDOUVWby1BVl9vaGlOdC04aDhTUDNWcUo3STVKaWlJOFpkR2lZM0gybW51UEZmaHZkQUJtNXhjQWpXVjlkdm9KcDJPX3NHSlI0VmdyZE5hQlMtaFMzUQ?oc=5",
+          "publishedAt": "2026-12-03T11:26:04.000Z",
+          "category": "law",
+          "summary": "오는 12월 10일부터 반차를 쓰거나 4시간 동안 근무한 날에 휴게시간을 거치지 않고 바로 퇴근할 수 있는 휴게시간 선택권이 부여됩니다. 기존에는 4시간 근무 시 30분 이상의 휴게시간을 의무적으로 부여해야 해서 조기 퇴근에 불편함이 있었습니다. 이번 제도 개선으로 4시간 일한 근로자가 스스로 원할 경우 즉시 퇴근을 선택할 수 있게 됩니다.",
+          "impact": "유연근무제 및 반차 제도 운용 시 근로자가 4시간 근무 후 즉시 퇴근할 수 있도록 취업규칙과 근태관리 시스템 기준을 사전 정비해야 합니다."
+        },
+        {
+          "title": "與특위, ‘2037년 정년 65세’ 단계적 연장 법안 발의…합의 불발에 입법 돌입",
+          "source": "경기일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54MXY5WnBzZXNXbU5jWU83QmlGT1J6R084N2F0TThMWm13T2xOYnJPbE1VRDQ5T2JCWjZ5U240Z0lRUVVhcFFiLWIwaTRuR0I4YkJUaU8xanZId1U?oc=5",
+          "publishedAt": "2026-12-03T22:39:35.000Z",
+          "category": "law",
+          "summary": "국회 여당 특위가 노사 간 합의 불발에 따라 2037년까지 법정 정년을 65세로 단계적 연장하는 법안을 발의하며 본격적인 입법 절차에 들어갔습니다. 이번 법안은 연령별 단계적 정년 연장 일정과 기업 인건비 부담 완화 방안 등을 포함하고 있습니다. 다만 정년 연장에 따른 청년 고용 위축 우려와 임금체계 개편 강제성 여부를 둘러싸고 논란이 이어지고 있습니다.",
+          "impact": "정년연장 입법 추진 경과에 맞춰 중장기 인력 구조 분석과 임금피크제 또는 직무급제 도입 등 임금체계 개편 방향을 선제적으로 검토해야 합니다."
+        },
+        {
+          "title": "내년 노동부 예산 39.1조 확정…청년 일자리·산재 예방 지원 확대",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JZ09sYjhtZ0hleW05VWNoSm4xZ0pXbjBGVFhoRk1weURGVy1sVUZNeE1IbGMwVWd1NkZvYi1GNE90SnFyU0VCS0dHRHpfSDVQRGstdmY0MGxDb21DUHBDTDNLdmpEekZUb3dJ0gFwQVVfeXFMUEtDQWRqYjU0X0l6OHlEOGVwLXpQSTQzSTQ1ZnZwd0EyY1JMNUw4alhzMFJSVjJMWkZ0ZnNrYXZRR2JsU1JLVUNnSFVWYU9nQW9DTl9vdF82SldSdWI2WXZDLXFyalJNUXFVWGJvclMzdg?oc=5",
+          "publishedAt": "2026-12-03T17:06:35.000Z",
+          "category": "law",
+          "summary": "고용노동부의 2027년도 예산이 39.1조 원 규모로 최종 확정되었습니다. 확정된 예산은 청년 일자리 지원과 산재 예방 인프라 확충, 대체인력 지원 강화 등에 집중 편성되었습니다. 정부는 일자리 으뜸기업 지원 및 산재 예방을 위한 대책을 지속 추진할 계획입니다.",
+          "impact": "정부의 청년 채용 및 대체인력 지원금 활용 가능성을 살펴보고 사업장 내 안전보건 관리 체계를 다시 확인해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "DL이앤씨, 그룹 회장의 임직원 직접 지시 제한…조직문화 외부 진단",
+          "source": "인더스트리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxM1poM01sWm9KSUhaVDZnLUlsdFA5N083TG1lRDNRSW9UY2NKNDFaY250aHdYNXk4cUtiWU41WWNtalpsVVE4TDhTUnZJSVF2cHB6ei1OTHBCYTRETXhCdVA3THhSX1RpY1NPLXhONmtJZw?oc=5",
+          "publishedAt": "2026-12-03T02:11:43.000Z",
+          "category": "case",
+          "summary": "DL이앤씨가 오너의 심야 임직원 호출 등 직장 내 갑질 및 부당 지시 논란에 대응해 쇄신안을 내놓았습니다. 쇄신안에는 그룹 회장의 임직원에 대한 직접 지시를 제한하고 조직문화에 대한 외부 전문기관 진단을 실시하는 내용이 포함되었습니다. 그러나 노동조합 측은 경영진의 사과와 퇴진을 요구하며 반발을 지속하고 있습니다.",
+          "impact": "임원 및 리더층의 직권 남용 방지 가이드라인을 정비하고 내부 고충 처리 및 조직문화 진단 채널을 독립적으로 운영할 필요가 있습니다."
+        },
+        {
+          "title": "車부품사 에스엘 \"대규모 구조조정설 사실무근…'AI 조작' 담화문에 법적 대응\"",
+          "source": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hTTRJRGZCaTNHRFRkRWhwNWZlUlhHN2NnV2x5Zk9yNm1jTk9zeXdpOEpkMjNKb1JuMFNOYU5oTW5icWRxVEJTN25paWhXYUNMa0hldlVqQ0p4bzdnM2FsYdIBeEFVX3lxTE1DUFpnRnh2aEJqdHQ2a1JnbG5vZW5pUzBQN3NhRnFaRWktZU5PY2ZxSFNhclI3S1IyaF9uSzFzUUdQZC0zb0tlalh4OW03SVRGWDJBUkpHQXBhT0JyMVA1Z0xWWmc3eEJja1h2RW1sdXRBT2toZTduaw?oc=5",
+          "publishedAt": "2026-12-03T07:50:47.000Z",
+          "category": "case",
+          "summary": "자동차 부품 기업 에스엘이 최근 유포된 '대규모 구조조정 추진' 관련 대표이사 명의 담화문이 AI로 조작된 가짜 서한이라고 밝혔습니다. 사측은 해당 구조조정설이 전혀 사실무근이며 회사의 신용과 명예를 훼손했다고 강조했습니다. 에스엘 측은 유포자에 대해 수사기관 고소 등 강경한 법적 대응에 나설 예정입니다.",
+          "impact": "AI 딥페이크 기술을 악용한 허위 인사 정보 유출에 대비해 전사 공식 공지 채널의 보안을 강화하고 사내 팩트체크 소통 창구를 마련해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "'AI 일자리 쇼크' 확산하나 \"마케팅 고용 약세…청년층 위협\"",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oQTNWS2Q4QTFFSGljX2FjYmotV3hETVVHejdvUkFINGhpc0xZRUFoWHRLV1NGX3I4M1lGRnZRRGVVX3N1Nnk1XzNaTzhfdWRRY1RBWVRqT25JUm9xaVBkLUJBdV9heWRKaDg2bG9B0gFuQVVfeXFMTmhBM1ZLZDhBMUVIaWNfYWNiai1XeERNVUd6N29SQUg0aGlzTFlFQWhYdEtXU0ZfcjgzWUZGdlFEZVVfc3U2eTVfM1pPOF91ZFFjVEFZVGpPbklSb3FpUGQtQkF1X2F5ZEpoODZsb0E?oc=5",
+          "publishedAt": "2026-12-03T05:36:02.000Z",
+          "category": "market",
+          "summary": "생성형 AI 기술 확산으로 마케팅 관련 직군의 신규 채용 수요가 약세를 보이며 청년층 취업에 우려가 제기되고 있습니다. 기업들이 AI 툴을 적극 도입하면서 단순 마케팅 콘텐츠 제작 및 기획 업무의 자동화 비율이 높아졌기 때문입니다. 이에 따라 신입 직원에 대한 요구 역량이 AI 활용 및 고급 전략 기획 중심으로 재편되는 추세입니다.",
+          "impact": "마케팅 조직의 인력 구성을 재점검하고 신입 채용 시 단순 실무보다는 AI 활용 역량과 기획력을 평가하는 기준으로 개편할 필요가 있습니다."
+        },
+        {
+          "title": "벤처기업協, ‘2026 해외 SW 경력자 채용연계 성과공유회’ 개최",
+          "source": "아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Qa0VoOG9aa2h5a0w1RnRqZGhqSjR1Zk9nRFpObW1KVkhRRWlqYTNqY0N4M3psWDdDTEJScm1sTjNwM00xTjlYelQydUFNWXVOaUM1RkN0SFdSUHg3UFQyNWdWRlFYT09WS0p5d2hn?oc=5",
+          "publishedAt": "2026-12-03T23:19:12.000Z",
+          "category": "market",
+          "summary": "벤처기업협회가 국내 기업들의 개발자 부족 해소를 위한 '2026 해외 SW 경력자 채용연계 성과공유회'를 개최했습니다. 이 행사는 해외 유수 IT 경력 인재를 국내 벤처·스타트업과 연결해 채용 성과를 창출한 사례를 공유하는 자리입니다. 글로벌 원격 근무 및 해외 개발 인력 채용을 검토하는 기업들에게 실질적인 가이드라인을 제공했습니다.",
+          "impact": "국내 개발자 채용 난항에 대비해 해외 SW 경력직 채용 프로그램이나 원격 채용 채널 활용 가능성을 내부적으로 검토해볼 수 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "스펙보다 강력한 '키워드'와 'AI'의 만남…숨은 인재 찾아내는 소싱의 진화",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vaVFJRkZ2MHI5WkYyQ0ZDNlZsMWpVOV9YTURiQWVoNHUtMmt3cmZoNmlmNG5rSkVvc2FuMVBsbWVfWXlldFlwcVRwdzhBRjNvalUzNjZR?oc=5",
+          "publishedAt": "2026-12-03T23:30:03.000Z",
+          "category": "trend",
+          "summary": "채용 시장에서 기존의 단순 스펙 중심 평가를 넘어 AI 알고리즘과 키워드 분석을 활용해 숨은 인재를 찾아내는 소싱 기술이 진화하고 있습니다. 데이터 기반의 인재 검색 시스템은 구직자의 직무 데이터와 역량 키워드를 정밀하게 분석하여 기업 맞춤형 인재를 추천합니다. 이를 통해 인사담당자의 채용 소요 시간을 절감하고 적재적소 배치를 지원하고 있습니다.",
+          "impact": "채용 효율 향상을 위해 AI 인재 소싱 솔루션 도입 검토 및 직무별 적합 키워드 정의 작업을 추진할 필요가 있습니다."
+        },
+        {
+          "title": "HRology, 스카일리 ‘워크넛’ 도입…고객사 인사 문의 AI 대응",
+          "source": "위런치",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCVHYtRjZTRDNBR281bVBXZjNyS0tEZ1BSak5pNy1MbVZSbzVmNjdDRlJUQjBGN21NSDRtYWMtb3Z1QVdZb0VtTE15TndDam5kRUxJUnJCS3hTT3BJY0Z3SngzVkc?oc=5",
+          "publishedAt": "2026-12-03T01:51:03.000Z",
+          "category": "trend",
+          "summary": "HR 서비스 기업 HRology가 스카일리의 AI 솔루션 '워크넛'을 도입하여 고객사 인사 문의 자동 응대 시스템을 구축했습니다. AI 솔루션을 통해 수시로 발생하는 복잡한 인사·노무 질의에 실시간으로 대응할 수 있게 되었습니다. 이를 통해 HR 담당자의 반복 문의 처리 부담이 줄어들고 전략적 HR 업무에 집중할 수 있는 환경이 조성되었습니다.",
+          "impact": "사내 HR FAQ 및 복리후생·제도 문의 처리에 AI 챗봇 및 자동화 툴을 도입하여 인사팀의 실무 운영 부담을 줄이는 방안을 검토해볼 수 있습니다."
+        },
+        {
+          "title": "고용노동부, ‘직장내 괴롭힘 예방·대응 우수사례’ 공모",
+          "source": "중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ENUt2dklhQ05UWjBrZjkyZlloZGVKY0FULTZkcHdRa054U3pVVXV3TUxtM0ZwX3lfOWR1elZUNUZHSFp3ZDVDdDc0UnQ3SDVJTXVtZjB3?oc=5",
+          "publishedAt": "2026-12-03T09:50:00.000Z",
+          "category": "trend",
+          "summary": "고용노동부가 기업 내 건전한 조직문화를 조성하기 위해 '직장 내 괴롭힘 예방·대응 우수사례' 공모전을 개최합니다. 이번 공모는 기업들의 선제적 예방 조치와 효과적인 사건 처리 프로세스 구축 사례를 발굴하고 알리는 것을 목적으로 합니다. 수범 사례 공유를 통해 산업 현장의 전반적인 괴롭힘 예방 체계 정착을 유도할 방침입니다.",
+          "impact": "타사 괴롭힘 예방 및 처리 모범 사례를 참고하여 사내 괴롭힘 예방 교육과 고충 처리 절차의 실효성을 사전 점검할 필요가 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "챗GPT가 기업 업무까지 처리한다…세일즈포스·오픈AI, ‘챗GPT포스’ 공개",
+          "source": "테크42",
+          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNY2s4NzBLdXhhdXBWdkYtb1lVWV95ZGNWM2hsWGxBc3Q5MmVJR1NLOTNVdjRGUjE4c3hYVEV5bHBBNS14WUw5dlJtdUR0RkI4b2NQSHFhTkI1MFkzUzV6WnFvbEZvbUdGZnh6a2JIRFlHR0FEUC1PN3JCSnFULTRYUWg3NXlSR296SkY5TGRIZl82cFp3dmlWejU5cUI1bS1pcnhJNzlEQnZVMENMRFFMR3habEFfcTVBLVVjLWp4TmljcDNmQ2M5Rk9xeUZvMDdCTjFnckFiWUJBQUZJNGQ2eDAxVHZmMXQ4RTU5UlNyWVBTR0pVaU81cHZQTEpIczRuenlUWjhXVnpVTnRkTEJRVlR1Ni1lVVJ2a0wyT2tFWmdzVzJ2dWV4a01PVDgwWHlocmhJM3hn?oc=5",
+          "publishedAt": "2026-12-04T00:45:48.000Z",
+          "category": "industry",
+          "summary": "세일즈포스와 오픈AI가 협력하여 기업 업무를 직접 자동 처리하는 솔루션인 '챗GPT포스'를 전격 공개했습니다. 이 솔루션은 고객관계관리(CRM) 및 영업, 마케팅 업무에 생성형 AI 에이전트를 내장해 자동화 효율을 극대화합니다. 기업용 SaaS 시장에서 AI 연동을 통한 업무 자동화 경쟁이 한층 심화될 것으로 보입니다.",
+          "impact": "경쟁 SaaS 제품의 AI 에이전트 기능 확장에 대응해 사내 AI 엔지니어 영입 경쟁 심화가 예상되므로 관련 핵심 인재 리텐션 방안을 준비해야 합니다."
+        },
+        {
+          "title": "채널코퍼레이션, 300억 원 투자 유치∙∙∙마케팅·세일즈로 사업 영역 확대",
+          "source": "스타트업투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JYzVGak0wTjg5UGhXQzFYVXhNYUNMRXYxaHk0Ry1HSTNyc2J0aXR2SXBSOTRlUnhfLTFMajhuQnZBU2tvdmo2NjM2RWk4NVBLQzJDNVE5Q1RkQm0xeDN2ZlVfNVNpcjdfUEJMMg?oc=5",
+          "publishedAt": "2026-12-03T02:04:00.000Z",
+          "category": "industry",
+          "summary": "B2B 마케팅 및 세일즈 SaaS 기업 채널코퍼레이션이 300억 원 규모의 신규 투자를 성공적으로 유치했습니다. 채널코퍼레이션은 확보한 자금을 바탕으로 기존 고객 상담 툴을 넘어 마케팅 및 세일즈 영역 전반으로 사업을 적극 확장할 계획입니다. 마케팅 SaaS 시장 내 경쟁 구도 변화가 가속화되고 있습니다.",
+          "impact": "동종 SaaS 업계의 투자 유치 및 사업 확장에 따라 마케팅·개발 인력 스카우트 시도가 늘어날 수 있으므로 내부 핵심 인재 동향을 주시해야 합니다."
+        },
+        {
+          "title": "“AI 콘텐츠 넘칠수록 ‘원본성’이 경쟁력” 인크로스, 2027 디지털 마케팅 트렌드 발표",
+          "source": "매드타임스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xTE1BSXJHMGF1YU9oTjRpQ09MREZaXzJ4cVBmazBzOEtSZkU4R2pUZTBNM2t2RWxJQzktaFNRbDgxa2hiNmNLMkNrSmhtU3kxdGdqWlF3NnU5SExBNE40U3BxXzJodlVOWVJnMQ?oc=5",
+          "publishedAt": "2026-12-04T00:01:40.000Z",
+          "category": "industry",
+          "summary": "인크로스가 발표한 2027 디지털 마케팅 트렌드에 따르면 AI 생성 콘텐츠가 보편화될수록 인공지능이 대체할 수 없는 '원본성'과 인간의 창의성이 브랜드 경쟁력의 핵심으로 떠오르고 있습니다. 마케팅 현장에서는 단순 생성형 AI 활용을 넘어 크리에이터와의 협업 및 고유한 브랜드 스토리텔링이 중요해지고 있습니다. 이에 따라 디지털 마케팅의 주된 가치와 인재 역량도 변모할 전망입니다.",
+          "impact": "마케팅 직군 채용 및 평가 시 단순 AI 활용력을 넘어 독창적인 스토리텔링과 브랜드 기획 역량을 검증하는 기준을 정립해야 합니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "노무",
+      "note": "12월 10일부터 4시간 근무 시 휴게시간 없이 조기 퇴근이 가능해지므로 반차 사용 및 단시간 근로 시의 근로시간 관리 규정과 근태 시스템을 재점검해야 합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "2037년 정년 65세 단계적 연장 법안 발의에 대비하여 향후 중장기 인건비 부담 완화를 위한 임금피크제 및 직무급제 전환 등 보상 체계 개편 방향을 검토해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "AI 확산에 따른 마케팅 직군 수요 변화에 맞춰 채용 평가 기준을 개편하고, 해외 SW 경력 인재 유입 및 AI 인재 소싱 솔루션을 적극 활용할 필요가 있습니다."
+    },
+    {
+      "part": "인사기획",
+      "note": "딥페이크를 악용한 가짜 구조조정 서한 유포나 오너 리스크 등 조직 혼란 요인에 대응하기 위해 사내 소통 채널의 보안을 강화하고 독립적인 고충 처리 체계를 구축해야 합니다."
+    }
+  ]
+}
