@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-09",
+  "label": "2026년 12월 9일 (수)",
+  "issue": 70,
+  "generatedAt": "2026-12-09T01:03:24.568Z",
+  "headline": "징계위 변호사 동석 이슈와 경력직 연봉 상승 속 IT HR 노무·보상 체계 점검",
+  "lede": "사기업 징계 절차 내 변호사 동석권과 육아휴직 대체인력 해고 판례 등 노무 리스크 관리가 주요 현안으로 떠올랐습니다. IT 업계의 경력 개발자 선호 심화와 노조의 성과급 공개 요구 등 보상 환경 변화에 대응하는 제도 정비가 요구됩니다. 또한 사내 AI 비서 활용 확산에 따른 개인정보 및 민감 데이터 보안 가이드라인 마련이 필요합니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "금요일 밤 10시 집단 소집은 직장 내 괴롭힘?…입법 보완 시급",
+          "source": "법치뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnMWVQSlZ3MHh1dktPU3dSNmcwODU5M2FFRk5UYXFiWl8tVGpWRnktRkk2TE1xU3lVUlFhRVl5MmZ4cWM5Z0lfUHIxX1h5elNQdFJ6VGhsSl9kZVRKVC1HWXpyQWhRQUU50gFoQVVfeXFMUGcxZVBKVncweHV2S09Td1I2ZzA4NTkzYUVGTlRhcWJaXy1UalZGeS1GSTZMTXFTeVVSUWFFWXkyZnhxYzlnSV9QcjFfWHl6U1B0UnpUaGxKX2RlVEpULUdZenJBaFFBRTk?oc=5",
+          "publishedAt": "2026-12-08T11:42:16.000Z",
+          "category": "law",
+          "summary": "금요일 야간 소집 등 업무 시간 외 집단 소집 행위가 직장 내 괴롭힘에 해당하는지를 두고 입법적 보완 필요성이 제기되었습니다. 퇴근 후 업무 지시나 야간 소집에 대한 명확한 법적 판단 기준이 부재해 현장의 혼란이 이어지고 있습니다. 직장 내 괴롭힘의 인정 범위를 구체화해야 한다는 의견이 지속되고 있습니다.",
+          "impact": "업무 시간 외 연락 및 긴급 소집에 대한 사내 가이드라인을 제정하여 괴롭힘 발생 리스크를 선제 차단해야 합니다."
+        },
+        {
+          "title": "‘직무중심 임금체계’ 시민제안 노사정에 전달",
+          "source": "매일노동뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CODhyclJsWEFkTG42cWZ5VXhEa3cyNW56U0VxWUgtaXRxMmxIak9uMktXcXg4bXVoQnZDMlR2R3VkeW5sWG1sVVdZSjJ1T0pYbTBzV2RjZW5BVG16T2JjQV9xb1JRZkw3SDJpQnl5U1U?oc=5",
+          "publishedAt": "2026-12-08T21:30:03.000Z",
+          "category": "law",
+          "summary": "정년연장 추진과 연계하여 직무중심 임금체계 전환 및 직종별 최저임금 적용 등을 담은 시민 제안이 노사정 기구에 전달되었습니다. 청년과 장년이 상생할 수 있는 일자리 구조를 만들기 위한 논의가 이어지고 있습니다. 연공서열형 임금 구조를 직무와 성과 중심으로 개편해야 한다는 목소리가 커지고 있습니다.",
+          "impact": "향후 임금체계 개편 법제화 가능성에 대비해 사내 직무 평가 및 직무급제 도입 타당성을 선제적으로 검토해야 합니다."
+        },
+        {
+          "title": "삼성카드, 창사 38년 만에 첫 노조 설립…삼성 금융계열사 4곳 모두 결성",
+          "source": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WaERaT2piWHRmNGtldVh6QlpDTzg3R0tMWU5icmNXMktjcDR4MkNmZk05R1pUYXlLN2tpMDNUQ0pUODdjcndJbk5hX1hpdk1CWV82SjN3ZnFkZw?oc=5",
+          "publishedAt": "2026-12-09T00:22:59.000Z",
+          "category": "law",
+          "summary": "삼성카드가 창사 38년 만에 첫 노동조합을 설립하면서 삼성 그룹 내 금융계열사 4곳 모두 노조가 출범했습니다. 노조 측은 성과급 산정 기준 공개와 임금피크제 개편 등을 핵심 교섭 안건으로 제시하고 있습니다. 카드사 노조 출범을 계기로 평가 및 보상 기준의 투명성 요구가 거세질 전망입니다.",
+          "impact": "성과급 지급 기준 및 성과 평가 체계의 객관성과 투명성을 높여 임직원 신뢰를 확보할 필요가 있습니다."
+        },
+        {
+          "title": "[철강 노무 이야기] 4시간 근무, 휴게시간 선택 가능해진다",
+          "source": "페로타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yYUM1NkFZd1BwN3ExSFh2N09nQXhseXdKN1pXbnI1ZS0zXzdzd3F3LWt2eEN3YWZOb2VfX0dOMWg4akZzSllBSlVwWVZzN0M5U1IzS3BGZkZ2NTBKaE12ZUJleGRTUW9RampZbg?oc=5",
+          "publishedAt": "2026-12-08T18:00:00.000Z",
+          "category": "law",
+          "summary": "4시간 근무 시 근로자가 휴게시간을 유연하게 선택하여 사용할 수 있도록 노무 관련 규정이 개선되었습니다. 단시간 근로자의 휴게시간 배치에 대한 자율성과 편의성을 높이기 위한 조치입니다. 이를 통해 기업 현장의 유연한 근로시간 관리 운영이 가능해질 것으로 기대됩니다.",
+          "impact": "단시간 근로자 및 유연근무 적용 직원의 휴게시간 선택 규정을 사내 취업규칙에 적극 반영할 필요가 있습니다."
+        },
+        {
+          "title": "[사설] 주 52시간 특례 전에 유연근로제 간소화부터",
+          "source": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55RVFubHRhWkRnZTBYb0piSnBnVk5aV2pRdy1HUkpvTTJGdm9nQkFyUV94bndlNmgwX3FfcU9GYlZSMzNMX3pxZE8zeE9pSHRVNlZNcmRFV2lJelRkSmVKOFhxclpkVHJuNmEyM2VQc18tOXPSAXNBVV95cUxOeUVRbmx0YVpEZ2UwWG9KYkpwZ1ZOWldqUXctR1JKb00yRnZvZ0JBclFfeG53ZTZoMF9xX3FPRmJWUjMzTF96cWRPM3hPaUh0VTZWTXJkRVdpSXpUZEplSjhYcXJaZFRybjZhMjNlUHNfLTlz?oc=5",
+          "publishedAt": "2026-12-08T15:10:00.000Z",
+          "category": "law",
+          "summary": "주 52시간제 예외 적용 조치 이전에 유연근로시간제의 절차 간소화가 먼저 이뤄져야 한다는 제언이 나왔습니다. 복잡한 서류 절차와 까다로운 도입 요건이 유연근무제 정착을 막는 원인으로 지적되었습니다. 제도 운용의 편의성을 개선해 기업의 대응 능력을 높여야 한다는 내용입니다.",
+          "impact": "사내 선택적·탄력적 근로시간제 운영 현황을 점검하고 도입 절차의 간소화 방안을 검토해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "대법 전합, 사기업 징계 때도 변호사 동석 인정할까…공개변론서 공방",
+          "source": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05MWJGMWQxNW1ZcHc2MXVYXzJMWjlIeGFsRWdsRERhMG1wX05LNWU0bG9ua3FPaTROSW9PeHlFRVFWT2JQRlk5NGVVY0xEMFVwdHVqLXlOcnNOS1U2T3BtUDBmLUlBVnFQVGlhYXZqQldWTy1PQXQ5cNIBeEFVX3lxTE05MWJGMWQxNW1ZcHc2MXVYXzJMWjlIeGFsRWdsRERhMG1wX05LNWU0bG9ua3FPaTROSW9PeHlFRVFWT2JQRlk5NGVVY0xEMFVwdHVqLXlOcnNOS1U2T3BtUDBmLUlBVnFQVGlhYXZqQldWTy1PQXQ5cA?oc=5",
+          "publishedAt": "2026-12-08T09:26:05.000Z",
+          "category": "case",
+          "summary": "대법원 전원합의체가 사기업 징계 절차에서 피심의인의 변호사 동석 허용 여부를 다루는 공개변론을 진행했습니다. 감사 면담이나 징계위원회 개최 시 변호사의 조력을 받을 권리를 인정할지가 주요 쟁점입니다. 징계 절차의 방어권 보장 범위를 둘러싸고 법원과 노사 간의 시각차가 드러나고 있습니다.",
+          "impact": "사내 징계 규정 및 감찰·징계위원회 운영 시 변호사 동석 요구에 대비한 노무 절차 점검이 필요할 것으로 보입니다."
+        },
+        {
+          "title": "육아휴직자 조기복직에 대체인력 계약해지 ‘부당해고’ 판결이 던진 숙제",
+          "source": "데일리연합",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42SUVmVFBGUVM5Tm5hLUd1VG1wdThEWEZXcWhNdDhab0N3VXdXVjN1blFtLUo4dUd0cHJ1VmhMNWQtOThMcENVc0JnM25fN1FqTWNYc1NoeGU4Vk1nM2c?oc=5",
+          "publishedAt": "2026-12-08T11:20:03.000Z",
+          "category": "case",
+          "summary": "육아휴직 근로자가 예정보다 일찍 복직하면서 회사 측이 기존 대체인력과의 계약을 해지한 사건에 대해 법원이 부당해고 판결을 내렸습니다. 이번 판결은 조기 복직이 발생했을 때 대체인력의 계약 기간 관리와 해지 사유 설정에 주의가 필요함을 보여줍니다. 대체인력 활용 시 계약 조건 명시의 중요성이 재확인되었습니다.",
+          "impact": "육아휴직 대체인력 근로계약서 작성 시 조기 복직에 따른 계약 종료 조건 및 사전 통보 조항을 명확히 정비해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "美 개발자 채용, 신입 몫 14%로 축소…경력직 연봉은 26% 상승",
+          "source": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15S2tmb2pqUTMxeERKdVBGSXRTY0UxU3Ywb012Mzh5OEVielozekJyQkstVWhNdk9LdjZrNEE3ZmZJMVJseWh3Q0xjQWU4RzR1bEEzZG1pNNIBXEFVX3lxTE9Ha09FVjBKRmhPN1UzbTNqMWozVGpFQUdkRUxLUGEwZjlDWk1hclJJMWZja2g3Vm1ZZWpFeGp0Sy16T1NjZG90cWhBdDRqc21xSm1zb1luOGxLbVJu?oc=5",
+          "publishedAt": "2026-12-08T20:38:06.000Z",
+          "category": "market",
+          "summary": "미국 개발자 채용 시장에서 신입 개발자 비중은 14%로 축소된 반면 경력직 연봉은 26% 상승했습니다. AI 기술 도입 확대로 즉시 현장에 투입할 수 있는 숙련된 경력 개발자에 수요가 집중되고 있습니다. 신입 직원을 육성하기보다 경력직을 영입하려는 경향이 대세로 자리잡고 있습니다.",
+          "impact": "경력직 핵심 개발자의 이직 방지를 위해 보상 경쟁력을 점검하고 사내 인재 육성 체계를 강화해야 합니다."
+        },
+        {
+          "title": "숙련공은 떠나고 AI 인재는 못 구하고…中企 ‘이중 인력난’",
+          "source": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndmpON3hTMzNfX2FnSkRBOFdhMW1LV2l6MEpTWE1MZnVoaHNRb2pWaUFKVURhaGpjZTBKZTExLUlHU1U2cHh0STJKTFZwNTd0WTZHYjBZYWRnckl3Y1p1d3hkVlFMRlZpMU0zOW5pSDdkcWNfN0HSAWZBVV95cUxNdUZqN1BmWjdqTHMzdjFwd0dCVjA5VjdKWHVfSUluTTByMmhFQ1Z3aVZwUmJZSS0tTFhUMzRPM2k5cGlQU0JfUExPWmVITzhwYWstV0hqaEFQRW5NNTV6RVgyU0VCdkE?oc=5",
+          "publishedAt": "2026-12-08T22:27:44.000Z",
+          "category": "market",
+          "summary": "중소기업 현장에서 숙련 인력의 이탈과 더불어 AI 전문 인력을 구하지 못하는 이중 인력난이 심화되고 있습니다. 기존 직무 인력의 부족과 신규 IT 기술 인력 수급 불균형이 동시에 발생하는 상황입니다. 인력 확보 차질에 따른 기업들의 인프라 및 생산성 저하 우려가 높아집니다.",
+          "impact": "AI 관련 인재 채용을 위한 처우 차별화 방안과 함께 기존 임직 대상의 AX 교육 지원 확대를 검토해야 합니다."
+        },
+        {
+          "title": "유닛블랙, 개발자 추천 채용에 현금 쏜다...추천인에 최대 100만원",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZcEVVQWpxMjZaY05JbTJ4TV9fU3lFdEdiRFJyMGFMc25mS0NpRGtBa1puRW9wY1pyQUlfV1p4V21aX2dteHpwN2xkTGhibWJ6WWFrOGhR?oc=5",
+          "publishedAt": "2026-12-08T08:21:33.000Z",
+          "category": "market",
+          "summary": "유닛블랙이 개발자 인재 영입을 위해 외부 추천인에게 최대 100만 원의 보상금을 지급하는 프로그램을 시행합니다. 사내 추천 제도를 넘어 외부 일반인 추천까지 채널을 확대하여 영입 경쟁력을 높이려는 목적입니다. IT 업계 내 인재 확보를 위한 채널 다변화 시도가 활발해지고 있습니다.",
+          "impact": "개발 인력 확보 경쟁에 대응해 사내외 추천 채용 제도의 보상 수준과 운영 효율성을 강화할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "히든스카우트, 올해 채용공고 2000건 분석…2026 채용시장 키워드 ‘HIRE’ 발표",
+          "source": "beSUCCESS",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fTjFXLXlPdDZBQnBYUlg1QU5WMEZBT1ZFMERRR0NWelFVYTVlY3NKVWVteko2dG5HR243TkFvSEt5R21acEE?oc=5",
+          "publishedAt": "2026-12-08T11:12:22.000Z",
+          "category": "trend",
+          "summary": "히든스카우트가 2,000건의 채용 공고 데이터를 분석해 2026년 채용시장 키워드로 'HIRE'를 발표했습니다. 분석을 통해 최근 기업들의 요구 조건 변화와 구직 시장의 주요 흐름을 제시했습니다. 변화하는 채용 환경에 발맞춘 기업들의 채용 전략 수립이 필요한 시점입니다.",
+          "impact": "최신 채용 트렌드에 맞춰 자사의 채용 공고 브랜딩과 지원자 평가 공정성을 재점검해야 합니다."
+        },
+        {
+          "title": "“내 연봉·고민·건강 정보가 노출?”... ‘내 AI 비서’, 안전한지 지금 확인해야 하는 이유",
+          "source": "보안뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTeTRNRXBWcXJCM21YaUhQSDlpcWc2YjZQMHZXeG9JRkFlbTlpWFc1ekxhMzVpQ1dFbURQbzRjSHF5eXdTblJUdUk2dlBia2Q0azZwUVN0eEdITG5vU1pUSEdFcHRtZGVDb1pj?oc=5",
+          "publishedAt": "2026-12-08T10:53:00.000Z",
+          "category": "trend",
+          "summary": "사내 AI 비서 서비스 활용 과정에서 연봉, 개인 정보, 건강 관리 데이터 등의 누출 위험에 대한 보안 경각심이 제고되고 있습니다. 생성형 AI 도구의 사내 도입 확대로 내부 민감 정보 보호가 핵심 과제로 부각되었습니다. 사내 정보 유출 예방을 위한 가이드라인 마련이 요구됩니다.",
+          "impact": "업무용 AI 툴 사용 시 개인정보 및 연봉 데이터 입력 금지 등 사내 보안 수칙을 제정하고 시급히 안내해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "AI 에이전트도 A/B 테스트...고객 전환율·매출 검증해 AI 도입 효과 높인다",
+          "source": "지티티코리아",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pZjI2Wlp5Nm01ckp6NFlWQWVQYkgtRWw4cHprdkUzSE5oVkNQLVJXQ3gzc2NtUTE4dGVmbDNKeldPZmoxMjBITHRfaEJsUmh6V0xQTldYbk0zTHg3dzdKN3hCYkFfQlM3N3c?oc=5",
+          "publishedAt": "2026-12-08T23:00:00.000Z",
+          "category": "industry",
+          "summary": "AI 에이전트를 활용해 A/B 테스트를 자동화하고 고객 전환율과 매출 증대 효과를 검증하는 사례가 늘고 있습니다. AI 도입 효과를 정량적 데이터로 객관적으로 입증하려는 시도입니다. 마케팅 솔루션 산업 전반에서 AI 기능의 성과 검증 역량이 중시되고 있습니다.",
+          "impact": "자사 마케팅 SaaS 제품의 AI 기능 고도화 추세에 맞춰 AI A/B 테스트 전문 개발 인력의 채용 수요를 파악해야 합니다."
+        },
+        {
+          "title": "노티플라이, RCS 발송 기능 출시… CRM 마케팅 자동화 11개 채널로 확대",
+          "source": "테크데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YLU5fWlRaQ0dhVkZ6ekNkUG5EUFBWeHdnekt5ZXpzS21NMmF5U29xRk1BSURFakVUMnJnNEtjREtnNHBnMkZOaGNoTHBuYU9NYkVrbTkxSldSenNtQkMzTmxBTzNxWm0tN3NZSWNvTVoyZ9IBckFVX3lxTE5YLU5fWlRaQ0dhVkZ6ekNkUG5EUFBWeHdnekt5ZXpzS21NMmF5U29xRk1BSURFakVUMnJnNEtjREtnNHBnMkZOaGNoTHBuYU9NYkVrbTkxSldSenNtQkMzTmxBTzNxWm0tN3NZSWNvTVoyZw?oc=5",
+          "publishedAt": "2026-12-08T08:28:26.000Z",
+          "category": "industry",
+          "summary": "그레이박스의 '노티플라이'가 RCS 발송 기능을 추가하며 국내 CRM 솔루션 중 최다인 11개 채널을 지원합니다. CRM 마케팅 자동화 기능 다변화를 통해 고객 접점을 늘리는 기술 경쟁이 치열해지고 있습니다. 마케팅 SaaS 시장 내 채널 커버리지 확장이 활발히 진행 중입니다.",
+          "impact": "경쟁 SaaS의 마케팅 채널 확장 동향을 모니터링하고 관련 CRM 마케터 및 개발 인력의 이직 방지책을 마련해야 합니다."
+        },
+        {
+          "title": "AI 코딩 비용 부담 커진다…구글, 고성능 제미나이 API 가격 두 배로",
+          "source": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDFpUHJFb1lWM21oUHNubUVjMmdnXzZESUJpaGdNcGlOV3B5Q3JnSDM1eF9WZHBFdmxXRTY4VVJhbndMQUZydUwzM0RxLWFnWHY4SVNNNHc4ZndpSmNNb2JuUXhEcVE4SXhBa2I4dG53NEdsWE8wN1UxREY5eXU5cw?oc=5",
+          "publishedAt": "2026-12-08T20:27:19.000Z",
+          "category": "industry",
+          "summary": "구글이 고성능 제미나이 API 가격을 두 배로 인상하면서 기업들의 AI 개발 비용 부담이 증대되고 있습니다. 빅테크의 API 가격 인상은 AI 기반 서비스를 제공하는 IT 기업들의 원가 상승으로 이어집니다. AI 개발 인프라의 비용 효율적 운영 필요성이 대두되고 있습니다.",
+          "impact": "AI API 비용 상승으로 인한 개발 예산 압박 추이를 점검하고 개발팀 인력 배분의 생산성을 최적화해야 합니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "노무",
+      "note": "사기업 징계위 변호사 동석 요구 및 육아휴직 대체인력 해고 판례에 대응해 사내 징계·계약 관련 절차 및 취업규칙을 재점검해야 합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "삼성카드 노조의 성과급 공개 요구와 경력 개발자 연봉 상승 기조에 맞춰 평가·보상 기준의 객관성을 확보하고 경쟁력을 점검해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "개발자 경력직 선호 현상과 외부 추천 보상제 사례를 참고하여 인재 영입 채널을 다양화하고 채용 브랜딩을 강화할 필요가 있습니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "사내 AI 비서 활용 시 연봉·개인정보 유출을 방지하기 위한 보안 교육을 실시하고, 기존 인력의 AX 역량 강화를 지원해야 합니다."
+    },
+    {
+      "part": "인사기획",
+      "note": "AI API 비용 인상 및 경쟁 SaaS의 기능 확장에 맞춰 개발 조직의 효율적 인력 배치와 유연근무제 운영 절차 개선을 검토해야 합니다."
+    }
+  ]
+}
