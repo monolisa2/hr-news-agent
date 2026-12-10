@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-11",
+  "label": "2026년 12월 11일 (금)",
+  "issue": 72,
+  "generatedAt": "2026-12-10T15:15:34.387Z",
+  "headline": "근로기준법 개정과 AI 직무 변화 속 HR 대응 과제",
+  "lede": "개정 근로기준법 시행과 연장근로 감독 강화로 현장 노무 관리의 정교함이 강하게 요구되고 있습니다. 동시에 생성형 AI 도입 확산으로 개발 및 마케팅 직군의 인재 조건과 보상 체계가 빠르게 변화하고 있습니다. 인사팀은 근로시간 및 괴롭힘 조사 등 법적 리스크를 점검하고 AI 시대에 맞춘 직무 체계 재편을 준비해야 합니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "반차 쓰면 1시 퇴근해도 된다... 개정 근로기준법 시행",
+          "source": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTS0N2OHBjSlhNYmJYQkc0ZThCUnR1UDc2TDR5Z1l1cWVkVnVZc0FVQzliNWFZU2FHOWlZX0RiaUU0eHpyTGJVN2M0N3lTWlktNGFMaUdORHB3bS1WZlZPWFdxLUd1dWF6RVQw0gFvQVVfeXFMTjI2RWJtZnRCb09QWVVlV0FDQ0VsVG9QcTZ2dzQyWXEyVkRtWnRJTnNuaTJHWFVVTUF3NlJxMHR4TkwxYkdzYWtCelNaV09RYUl3Y1lRRDI1S2IyUzhJV2QyMkFFQ0xVVm14aHdWWjRz?oc=5",
+          "publishedAt": "2026-12-10T12:03:19.000Z",
+          "category": "law",
+          "summary": "개정 근로기준법 시행에 따라 반차 휴가 사용 시 퇴근 시간 산정 및 근로시간 운용 기준이 명확해졌습니다. 반일 휴가 사용 후 4시간 근무 시 바로 퇴근이 가능해지는 등 현장의 휴가 운용 관련 해석이 정리되었습니다. 유연한 근로시간 제도 활용과 휴게시간 부여 기준에 대한 기업들의 관심이 커지고 있습니다.",
+          "impact": "인사팀은 사내 반차 휴가 및 유연근무제 운영 지침을 점검하여 개정 근로기준법 기준과 일치하도록 취업규칙을 정비해야 합니다."
+        },
+        {
+          "title": "노동부, 장시간 노동 위반사업장 50곳 적발... 연장근로한도위반 42곳",
+          "source": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oNkZNWHBrNlVyQkFtNm1TN3ZWbi05Y1pjR0J5ckpLN0E0dFZpSnEwSk9vcjBGM1lHekdvcnNvU0JLQ05VVUpFOVl4Z1Z5d0dUZlE?oc=5",
+          "publishedAt": "2026-12-10T07:19:11.000Z",
+          "category": "law",
+          "summary": "고용노동부가 실시한 근로감독 결과 주 52시간 연장근로 한도를 초과해 일시킨 사업장 42곳 등 총 50개 업섭장이 적발되었습니다. 업무량 증가에도 추가 채용 없이 초과근무를 시키거나 연장근로 수당을 지급하지 않은 위반 사례들이 포함되었습니다. 노동부는 법 위반 사업장에 대한 후속 시정 조치와 엄정 대응을 예고했습니다.",
+          "impact": "사업장 내 전사 연장근로 현황 및 포괄임금제 관련 수당 지급 산정 방식을 사전 점검하여 노무 리스크를 예방할 필요가 있습니다."
+        },
+        {
+          "title": "[2026 결산-노동] '노란봉투법' 원년···원청 교섭 합의 고작 3%",
+          "source": "포인트데일리",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aWUdad1h4d1RPc1BIZnhaSzF5Ui15R1k0NjhBb2hwVnpjWW9xc29QNTM0QTJ0aFZMMDA1dFBHNjBERkNfWV9McXR2NGt4S1g3TWQ0SFR4SUREMWhCY1dSTFhaZHp5YWJkZjBmTG56SkrSAXRBVV95cUxQNHBSVXZ6MzZOWHl1ZUZZdkZ0elF3dWVHcXc1UnZDSjZyeUowNHBKTHhjbGY5THFTLXVLWFN3dVhHOGxwdXc4RnJXMEtKVWwwSGczbjQ4bDhRR19TWFQ2dm83dzVfLUdRQmViME1wVDdBeVduWA?oc=5",
+          "publishedAt": "2026-12-10T05:26:15.000Z",
+          "category": "law",
+          "summary": "노동조합법 개정(노란봉투법) 시행 1년을 맞아 진행된 조사에 따르면 원청 기업과 하청 노조 간 실제 교섭 합의에 이른 비율은 3% 수준에 불과했습니다. 사용자 범위 확대를 둘러싼 해석 차이로 현장의 교섭 거부와 법적 갈등이 지속되고 있습니다. 타결보다는 대립과 소송으로 이어지는 경향이 상존하고 있는 상황입니다.",
+          "impact": "외주 및 아웃소싱 활용 시 원청 사용자성 인정 관련 법률 리스크와 노사관계에 미칠 영향을 면밀히 모니터링해야 할 것으로 추측됩니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "징계위원회 변호사 동석 논쟁, 직장 내 괴롭힘 조사 단계부터 원칙을 세워야",
+          "source": "세계비즈",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LNHo5bU9RcFBlY3RVanYzc0R0ZWUwUmVnV29LOHBldmZJdGFxMVBkSmUtYlVleWx6dDZ4TUpZb1RUTVZKOXlTMVBPc1MyQVphSHJwU0wyNUxwUQ?oc=5",
+          "publishedAt": "2026-12-10T04:41:17.000Z",
+          "category": "case",
+          "summary": "직장 내 괴롭힘 조사 및 징계위원회 진행 과정에서 변호사 등 대리인 동석 허용 여부를 두고 법적·절차적 논쟁이 이어지고 있습니다. 신고 초기 조사 단계부터 객관성과 공정성을 확보해야 징계 결과의 유효성을 인정받을 수 있다는 지적이 나옵니다. 절차적 정당성을 확보하지 못할 경우 향후 부당징계 소송 등 법적 분쟁으로 확대될 위험이 존재합니다.",
+          "impact": "직장 내 괴롭힘 조사 매뉴얼과 징계위원회 운영 규정에 피조사자 대리인 동석 가능 범위와 원칙을 분명히 명시해야 합니다."
+        },
+        {
+          "title": "[초점] ‘상식 서는 일터’ 내건 남양연구소의 그늘…연구원 사망에 괴롭힘 조사 실효성 논란",
+          "source": "알파경제",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Sd2JZN0dmalJ0dUpOcFJ6TXVEejdkX2t6QVNtNkdHZV9uRGUyajNRUEtPRVlmM0pMVDdKX1l6QXRCMVhic0R2ajJUTnlFM1ZPVmE5U3ZMbm4wWGNWaXpPNF9aamR4RzRRb3lXN3FR?oc=5",
+          "publishedAt": "2026-12-10T07:00:27.000Z",
+          "category": "case",
+          "summary": "주요 기업 남양연구소에서 발생한 연구원 사망 사건으로 인해 직장 내 괴롭힘 사내 조사 절차의 독립성과 실효성에 대한 지적이 제기되고 있습니다. 조직문화 개선을 외쳤음에도 사내 고충 처리 시스템이 제대로 작동하지 못했다는 비판이 이어지고 있습니다. 사건 발생 후 처리 과정에서 불거진 대응 부족 논란이 조직 신뢰도를 떨어뜨리고 있습니다.",
+          "impact": "사내 괴롭힘 신고 채널의 무기명성과 독립성을 점검하고, 신고 발생 시 객관적인 조사와 즉각적인 피해자 보호 조치가 이루어지는지 프로세스를 점검해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "스타트업 97% AI 생산성 올랐지만…채용·투자는 위축",
+          "source": "굿모닝경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DclNwcnFXNGs3c1B1WWwzeWhKd3ZvTFFiOWRLZkxTdmExRXdmZTE1WW5rRlR3TThrZC1EVmc0d2FnejdCLS1WSDdSOHVQLXU3SHJyUGJONW5xUTdBZS0wbDRXaXJOMnNHaHYxdw?oc=5",
+          "publishedAt": "2026-12-10T05:26:27.000Z",
+          "category": "market",
+          "summary": "스타트업의 97%가 AI 도입으로 업무 생산성 향상을 경험했으나 자금 시장 냉각과 맞물려 신규 채용과 투자는 위축된 것으로 나타났습니다. AI를 활용한 생산성 증가가 채용 소요를 대체하면서 외주 및 신규 인력 채용 규모를 줄이는 현상이 관측됩니다. 시장 자금난과 AI 자동화가 스타트업 고용 시장을 동시에 압박하고 있습니다.",
+          "impact": "획일적인 인원 충원 요구를 지양하고 AI 활용을 전제로 한 부서별 적정 인력 산정 및 인력 배치 전략을 수립해야 합니다."
+        },
+        {
+          "title": "\"25살에 연봉 1억 받습니다\" AI 시대가 뒤집어버린 미국의 충격 연봉 서열",
+          "source": "1분뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82Q25DblA0eVk3UnUxU3hxaTRNNV9aRVUzWUpCdGpVcV9LRUtFVXlvbV9yTXVPS1NoMDRwM1BOWVd6MU9aVTc2NXhpNzBvQnRScEltTUZXNzlvUFdrZ0g1X3VReVliaHZTY0dB?oc=5",
+          "publishedAt": "2026-12-10T06:30:00.000Z",
+          "category": "market",
+          "summary": "글로벌 IT 업계에서 AI 전문성을 갖춘 신입 및 저연차 인재의 연봉이 급등하며 기존 사내 연봉 체계를 파괴하는 사례가 늘고 있습니다. AI 핵심 역량을 갖춘 인재를 유치하기 위해 높은 수준의 시작 연봉과 파격적인 인센티브가 제시되고 있습니다. AI 인재 대전으로 인해 직군 간 보상 격차가 한층 벌어지는 모습입니다.",
+          "impact": "핵심 AI 인재 확보를 위해 기존 연봉 테이블과 분리된 별도 보상 트랙이나 파격적인 성과 인센티브 제도를 마련해야 할 것으로 추측됩니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "[사설]정년연장, 임금체계 손봐야 세대 상생",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vS1NVa3A1UVE4Tk5EZkxXdFBjNHp2VDJCY0hDV2xmMTk1clc4dU4zTDVwS3lDX2htNVBpMTVJc3VveVhuYXZRUXlsaEJra1I2bDRIRkxVUXZtWDB6NldSRklYSWpCTkZPdmVB0gFwQVVfeXFMTUlhbnZsUzU2bGF0bVhKV3Z5QlEyMU9weUxCWlFCV0ZGU3BPRXJQaWVFSkEyNDFyMHhDTFB1aWtlVHJUYzE4TGxHYUlyMW5HUFl5SEx1NlMzaHVxd3htbFhUcEx5d1NEN2VvOG53N2l1UQ?oc=5",
+          "publishedAt": "2026-12-10T04:49:48.000Z",
+          "category": "trend",
+          "summary": "정년 연장 입법 논영이 본격화되면서 세대 간 상생과 청년 고용 위축을 방지하기 위한 임금체계 개편 필요성이 강조되고 있습니다. 기존 호봉제 틀을 유지한 채 정년만 연장할 경우 기업의 인건비 부담이 급증하고 신규 채용이 줄어들 수 있다는 분석입니다. 직무급 및 성과 연계형 임금제 도입 등 노동 시장 유연화가 주요 과제로 제시됩니다.",
+          "impact": "중장기적 인력 운용 계획을 세우고 연차 중심의 임금체계를 직무 및 성과 중심으로 개편하는 방안을 경영진에 제안할 필요가 있습니다."
+        },
+        {
+          "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
+          "source": "요즘IT",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw?oc=5",
+          "publishedAt": "2026-12-10T05:00:17.000Z",
+          "category": "trend",
+          "summary": "AI가 단순 코딩을 대체함에 따라 IT 개발자에게 요구되는 핵심 역량이 문제 정의와 서비스 구조 설계 능력으로 변화하고 있습니다. 단순 구현 직무는 감소하고 비즈니스 맥락을 이해하며 AI 툴을 조율하는 고차원 개발자의 가치가 높아지고 있습니다. 이에 따라 기업의 IT 조직 구성과 역량 평가 방식의 변화가 요구됩니다.",
+          "impact": "IT 및 개발 직명의 직무 정의서와 평가 지표를 단순 코딩량 중심에서 비즈니스 문제 해결 및 AI 프롬프팅 아키텍처 역량 중심으로 재정립해야 합니다."
+        },
+        {
+          "title": "“6개월 배운 신입이 더 잘하기도 AI가 바꾼 콘텐츠 인재의 조건",
+          "source": "비즈한국",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdmhIcHV2Y0JRcmF5RzBXMkdwNmRIaFNYTjRhb0Q1cFZfWlk0c2hHZXdicm55aElQS1ZvZDk1VjE5MFRTSk1TWFdpejFEckV1b09HNVVvOWJDTFNKalI2NThCa3RXZEJ0Q2tFR0lTNDl3czFDOGVtNnpubTA5WkZlby13?oc=5",
+          "publishedAt": "2026-12-10T08:25:52.000Z",
+          "category": "trend",
+          "summary": "생성형 AI 보급으로 마케팅 및 콘텐츠 직군에서 경력보다 AI 활용 능력에 따라 성과가 갈리는 현상이 심화되고 있습니다. 6개월 차 신입이라도 AI 툴을 능숙하게 다루는 직원이 높은 생산성과 결과물을 내놓기도 합니다. 기존의 연차 기반 인재 선발과 평가 패러다임이 큰 전환점을 맞이하고 있습니다.",
+          "impact": "마케팅 및 콘텐츠 직군 채용 시 기존 경력 연수 비중을 낮추고 실제 AI 활용 능력을 측정할 수 있는 실기 평가 과제를 도입할 필요가 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "Sesimi, 여러 지역에 지점을 둔 브랜드를 위한 AI 지원 대량 광고 제작 기능 추가",
+          "source": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WWm5nSUtad3k2cldzQ3g5WUE1S0J6bl8tWktoaElhSi0yX2pHVXlSU0U3U2MycGtwN2ZWbDdTZi1fczF0bXhpU2NJZHRKa0stZzJsbVpXT3hJQnR6dzdLUVJaSm9iTEFuSUdZcWdCUXJqdmdGbTJ3?oc=5",
+          "publishedAt": "2026-12-10T14:00:00.000Z",
+          "category": "industry",
+          "summary": "광고 솔루션 기업 Sesimi가 브랜드 가이드라인을 유지하며 지역별 맞춤형 대량 광고를 제작할 수 있는 AI 기능을 선보였습니다. AI를 활용해 이미지와 텍스트를 대량으로 자동 생성하고 지역 맞춤형 마케팅을 유연하게 시행할 수 있도록 지원합니다. 마케팅 솔루션 시장 내 AI 자동화 기능 경쟁이 더욱 본격화되는 양상입니다.",
+          "impact": "경쟁 마케팅 SaaS의 AI 기능 강화에 발맞추어 관련 AI 엔지니어 및 AI 기반 마케팅 기획 인재 채용 수요를 미리 준비해야 합니다."
+        },
+        {
+          "title": "AI 거품론에 '프리 A' 실종…벤처투자 ROI 검증 돌입 [현장+]",
+          "source": "블로터",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SWDhVRF9YeUVjUmZ1TFdHME5BVFFVR0QxRDBhUFlvOUM2Yk1FM0xaa2NfUFd4S2hXampNWW5aY1lNT05mUHdsdnBaSUFWVkxxeHY0R2tHSDM1aXF0SjZIRDN3V05JZS1M0gFsQVVfeXFMT3JWY1MtNjRvZWhVNVFBTkVjVGl5WGt6WTc3VDhKLWNTcmRHc0lWSWNNbjJvRlNmLTRpODlIUTdJamwwY2FYQ0puYlN2WWhseVA3MHF6aXJzNlZWb0YzMld1MnFkak43XzU4TGNT?oc=5",
+          "publishedAt": "2026-12-10T07:32:35.000Z",
+          "category": "industry",
+          "summary": "벤처투자 시장에서 AI 거품론 논의와 함께 초기 단계 투자 유치가 엄격해지고 투자 수익률(ROI) 증명에 대한 요구가 높아지고 있습니다. 단순 기술 구상보다는 명확한 매출 성과를 입증해야 자금 조달이 가능한 환경으로 변하고 있습니다. 스타트업 전반에 걸쳐 효율적 비용 집행과 신중한 자금 관리가 요구됩니다.",
+          "impact": "투자 시장의 성과 검증 기조에 맞추어 스톡옵션 부여 조건에 매출 및 영업이익 등 명확한 경영성과 연계 조건을 반영할 필요가 추측됩니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "노무",
+      "note": "개정 근로기준법에 따른 반차 사용 시 근로·휴게시간 기준을 정비하고 주 52시간 연장근로 한도 준수 여부를 재점검해야 합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "정년 연장 논의와 AI 인재 유치 경쟁에 대응해 기존 호봉제 요소를 줄이고 직무·성과 중심 임금체계 및 별도 보상 트랙 조성을 검토해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "AI 실기 역량을 중심으로 마케팅·개발 직군의 연차 기준을 완화하고 스타트업 채용 위축 속에서 적정 인력 선발 전략을 수립해야 합니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "AI가 단순 구현을 대체함에 따라 개발자 및 마케터 대상의 문제 정의, 아키텍처 설계, AI 툴 활용 역량 교육을 강화해야 합니다."
+    },
+    {
+      "part": "인사기획",
+      "note": "사내 괴롭힘 조사 절차의 독립성을 강화하고 징계위원회 대리인 동석 규정을 신설하여 법적·조직적 리스크를 미연에 방지해야 합니다."
+    }
+  ]
+}
