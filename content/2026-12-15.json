@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-15",
+  "label": "2026년 12월 15일 (화)",
+  "issue": 75,
+  "generatedAt": "2026-12-14T15:37:51.248Z",
+  "headline": "정년 연장·AI 채용 논란 속 HR 법제도 점검 및 직무 중심 평가 강화",
+  "lede": "65세 정년 연장 논의와 임신기 단축근무 등 노무 법제도 변화가 잇따르면서 HR 차원의 제도 정비가 요구되고 있습니다. 또한 AI 기술이 채용과 평가, 조직문화 전반에 깊이 침투함에 따라 AI 채용 편향성 검증과 직무기술서 표준화가 인사팀의 핵심 현안으로 부각되고 있습니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "경제6단체, 정년연장 입법 중단 촉구…\"청년 일자리 빼앗을 것\"",
+          "source": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zMVNrdHBVOUg2WE9KdEwwS21IOXNkVk9LSHNHTE4zSWI1N2JTcFNMN2xFSDJpNGprTmwzS2ZTdmQ0ajUwZHYyTm14b2ZCMm95OHowTGloTms1cVXSAWBBVV95cUxQNEphQW92YlA3SExkV2lxakZnYTlUTGRlUWxUNXd6QW5HSGhDcU9xREV0OU9WQjB3UFF3eV8zaUNyQ2FYaUE2VnRZRDVwQkVGcm5VR21YMkNwSEpwekVsLVQ?oc=5",
+          "publishedAt": "2026-12-14T05:40:00.000Z",
+          "category": "law",
+          "summary": "경제6단체가 65세 정년 연장 입법 추진을 즉각 중단해야 한다는 공동 입장을 발표했습니다. 경영계는 일률적인 정년 연장이 기업의 인건비 부담을 늘리고 청년 신규 채용을 급격히 위축시킬 것이라고 우려했습니다. 세대 간 일자리 갈등과 임금체계 개편 등 부작용 해소 방안이 선행되어야 한다고 제언했습니다.",
+          "impact": "정년 연장 입법 동향을 모니터링하고 직무급제 도입 등 중장기 임금체계 개편안을 사전 검토할 필요가 있습니다. (추측)"
+        },
+        {
+          "title": "임신 32주 이후 하루 2시간 단축근무…임금 삭감 금지",
+          "source": "제주교통복지신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JWkNiWmtFYW1abUtaQ2cxTnFiRVVrZ3pRWUo4N0NuQkhQWWxPNW9XZjZYNjh2SHRqZjRUQThrSFRRZll3bkZJSG1OUTZnNENNU3RscnhiaUR4Qy10VjhkZw?oc=5",
+          "publishedAt": "2026-12-14T03:14:37.000Z",
+          "category": "law",
+          "summary": "임신 32주 이후 여성 근로자가 하루 2시간의 근로시간 단축을 신청할 수 있으며, 이로 인한 임금 삭감은 금지됩니다. 모성보호 제도가 강화됨에 따라 기업은 해당 신청 발생 시 즉시 유급 단축근무를 조치해야 합니다. 이는 출산 전 여성 인력의 건강 보호와 지속적인 근무 환경 조성을 목적으로 합니다.",
+          "impact": "당사 근태 관리 시스템 및 임신기 단축근무 관련 취업규칙 개정 여부를 즉시 점검해야 합니다."
+        },
+        {
+          "title": "\"일하는 사람 기본법 실효성 없어…근로자추정제 도입해야\"",
+          "source": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DaFZZcmU3cXRweURsOXFPaGM0YmEyLW5jTUlFRmZUb2hrYmxoOWdzdlVFY05NdjNxWm01NjFGWEoyZW1zQ1Nsc1FCVHpBZEs1Zm9XNmozU3B3MFXSAWBBVV95cUxPNDRFV1JWellzZ29DZ3pzQzQyZjJVSTh0ZWdLVFBYcXQzblRIV002XzJEdmt2cWotOFFZQUYyamZhVzdPNF85NC01MldpMUpEU05qN0NUVTNwTWpFQW5VU2I?oc=5",
+          "publishedAt": "2026-12-14T03:15:41.000Z",
+          "category": "law",
+          "summary": "노동단체들이 정부의 '일하는 사람 기본법' 추진이 실질적인 노동권 보장 없이 형식에 그치고 있다고 비판했습니다. 이들은 계약 형태와 무관하게 종속성을 기준으로 근로자성을 인정하는 '근로자 추정제' 도입이 시급하다고 주장했습니다. 법안의 실효성을 두고 노사 간 입장 차이가 이어지고 있습니다.",
+          "impact": "외부 외주 및 프리랜서 인력 활용 시 향후 근로자성 인정 리스크에 대비해 계약 구조를 점검할 필요가 있습니다. (추측)"
+        },
+        {
+          "title": "인사권자 갑질도 회사가 조사…직장 내 괴롭힘 ‘셀프 조사’ 한계",
+          "source": "아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yYnltUDhGX2dER19QN1VFdVdHcXJYcUxRRXh2REk1ZUxOUGYwMm1SRE85Z3NtQ3lGZmc4bWoyR1pwYkVqT290a3VpMDMyMzROMENWN29jT3RpMHA0aWF4RmlwTmFTNkg5YlR0aUlB?oc=5",
+          "publishedAt": "2026-12-14T09:06:11.000Z",
+          "category": "law",
+          "summary": "인사권자나 임원이 가해자로 지목된 직장 내 괴롭힘 사건의 자체 조사 방식이 공정성 확보에 한계를 드러내고 있습니다. 내부 조사 과정에서 피해자 보호가 미흡하거나 2차 가해로 이어지는 사례가 지속 발생하고 있습니다. 전문가들은 임원급 사건 시 외부 전문기관 조사를 의무화하는 등의 절차 보완이 필요하다고 지적합니다.",
+          "impact": "임원 및 인사담당자 관련 괴롭힘 신고 시 외부 전문기관에 조사를 위탁하는 자체 처리 프로세스를 신설해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "직장인 3명 중 1명 구조조정 불안…억지로 사직서 쓰게 했다면 내 실업급여는?",
+          "source": "로톡뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5udUlTaURhSDd3QkRKeS1GeW1vSnlVN2NkeGFJNm5XbUdfRDJ6ZHIweW1mcWtzemdnd21kMm1CajlRVVA0UUNJTlQ0ekhDbW53cmhxVWNVLU1IZw?oc=5",
+          "publishedAt": "2026-12-14T03:29:00.000Z",
+          "category": "case",
+          "summary": "직장인 3명 중 1명이 구조조정 위험으로 인한 고용 불안을 겪는 것으로 조사되었습니다. 회사의 강요로 작성된 사직서에 대해 권고사직 인정 여부 및 실업급여 수급 자격을 둘러싼 분쟁이 늘고 있습니다. 인력 감축 과정에서 적법한 사퇴 절차 준수가 법적 리스크 관리의 핵심으로 떠올랐습니다.",
+          "impact": "조직 개편이나 인력 조율 시 부당해고 또는 권고사직 강요 논란이 없도록 서면 합의 절차를 철저히 준수해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "29세 이하 고용보험 51개월째 감소⋯\"경력 선호·AI 확산 영향\"",
+          "source": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKSHpOTXdKXzB4alZXLTJWZHJXdGsxODVHaTFHekQzU2pORm9JZVY3NVBRSEVtd0hRaW04a2pGdEhIUDBLZy1IUHZadmVRdzlMZVh5dGM2cWpwZU13OXY3d3F5NTQteVJmRmh0MUpndk12VWpv?oc=5",
+          "publishedAt": "2026-12-14T03:00:00.000Z",
+          "category": "market",
+          "summary": "29세 이하 청년층의 고용보험 가입자 수가 51개월 연속 감소세를 나타냈습니다. 고용노동부는 기업들의 경력직 선호 강화와 함께 AI 기술 확산에 따른 신입 직무 축소가 주요 원인이라고 분석했습니다. 이에 따라 청년 구직자의 취업문이 지속해서 좁아지고 있습니다.",
+          "impact": "주니어 인재 채용 시 체계적인 온보딩과 실무 교육 프로그램을 연계해 조기 전력화를 돕는 채용 전략이 필요합니다. (추측)"
+        },
+        {
+          "title": "‘AI 채용’은 남성을 선호해?…성차별 논란에 ‘자체 폐기’",
+          "source": "JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13ZTdsMzkxczYwV0M0c3RsbjlaNUFFYWFRM0ZvV2c1UFpJQWVSMHlncXZuSU51N0Yzc0gzOVNISDIyOWJ6YmE1ZWw2dy11dVpObXpsQQ?oc=5",
+          "publishedAt": "2026-12-14T04:25:58.000Z",
+          "category": "market",
+          "summary": "채용에 도입된 AI 평가 시스템이 과거 편향 데이터를 학습해 남성 후보자를 우대하는 성차별 문제가 발생해 자체 폐기되었습니다. 기술 오류로 인해 특정 성별이 평가에서 불이익을 받은 사실이 확인되었습니다. 이로 인해 AI 채용 도구의 공정성 및 알고리즘 검증에 대한 요구가 높아졌습니다.",
+          "impact": "AI 채용 도구 도입 검토 시 편향성 검증 체계 및 알고리즘 윤리 기준을 사전 검증해야 합니다."
+        },
+        {
+          "title": "여수광양항만공사, 'AI 감독관·면접 리플레이 도입'... 공정 채용 17명 확정",
+          "source": "뉴스워커",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TRmxLdm9hbGQySVgyeWRmUzJYUlJ6UHVDODBhdEs2XzdMalBtU3dCTTJleEtuNnduSUdUTjJCRHpmMmMyWUMza0xCQkJtd2lxeW83S0FxbmcxYzA1VWpacmRabGxvOVJPN00zeWVLRmQ0NDFu0gF0QVVfeXFMTVNGbEt2b2FsZDJJWDJ5ZGZTMlhSUnpQdUM4MGF0SzZfN0xqUG1Td0JNMmV4S242d25JR1ROMkJEemYyYzJZQzNrTEJCQm13aXF5bzdLQXFuZzFjMDVValpyZFpsbG85Uk83TTN5ZUtGZDQ0MW4?oc=5",
+          "publishedAt": "2026-12-14T09:43:06.000Z",
+          "category": "market",
+          "summary": "여수광양항만공사가 채용 공정성 강화를 위해 AI 감독관과 면접 리플레이 시스템을 도입했다고 밝혔습니다. 평가 과정의 데이터 기록을 통해 주관적 개입과 채용 비리 가능성을 최소화했습니다. 채용 투명성을 확보하기 위한 공공 및 민간의 객관적 채용 도구 도입이 확산되는 추세입니다.",
+          "impact": "면접관의 주관적 편향을 줄이기 위해 구조화된 면접 가이드라인과 정량적 평가 지표를 고도화할 필요가 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "전소영 텔타 대표 “AI 시대 인재 평가, 직무기술서부터 갖춰야”",
+          "source": "테크월드",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsdVZ6TURjS25mRlNlXzl3b1N6c2xNQ0p4Zi1NSEhVLTNlUlVBeFU2a0JTSWhjb3pBbmcxRHA1NGVKNUcxM1VMNlh4dEhYc2NkMzFWTGFtc1ByU3d5NHYybzBUajRTVmhH?oc=5",
+          "publishedAt": "2026-12-14T05:00:00.000Z",
+          "category": "trend",
+          "summary": "전소영 텔타 대표는 AI 시대의 정교한 인재 평가를 위해서 명확한 직무기술서 작성이 선행되어야 한다고 강조했습니다. AI 기반 인사 도구를 도입하더라도 기본 직무 범위와 성과 기준이 모호하면 효과적인 평가가 불가능하다고 지적했습니다. 직무 정의의 표준화가 공정한 인사평가의 전제 조건으로 강조되었습니다.",
+          "impact": "직무별 핵심 성과 지표(KPI)와 AI 툴 활용 기준을 반영하여 전체 직무기술서(JD) 재정비 작업을 추진해야 합니다."
+        },
+        {
+          "title": "팀 동료로 AI 에이전트 택한 직장인 69%…이유 1위는 감정 노동 감소",
+          "source": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzVEtpS1JlNGNxOHpncEhyYk5VRWV1b1VDYXAzTWhGbzdQNHQ2RmJlODJpSVVFTXQ5OGRpRnFKd2w1d0JmTmhaUXpqNFNDek1ocWgxU29VcUZuUE9JZldnaUlSZ1p1QXNWbW5fSHdGZ9IBZkFVX3lxTE5GYno3NWM5aGtsM3hiQm96WUtheXgyRzhNY01SbG5TVi1VeDc1OTBBM05DMUdrUU5BU2hXd0N0R2tBWE1Eek1fMVZ5ZS12bG5qUHZVLUUzUlNaT1FzRi1BTTVGSGdpUQ?oc=5",
+          "publishedAt": "2026-12-14T02:36:54.000Z",
+          "category": "trend",
+          "summary": "직장인 10명 중 7명이 감정 노동 절감과 일관된 업무 처리를 이유로 사람 대신 AI 에이전트를 동료로 선호한다고 응답했습니다. 업무 스트레스 경감과 효율 향상이 AI 협업을 선호하는 주요 원인으로 파악되었습니다. 기업 내 협업 파트너로서 AI 툴의 활용 가치가 한층 높아지고 있습니다.",
+          "impact": "직원의 감정 노동을 줄이고 업무 몰입도를 높일 수 있는 업무용 생성형 AI 툴 도입을 적극 검토해야 합니다. (추측)"
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "AI 이메일 확산에 응답률·신뢰도 하락...2027년 기업 이메일 3대 전략",
+          "source": "지티티코리아",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11TnE3Nm51NFJDNXF2c3A0OVVqU2JMSEhKOWlQQ1ZGa2k3WEFJYUxpVWxQZGhfT2dUWVQ1NHFWR3lmVE1oM0ltQ2c1NmhaUTBrQWttU3B1cEJDVlZvRjduVFByYm5Qd05VYlE?oc=5",
+          "publishedAt": "2026-12-14T15:00:00.000Z",
+          "category": "industry",
+          "summary": "AI 자동 생성 이메일 확산으로 인해 수신자의 응답률과 신뢰도가 하락하는 현상이 나타나고 있습니다. 전문가들은 2027년을 대비해 기업 이메일 마케팅 전략을 정밀화하고 진정성 있는 콘텐츠 생성이 필요하다고 조언합니다. 단순 자동화를 넘어서는 마케팅 커뮤니케이션 차별화가 과제로 제시되었습니다.",
+          "impact": "자사 마케팅 SaaS의 이메일 발송 기능 개발 시 AI 생성물의 신뢰도 검증 기능을 강화할 수 있도록 전담 인력 배치를 검토해야 합니다. (추측)"
+        },
+        {
+          "title": "덱스터크레마, AI 광고 솔루션 성과…광고 비용 18% 줄이고 유입 52% 늘려",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsTVl2bjVzamZpVzRZUEp4bXd4M2hGa2JQYTY1enp6RjBsRWx2WmR1OVlOS3hJeERJZG1SSU90TVA4TzllTmdOZXVKYWNaRC00cGI2VDhB?oc=5",
+          "publishedAt": "2026-12-14T08:03:01.000Z",
+          "category": "industry",
+          "summary": "덱스터크레마가 AI 기반 광고 솔루션을 활용해 고객의 광고 집행 비용을 18% 줄이고 유입을 52% 늘리는 성과를 거두었습니다. 데이터 기반 마케팅 자동화 기술이 실질적인 마케팅 실적 개선으로 이어지고 있음을 보여줍니다. 디지털 광고 시장에서 AI 솔루션의 효과 검증이 가속화되고 있습니다.",
+          "impact": "AI 마케팅 기술 경쟁력 강화를 위해 에이전트 기술을 다룰 수 있는 마케팅 개발 인재 확보 동향을 모니터링해야 합니다. (추측)"
+        },
+        {
+          "title": "한국 딜로이트 그룹 ‘딜로이트 디지털 파운드리’ 출범, 디지털 마케팅·데이터·AI 기반 운영 비즈니스 본격화",
+          "source": "Deloitte",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsaG4xNVNJY3l4QzQ2aEFsY0pMTnM0SUMxckpIbzZ6M1I3YV9JRjVuU1pETUpoZlJ3MDRTVXc1RTlHTWFGcXZDZFYwUWNOQlBKREY3NFZiUF9qdzItSU9ic3ZXOVY4cmQtclQwR2R1OXRPU1JVb0MtNWQydUhxZEk?oc=5",
+          "publishedAt": "2026-12-14T05:31:51.000Z",
+          "category": "industry",
+          "summary": "한국 딜로이트 그룹이 디지털 마케팅과 AI 기반 비즈니스 운영을 지원하는 '딜로이트 디지털 파운드리'를 출범했습니다. 대형 컨설팅 그룹이 기업의 마케팅 AX 전환을 돕는 전담 조직을 신설하며 관련 시장 진출을 가속하고 있습니다.",
+          "impact": "마케팅 AX 시장 진출 기업이 늘어남에 따라 자사 핵심 기획자 및 개발 인력의 이직 리스크 관리에 유의해야 합니다. (추측)"
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "인사기획",
+      "note": "AI 기반 평가 도구 활용에 앞서 직무별 성과 지표와 수행 범위를 명확히 규정하는 직무기술서(JD) 표준화 작업이 필요합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "65세 정년 연장 법제화 논의에 맞춰 연봉제 및 정년 구조 개편에 대비한 직무급 중심 임금체계 전환을 사전 검토해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "AI 채용 도구 사용 시 성차별 등 편향성 발생 여부를 사전 검증하고, 경력직 선호 시장 트렌드에 대응한 주니어 직무 교육 체계를 마련해야 합니다."
+    },
+    {
+      "part": "노무",
+      "note": "임신 32주 이후 2시간 유급 단축근무 제도를 취업규칙에 반영하고, 임원 및 인사권자 대상 직장 내 괴롭힘 조사를 위한 외부 위탁 절차를 정비해야 합니다."
+    }
+  ]
+}
