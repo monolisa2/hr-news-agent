@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-16",
+  "label": "2026년 12월 16일 (수)",
+  "issue": 76,
+  "generatedAt": "2026-12-15T20:11:35.523Z",
+  "headline": "AI 평가 도입과 정년·유연근무 논의속 노무 리스크 및 IT 인재확보 점검",
+  "lede": "직원의 AI 활용 질의 내용을 인사평가에 반영하는 신규 평가 트렌드와 함께 정년 연장 및 주 52시간제 개편 등 주요 노동 이슈 논의가 이어지고 있습니다. 법원과 노동 당국에서는 성과급의 퇴직금 반영 판결과 3.3% 위장고용 특별감독 촉구 등 노무 리스크 관리 요구가 커지는 추세입니다. 한편 마케팅 SaaS 및 IT 업계에서는 AI 연동 기술과 마케팅 자동화를 둘러싼 경쟁이 가열되며 인재 확보전이 심화되고 있습니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "당정청, 20일 고위당정협의…정년연장·반도체 52시간제 논의할듯",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwS1l4d3hTMnItT1J2N2xQa0JSYmcyemhwU1J4amVuUTV5am9CQTdZMHpoNTN0dXhJWkJ6OS1teFVpWmI1S0R0MEg4aHdnSXJTem0ybjBtY215dDRyQlpqcjhFQ0pNd2YxMUY0OdIBckFVX3lxTFBfYU92TnE2UlFPVXh2Vm9jOHBQdjB3TW44NmZ4MWljOTd6Xy1XdElfcnVTLWR5V0RPRG1aNzJzdERQREktYlRJdUZiLWJtb2ZqRWFqOWEyaEtFczBwOXY0S19WODNWMjhwU2lXYUJBSlNfQQ?oc=5",
+          "publishedAt": "2026-12-15T08:06:31.000Z",
+          "category": "law",
+          "summary": "당정청이 20일 고위당정협의회를 열고 65세 정년 연장과 반도체 등 IT 첨단 산업 대상 주 52시간제 유연화 방안을 논의합니다. 노사 간 이견이 팽팽한 가운데 연내 제도 개편 방향이 다뤄질 예정입니다. 입법 결과에 따라 기업의 인력 운용 계획과 근무제도 변경이 불가피할 것으로 보입니다.",
+          "impact": "정년 연장 및 주 52시간 규제 완화 입법 경과를 모니터링하고 사내 인력 구조 및 근무제도 개정안을 준비해야 합니다."
+        },
+        {
+          "title": "“실질적 지휘·감독 받는데 프리랜서?” 부산서 ‘3.3 위장고용’ 특별감독 촉구",
+          "source": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LdU15RDQ5RW5velFhLVZOXzRfM0VIQkxiN3RjcHlsR1VqVHpxczNVZldHYTNlNFNQR1VZNXI0T1JrakNfTm10V2FxLUxqTFVBMWlUQnIxU2RYUdIBX0FVX3lxTE5iX095VmQ5T0l5Y21JdWtzdmNfb29lQlNLRndfRUlMbEtSSDdicUpJQVpKR2Q3UjgwNlB6d2hjSVN5Tnh3bVE4YWFIUjRyRnRxd0l4dFFtZlRqT0lIY053?oc=5",
+          "publishedAt": "2026-12-15T08:34:00.000Z",
+          "category": "law",
+          "summary": "부산 지역 노동단체들이 실질적으로 회사의 지휘와 감독을 받으면서 프리랜서(3.3%) 계약을 맺는 '위장고용'에 대한 특별근로감독을 촉구했습니다. 4대 보험 적용 배제와 꼼수 계약을 방지하기 위한 노동당국의 감독 요구가 커지고 있습니다. 가짜 사업소득자 적발 조치가 전국적으로 확산될 가능성이 있습니다.",
+          "impact": "사내 3.3% 프리랜서 및 계약직 인력에 대해 실질적 지휘·감독 여부를 점검해 위장고용 노무 리스크를 해소해야 합니다."
+        },
+        {
+          "title": "‘근로기준법’ 대신 ‘일하는 사람 기본법’ 우선 입법 논의에 반발...“우리는 ‘나중에’를 너무 많이 들었다”",
+          "source": "에브리뉴스 EveryNews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOWk81YkZ4VTNVcVhFLXN1LVB2VnNPYzJ1THdNMHdPc1k1RmZFdFBIRTV0QW9fNHhZOC1YT1RZZ3g1aFQ4emNCUFJhZDVrOWR5ZU1leTVya2dkMGE4WURNNy1tWHZYUkhja3RsUzN3?oc=5",
+          "publishedAt": "2026-12-15T06:24:50.000Z",
+          "category": "law",
+          "summary": "5인 미만 사업장 근로기준법 확대 적용 대신 '일하는 사람 기본법'을 우선 입법하려는 움직임에 노동계가 반발하고 있습니다. 법률 개정의 시급성을 외면하고 실효성 없는 법안으로 미루고 있다는 주장입니다. 근로기준법 적용 대상을 어디까지 넓힐지를 두고 논쟁이 가열되고 있습니다.",
+          "impact": "특수고용 및 취약 근로자 보호 법제화 동향을 파악하고 외주 인력 관리 지침에 반영할 수 있도록 준비해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "[단독]삼성카드 퇴직자 15명, ‘성과급 반영’ 퇴직금 소송 승소",
+          "source": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wYmxTMkgtNDBSVktaRnNGeHFZd3BPRFZVNHlaTmpCM3R0S1RjVjN0c0xQNEVVYzB6Q01wZ1FNak5YR21YWEFfOHozME92TWpCdzFFNHFn?oc=5",
+          "publishedAt": "2026-12-15T13:25:59.000Z",
+          "category": "case",
+          "summary": "삼성카드 퇴직자 15명이 회사를 상대로 낸 퇴직금 재산정 소송에서 승소했습니다. 법원은 정기적으로 지급되어 온 성과급을 평균임금에 포함해 퇴직금을 다시 지급해야 한다고 판단했습니다. 경영성과급의 임금성을 인정한 판결로 향후 유사 소송 및 기업 보상 체계에 영향을 미칠 전망입니다.",
+          "impact": "당사 성과급 지급 체계의 정기성·계속성을 점검하고 퇴직금 산정 리스크 발생 여부를 미리 확인해야 합니다."
+        },
+        {
+          "title": "정년 후 재고용 기대권은 언제 생기나…제도 문구와 평가 기록 살펴봐야",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzZmZLRFpzSWV5b1pocWZSOVJxSEt5UllaT19iZldaNWpOSHZmWUVUaU1GbllxTnlXMkZ3Qm0tWjRyVDNuel9aakllTTF5dGVsVlVIRWpfYlFmUDNyd2dSU2hJY0ZvUmVfWkpRN9IBckFVX3lxTE42Sy0wYWJFbVdoSzZFenJlSTlHMzEtcFB5OFNVNGE5bS03WnI0aXFxVExOYTlQNkRzblBCNURmU0R2Mnp0TGNNVlZvYlFGLUYwZmN6Z2kwN04zai1hNW1COWlSWjd5SFVJUkx1dEtOV1p6UQ?oc=5",
+          "publishedAt": "2026-12-15T08:45:56.000Z",
+          "category": "case",
+          "summary": "정년퇴직 후 재고용 기대권 분쟁이 늘면서 관련 제도 문구와 평가 기준의 명확성이 핵심으로 떠올랐습니다. 취업규칙이나 근로계약서의 재고용 관련 표현, 실제 재고용 관행 및 평정 기록에 따라 기대권 성립 여부가 달라집니다. 재고용 기준이 모호할 경우 부당해고 리스크로 이어질 수 있습니다.",
+          "impact": "정년 퇴직자 재고용 관련 취업규칙 문구와 성과 평가 기준을 정비하여 법적 분쟁 가능성을 사전 차단해야 합니다."
+        },
+        {
+          "title": "'심야 소집' DL 회장, 직장내괴롭힘 인정돼도 과태료 그칠 듯",
+          "source": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTGstZ3I0bl92T3Y3ME5PMUh1STBCVlVSVFp1QWVIN0Z1Wm1YR2V1dmsxd1FzdmhuMVc2VGRMYVRYSzZWUTNKejZlMElKdTlEX3Q4ZXZBSDhuOVNJQXpROUE1bDM5dXpWYW9TdnZGS29zSkJJSzZGRHo4a0hQOGU3WA?oc=5",
+          "publishedAt": "2026-12-15T07:42:18.000Z",
+          "category": "case",
+          "summary": "DL 회장의 심야 임직원 소집 행위가 직장 내 괴롭힘으로 인정되더라도 법적 제재는 과태료 수준에 그칠 것이라는 관측이 나왔습니다. 경영진 및 사업주의 괴롭힘 처벌 수위가 낮다는 지적이 이어지며 법 개정 필요성이 제기됩니다. 직장 내 괴롭힘 금지법의 실효성 강화를 요구하는 목소리가 높습니다.",
+          "impact": "경영진 및 임원진 대상 직장 내 괴롭힘 예방 교육을 강화하고 업무 외 시간 소통 가이드라인을 정립해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "인핸스, AI 핵심 인재 FDE 확보 총력…1차 면접 참여자에 50만원",
+          "source": "헬로티",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fWnBRd0xCT3ZXNG5WX1dsVThKWHBzdFlMbDdrQnpWaDgyODRyWmptSEZYMnEtZFFiQUM5Vm1sQ28ya29ia2oxTzVrU0M3TW5CVDhJUy05Q2F3VVhBeHd3?oc=5",
+          "publishedAt": "2026-12-15T05:24:03.000Z",
+          "category": "market",
+          "summary": "AI 스타트업 인핸스가 핵심 기술 인재인 FDE(Forward Deployed Engineer) 확보를 위해 1차 면접 참여자에게 50만 원의 면접비를 제공합니다. AI 분야 전문 인력 부족으로 IT 기업들의 영입 경쟁이 격화되는 양상입니다. 파격적인 보상책을 내걸고 우수 인재 채용에 총력을 기울이고 있습니다.",
+          "impact": "IT·AI 개발 인재 유치를 위해 면접비 및 채용 경험 개선 등 차별화된 영입 파이프라인 도입을 검토할 필요가 있습니다. (추측)"
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "“AI에 뭐 물어봤는지로 인사평가”…직원 질문 모아 채점한다는 회사",
+          "source": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KbjM0MmpTNWlTR2Q5TjhqSXYtSDZKWHRiaTFUUUstNDJ2cmdxcEpJdmJSekZleHNyaVVWMUtRNXBsdXFGSE5KZkJ1Wi0yVnUwZ3kyeGQ3YkVyaVpkZUFWbHliMDRaTlZwejNnSndNNUtUY2FQcVHSAWZBVV95cUxNSTRvZmlKemFuREYydjBqQnVoTVY2V1dqZkhwNUtGMnRxa0hEbU1Ya0xteHIzd3U5WWRGWk9BRUVrdy1yQ2ZKWTU2UUNNNTlCRjN4YWpEYVZkY28xcDRFR0J6Zks0alE?oc=5",
+          "publishedAt": "2026-12-15T15:42:03.000Z",
+          "category": "trend",
+          "summary": "직원이 AI 툴에 어떤 질문을 하는지 수집해 인사평가와 채점에 반영하는 기업이 등장했습니다. AI 활용 능력과 업무 적용 정도를 평가 요소로 삼으려는 시도로 풀이됩니다. 다만 질문 내용 모니터링에 따른 프라이버시 침해 및 사내 감시 논란도 함께 제기되고 있습니다.",
+          "impact": "AI 툴 도입 시 활용도 측정을 평가와 연계할 경우 프라이버시 침해 논란이 없도록 명확한 기준을 수립해야 합니다. (추측)"
+        },
+        {
+          "title": "스타트업 경영진 4명 중 1명 \"근로시간 유연제도, 알아도 요건 탓에 못 써\"",
+          "source": "플래텀(Platum)",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WbjV4ZWJYZXBuUUtkV0FockxwU2ltd1BnbWRIM2FKZ195Vi1mTUJzZnZFR2E3dVJxNlRfRzVHY1ZzS1RhOXN6SA?oc=5",
+          "publishedAt": "2026-12-15T05:06:12.000Z",
+          "category": "trend",
+          "summary": "스타트업 경영진 4명 중 1명은 근로시간 유연제도를 알고도 까다로운 요건 탓에 활용하지 못한다고 답했습니다. 유연근무제 정착을 막는 원인으로 복잡한 서류 절차와 행정적 부담이 지목됐습니다. 제도 취지를 살리기 위한 절차 간소화 요구가 높아지고 있습니다.",
+          "impact": "사내 유연근무제 운용 시 복잡한 법적 요건으로 인한 미비점이 없는지 점검하고 행정 절차를 효율화해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "플래티어 그루비, 클로드용 MCP 커넥터 베타 출시",
+          "source": "스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tQ1ZkZ1JJbVkyM09qeEpPQUpDTDhPTlhybmZMRENhNzctWXVIWVdpRFBBY2hqRzE5VHlLbHhXODgwVTZHTUEtVFNYLVpDWkFNY2d6WVFhTHJDa2lpcW8xZ0NqZU1jWXhwOE1CX3ZaUFlLc0E?oc=5",
+          "publishedAt": "2026-12-15T09:05:22.000Z",
+          "category": "industry",
+          "summary": "플래티어의 마케팅 솔루션 그루비가 앤트로픽 클로드 연동 MCP 커넥터 베타 버전을 출시했습니다. AI 기반 마케팅 시나리오 생성과 데이터 연동을 강화하는 서비스입니다. 마케팅 SaaS 시장에서 LLM 및 AI 인프라 연동 기술 경쟁이 심화되고 있습니다.",
+          "impact": "마케팅 SaaS 업계의 AI 연동 경쟁 가열에 따라 당사 관련 개발진의 이직 방지 및 보상 경쟁력을 재검토해야 합니다. (추측)"
+        },
+        {
+          "title": "온라인 광고대행사 그루브애드, 2026년 결산… “숏폼과 AI마케팅 결합으로 광고주 ROAS 극대화”",
+          "source": "공감신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2UTE5a1p2RW8xQXRWSUp4Vlc3V1VLb2gyaF9xR3hDVU1qZWdsejNOLWRMOXI5YmpWZ3dWc2JZRW9jRkxlRUlTbXdWb05takl5Q08tY0tiVDRvZmw1ZmhiMll2dmIxbU9j?oc=5",
+          "publishedAt": "2026-12-15T07:15:00.000Z",
+          "category": "industry",
+          "summary": "온라인 광고대행사 그루브애드가 2026년 결산을 통해 AI 마케팅과 숏폼 콘텐츠 결합으로 광고주 ROAS를 대폭 개선했다고 발표했습니다. 마케팅 업계 전반에서 AI 툴 활용이 필수 요소로 정착하는 모양새입니다. 디지털 광고 시장의 자동화 및 효율성 경쟁이 본격화되고 있습니다.",
+          "impact": "마케팅 솔루션 전환 트렌드에 맞춰 마케터 및 마케팅 SaaS 기획 직무의 AI 활용 역량 강화 교육을 지원해야 합니다. (추측)"
+        },
+        {
+          "title": "미국 소기업 86% AI 쓰지만 업무 통합은 18%…한컴, 틈새시장 공략",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFNTQ1T3VkMU9EN0UxaUNnQ2xWSzgzdXVkNnFhLVJSSUlleVNhemQzUmROcUNscjFXb2pnelNBYS1zeDdLN1pTT2VFbDFCeU4wcTFESEtB?oc=5",
+          "publishedAt": "2026-12-15T18:43:10.000Z",
+          "category": "industry",
+          "summary": "미국 소기업의 86%가 AI를 도입했지만 실제 업무 프로세스에 통합해 쓰는 비중은 18%에 불과한 것으로 조사됐습니다. 한글과컴퓨터 등 IT 기업들은 이러한 틈새시장을 겨냥해 업무 통합 중심 AI 솔루션을 공략하고 있습니다. AI 상용화 단계에서 실질적 업무 자동화 도구의 가치가 높아지고 있습니다.",
+          "impact": "SaaS 시장의 업무 통합 AI 수요에 맞춰 관련 프로젝트 매니저 및 엔지니어 인력 확보 및 배치를 강화해야 합니다. (추측)"
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "인사기획",
+      "note": "AI 툴 질문 모니터링을 인사평가에 도입하는 신규 트렌드에 대응해 개인정보 침해 논란이 없도록 객관적 평가 기준과 사내 가이드라인을 정립해야 합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "경영성과급의 평균임금 포함 판결에 따라 당사 성과급 지급 규칙을 재점검하고 퇴직금 충당금 관련 노무 리스크를 관리해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "AI 핵심 인재 유치전 과열에 맞춰 면접비 지급 등 차별화된 지원자 경험 우대책 및 영입 파이프라인을 강화해야 합니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "마케팅 SaaS 업계의 AI 업무 통합 및 숏폼 마케팅 트렌드에 대비해 사내 마케터와 기획 인력의 AI 툴 활용 교육 프로그램을 제공해야 합니다."
+    },
+    {
+      "part": "노무",
+      "note": "3.3% 프리랜서 위장고용 단속 강화에 대비해 사내 외주 인력의 지휘 감독 실태를 점검하고 정년 후 재고용 평가 기준을 명확히 고지해야 합니다."
+    }
+  ]
+}
