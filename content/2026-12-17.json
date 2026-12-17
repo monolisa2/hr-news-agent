@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-17",
+  "label": "2026년 12월 17일 (목)",
+  "issue": 77,
+  "generatedAt": "2026-12-17T01:02:56.254Z",
+  "headline": "노무 리스크 대비와 AI·보안 핵심 인재 확보 중심의 HR 전략",
+  "lede": "고용노동부의 직장 내 괴롭힘 감독 강화와 성과급 퇴직금 관련 판결 등 노무 및 보상 리스크 관리가 시급해지고 있습니다. 한편 IT·SaaS 업계에서는 전반적인 채용 축소 속에서도 AI 및 보안 전문 인재 확보 경쟁이 가열되고 있습니다. 인사팀은 근무 규정 준수 점검과 함께 핵심 기술 인재 영입 및 교육 강화에 집중해야 합니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "사장이 괴롭히면 감독관이 직접 나선다…노동부, 괴롭힘 사건 처리지침 개정",
+          "source": "월간노동법률",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Udm8yRHBnZVEtZUt0LURheFM4ZnlhdllRU1RaWTREQVZwbk9ITF94Vm9XeTdPUG5oR3Z5TjhpRUlWVGUxZmRXZVRwdllteWNPel9DQmhfMmpKdExGN01qaTZreEJ6VlNIb29LalZVODZBeVEzMnhzeUZralhmeGc?oc=5",
+          "publishedAt": "2026-12-16T07:34:47.000Z",
+          "category": "law",
+          "summary": "고용노동부가 사업주의 직장 내 괴롭힘 행위에 대한 근로감독관 직접 조사를 강화하는 내용을 담아 사건 처리지침을 개정했습니다. 사업주가 가해자로 지목된 경우 내부 조사의 객관성 확보를 위해 감독관이 직접 조사에 착수하도록 절차가 개선되었습니다. 이에 따라 직장 내 괴롭힘 은폐나 부실 조치 시 사업주에 대한 법적 처벌 조치가 한층 엄격해집니다.",
+          "impact": "사내 괴롭힘 신고 발생 시 내부 조사 체계의 공정성을 확보하고 관련 신고·조치 절차를 최신 지침에 맞게 정비해야 합니다."
+        },
+        {
+          "title": "\"예비군 훈련 갔다 왔더니 오전 반차가 사라졌다고?\"",
+          "source": "국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Na2tMbkV5NWtfUVNmV3VpeE5hUEtGc3hTdXQ4SFpBS3Z0eGZCXzk2dF9KUHpUclFiZFI1elBZMVUzUDlGQnJmUy1XVnN1VFM1NjJRR1MxdmEzMWE0U1NaZ0Z5eG9MUzdaRHRydmJR?oc=5",
+          "publishedAt": "2026-12-16T06:43:20.000Z",
+          "category": "law",
+          "summary": "예비군 훈련 참여 시간을 이유로 사업주가 근로자의 개인 연차나 반차를 임의 차감하는 위법 행태가 지적되고 있습니다. 현행 관련 법령상 예비군 훈련 시간은 공의 직무로 인정받아 유급 조치되어야 합니다. 이를 이유로 근로자에게 불이익을 주거나 연차를 차감하는 행위는 법 위반에 해당합니다.",
+          "impact": "예비군 훈련 및 공가 처리 규정을 전사 점검하여 불법적인 연차 차감이나 복무상 불이익 조치가 발생하지 않도록 근태 시스템을 정비해야 합니다."
+        },
+        {
+          "title": "반도체 6개월 특별연장근로 신청 4건뿐…제도 실효성 논란",
+          "source": "데일리팝",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoTmxIVVJfdUxYSTVZUEFJR0YwZmk5dGhubjN2akhRUlB3Nl92MURhcHpsN3M2TVdMaGRpZGNoc2IwQ3YxYTdOLXR3dmd2WGtkWXUtYXIwQUNzNFBNZzBEUTNQYUFyRVJr?oc=5",
+          "publishedAt": "2026-12-16T08:25:00.000Z",
+          "category": "law",
+          "summary": "연구개발 인력 등을 대상으로 시행된 6개월 특별연장근로 제도의 신청 실적이 제도 도입 후 4건에 그친 것으로 확인됐습니다. 업계에서는 허가 요건이 까다롭고 신청 절차가 복잡해 현장 적용성이 떨어진다는 실효성 문제를 지적하고 있습니다. 노동부는 제도 보완 및 현장 실태 모니터링을 지속할 방침입니다.",
+          "impact": "유연근무제 및 특별연장근로 활용 시 절차적 요건 준수와 대체휴무 관리가 철저히 이뤄지는지 검토가 필요합니다."
+        },
+        {
+          "title": "'65세 정년연장' 정부안 없이 국회로…노사 반발에 청년 고용까지 '난제'",
+          "source": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PeEMzOVRlMzMxS0h1UmgxbDlFWnU1RjBxZHlKVmI5MlprQnRKdVdQM2JiZ2d1Z2stYjZBbU8xbXJ3dURFTWN0WlE3bUgyalUxUlpzUW55eDFPLXk0UDU1THBqWQ?oc=5",
+          "publishedAt": "2026-12-16T21:05:00.000Z",
+          "category": "law",
+          "summary": "65세 정년연장 논의가 정부 최종안 확정 없이 국회 단계로 넘어가면서 노사 간 대립이 이어지고 있습니다. 노동계는 법적 정년 연장의 즉각 시행을 요구하는 반면 경영계는 임금체계 개편 없는 정년 연장에 반대하고 있습니다. 청년층 신규 채용 감소 우려 등 세대 간 일자리 충돌 방지도 주요 과제로 꼽힙니다.",
+          "impact": "향후 정년연장 입법화 추진 경과를 모니터링하며, 직무·성과 중심 임금체계 도입 등 중장기 인력운용 전략을 준비해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "삼성카드 퇴직자, 성과급 퇴직금 소송 사실상 '전부 승소'",
+          "source": "뉴스락",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNGhjSTFicWZxWTNwN1BDUWJnNmF3UENfc3RSbFdSMWlneE1Fc0lLV2pSVFduYTJCVGlWNW9Dei0zSmNJZ2k1eG9mS2RqS1ZoNXJ4SWVsQjMtbERCS3VqOW5idS1sdW16SndvVQ?oc=5",
+          "publishedAt": "2026-12-16T10:54:31.000Z",
+          "category": "case",
+          "summary": "삼성카드 퇴직자들이 회사를 상대로 낸 성과급의 평균임금 포함 및 퇴직금 재산정 소송에서 사실상 전부 승소 판결을 받았습니다. 법원은 정기적·일률적으로 지급된 성과급의 임금성을 인정하며 퇴직금 추가 지급 필요성을 인정했습니다. 이 판결은 주요 기업들의 성과급 관련 퇴직금 소송에 큰 영향을 미칠 것으로 예상됩니다.",
+          "impact": "당사의 경영성과급 지급 기준과 평균임금 산정 방식을 사전 점검하여 향후 발생할 수 있는 노사 간 퇴직금 소송 리스크에 대비해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "억대 연봉 내걸고 '인력 빼가기'…판 키우는 삼성의 걸림돌",
+          "source": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CN2JoT3JlOVdkRUcyQUJKbmVvbF9XYVpmd2lkbEdmWGJEQXJlWFNsTnBjMThONElIR3RvNHY3eWxHRXBBU0kycU9ndnNmQXdqZmFlejlkMUVHZw?oc=5",
+          "publishedAt": "2026-12-16T16:21:04.000Z",
+          "category": "market",
+          "summary": "주요 기술 기업 간 억대 연봉과 파격적인 스톡옵션을 내건 핵심 인재 스카우트 경쟁이 가열되고 있습니다. 특히 AI 및 주요 기술 파트의 핵심 인력이 경쟁사로 이탈하는 사례가 늘어나며 인력 보존이 최우선 과제로 부상했습니다. 이로 인해 인건비 부담 증대와 사내 보상 불균형에 대한 우려도 함께 커지고 있습니다.",
+          "impact": "IT 개발 및 핵심 인력의 이탈 방지를 위해 경쟁력 있는 스톡옵션 및 성과 보상 체계, 직무 몰입 환경 조성이 시급합니다."
+        },
+        {
+          "title": "채용 문 걸어 잠근 게임업계, 'AI 인재'에게만 문 열었다",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NMTN4cG5ib2F1ay1TSDd4RS05Mzl0MUhVVFV2c0M4TmZla25TX2tDQlBFQzgzZ0N4NmQ2aTVwc1R4R3RROWNQUUh0NFNnVTltZHdDOG9UOUt0RkdNd0Q4SUtpTFlYYnfSAWxBVV95cUxPalZ3MHdyaTFNd1BoWXRqS2dLZ1FRcXlhTFBRVW9Bdm80aWRIWl9pdW90QTE2ODFiNDl4VXUzSkdMSDJncWViMk85RTZ2Q0Z3ZUJnYzVwSUMyZFlJcmt1TDNoWXhMZnVXcVM3a3g?oc=5",
+          "publishedAt": "2026-12-16T12:08:21.000Z",
+          "category": "market",
+          "summary": "게임 및 IT 업계 전반이 공채 규모를 축소하고 있으나 AI 분야 전문 인재 채용은 오히려 확대되고 있습니다. 기업들은 일반 개발 직군의 신규 채용은 동결하거나 줄이는 대신 생성형 AI 및 머신러닝 전문 인력 확보에 집중하고 있습니다. 이는 단순 인원 증대보다 실질적 AI 생산성을 끌어올릴 핵심 인재 위주로 채용 기조가 전환되었음을 보여줍니다.",
+          "impact": "당사 채용 전략 역시 일반 직군 채용을 효율화하고 AI 역량을 보유한 실무형 인재 위주의 핀포인트 채용으로 재편할 필요가 있습니다."
+        },
+        {
+          "title": "은행권, 화이트해커 확보 총력…AI 해킹 대응 ‘보안 인재 전쟁’ 본격화",
+          "source": "데일리e뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zLUJnY2dvSl9hUEttLUd2TnhpbmZQeXc2N3R0WnZwNnZnVkhfYVFHdTNDbW1FbkxyQWJEd241bThYcnJXZU4wSFpPVTlyM1o0aWNVUy1CRXZCd1BBc096NjZGYXhFVlQyalloWEU2bw?oc=5",
+          "publishedAt": "2026-12-16T07:09:34.000Z",
+          "category": "market",
+          "summary": "금융권 및 주요 기업들이 AI 해킹 및 보안 위협에 대응하기 위해 화이트해커 등 전문 보안 인재 영입에 총력을 기울이고 있습니다. AI 기술 발전에 따라 보안 위협이 고도화되면서 보안 전문 인력의 몸값이 치솟고 확보전이 치열해지고 있습니다. 기업들은 전담 보안 조직 신설 및 처우 강화를 추진하고 있습니다.",
+          "impact": "SaaS 서비스를 제공하는 당사의 특성상 보안 인력 영입 경쟁력 강화와 사내 보안 담당자의 이탈 방지 대책 마련이 요구됩니다."
+        },
+        {
+          "title": "“남의 일 아냐, 내년엔 내가 잘릴 수도”…직장인 10명 중 3명, ‘구조조정’ 불안",
+          "source": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04RFI5alY5Tnc5Mkg0LTBmN2o0MUllcGcwck1ZVmZsajN0TXJvTWhYd0VfT212bWtYVm5hR3d3QXcyZEFmaTN2ZXlzc0o4alViakHSAVNBVV95cUxQbFBFM1Z0MkYzbkpQeU9FWTZ2MW81cjA3SGJ0cFUwcTJYZWwzRnNoQ25DT2tNQkZTS3JYSG9XVHlMV1IzVHRrVWtrR1F1WThWa0c3UQ?oc=5",
+          "publishedAt": "2026-12-16T10:07:16.000Z",
+          "category": "market",
+          "summary": "경기 침체와 기업들의 인원 감축 기조로 인해 직장인 10명 중 3명이 내년 구조조정에 대한 불안감을 느끼는 것으로 조사됐습니다. 불안감은 중소·중견기업 및 비정규직 직군에서 더욱 높게 나타났습니다. 이에 따라 조직 내 고용 불안 심리가 심화되면서 업무 몰입도 저하와 이직 타진 현상이 증가하고 있습니다.",
+          "impact": "경기 불확실성 속에서 명확한 경영 비전 공유와 투명한 소통을 통해 사내 불안감을 해소하고 핵심 인력의 몰입도를 유지해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "2026 잡플래닛 리뷰 속 회사 장점 1위는? | 잡플래닛 에디터의 비즈니스 뉴스 | 잡플래닛 에디터",
+          "source": "잡플래닛",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vV1Fxd0hKNjVJZ2x2MGxuWF9TNF9tSnozUVZVNHNXRW1LUldlYks1VEhNaFVBcS1ZNnNMb0tNMF85RGNFSWo5dEJ3dEhubjJvbEtoOHZOeEU2N2x2a1pXVDRKVUdKeEpsS2R6X3J6azZaUQ?oc=5",
+          "publishedAt": "2026-12-16T08:15:57.000Z",
+          "category": "trend",
+          "summary": "잡플래닛의 2026년 기업 리뷰 분석 결과, 구직자와 재직자가 꼽은 회사 장점 1위는 '좋은 동료 및 조직문화'로 나타났습니다. 임금 수준이나 복지 혜택 이상으로 협력적인 사내 분위기와 자율적인 일하는 방식이 기업 만족도를 크게 좌우했습니다. 반면 비합리적인 의사결정 구조와 불투명한 평가 방식은 주요 퇴사 사유로 지적됐습니다.",
+          "impact": "온보딩 프로세스와 조직문화 개선을 통해 상호 존중하는 동료 관계 및 컬처 핏(Culture Fit)을 강조하는 채용 브랜딩 구축이 필요합니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "\"AI로 사람의 역량을 상향 평준화\"… 세일즈포스, 27년간 쌓아온 CRM 내공을 AI와 결합하다",
+          "source": "브랜드브리프",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IN0NkUzdYVm9SMUc0d254MFpSX0g1d1BCUHRwQ3Z5SzVFakViejkwNDFUWDNTMVl2cmVabjk0OW45QWRqWWk4am8xN3k1UzEzT19oMWJtTTM4ekdzdjJNdnpEVjRPeEcxRVJta0poSDVRQjF3MTNSc0RSMFZDdw?oc=5",
+          "publishedAt": "2026-12-16T23:00:00.000Z",
+          "category": "industry",
+          "summary": "세일즈포스가 27년간 구축해 온 CRM 플랫폼에 AI 기술을 전면 결합하여 직무 역량의 상향 평준화를 추진하고 있습니다. 영업 및 고객 관리 프로세스 전반에 자동화 에이전트를 도입하여 단순 작업 업무를 최소화하고 있습니다. 이를 통해 기업고객의 업무 생산성을 극대화하는 SaaS 솔루션 시장의 AI 전환을 주도하고 있습니다.",
+          "impact": "마케팅 SaaS 솔루션을 제공하는 당사의 제품 AI 기능 고도화 추세에 발맞추어, 내부 개발·마케팅 인력의 AI 툴 활용 교육 강화가 요구됩니다."
+        },
+        {
+          "title": "[12월 17일 마케팅 뉴스클리핑] 카카오, AI 에이전트 연동 플랫폼 출시 상담부터 주문까지 지원 외",
+          "source": "아이보스",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwempiYlZnaGF4eWhwVEp2YUxJV25oSmRIZnl0Q3k2Rm15RzVsY2o5ellWQlZ3WTRLX2x6SXg5THY1Vm1GNTdDLUhGSGJpT0U?oc=5",
+          "publishedAt": "2026-12-16T23:00:00.000Z",
+          "category": "industry",
+          "summary": "카카오가 상담부터 결제, 주문까지 자동화 지원하는 AI 에이전트 연동 플랫폼을 출시하며 에이전틱 AI 시장 공략을 본격화했습니다. 마케팅 및 커머스 분야에서 AI 에이전트 도입이 활성화되며 플랫폼 중심의 생태계 경쟁이 격화되고 있습니다. 기업들은 고객 접점 마케팅 자동화 기술 확보에 집중하고 있습니다.",
+          "impact": "마케팅 플랫폼 생태계의 AI 에이전트 연동 트렌드에 대응하여, 관련 기술 파이프라인 구축 및 마케팅 엔지니어 인재 확보 전략이 필요합니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "급여·보상",
+      "note": "성과급의 평균임금 산정 및 퇴직금 합산 관련 법적 판결 사례를 바탕으로 당사의 성과급 규정과 퇴직충당금 리스크를 재점검해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "IT·SaaS 업계 전반의 AI 및 보안 전문 인력 핀포인트 채용 심화에 맞춰 핵심 기술 인재 확보 및 영입 전략을 강화해야 합니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "주요 SaaS 및 마케팅 플랫폼의 AI 결합 가속화에 맞춰 임직원의 AI 에이전트 활용 역량 및 개발 기술 교육 프로그램을 확대해야 합니다."
+    },
+    {
+      "part": "노무",
+      "note": "직장 내 괴롭힘 노동부 지침 개정과 예비군 훈련 등 공가 인정 법규를 준수하여 근태·복무 관리상의 법적 리스크를 사전에 예방해야 합니다."
+    }
+  ]
+}
