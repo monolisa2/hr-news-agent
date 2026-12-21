@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-21",
+  "label": "2026년 12월 21일 (월)",
+  "issue": 79,
+  "generatedAt": "2026-12-21T01:09:49.199Z",
+  "headline": "정년연장 논의 본격화와 AI 인재 보상 격차 속 인사·노무 대응 과제",
+  "lede": "정부의 정년연장 상생고용추진단 신설과 근로시간·휴직 대체인력 관련 법적 리스크 관리가 주요 현안으로 떠올랐습니다. 한편 IT 업계 채용 한파 속에서도 AI 인재 확보 경쟁이 심화됨에 따라 직무 평가와 보상 및 조직문화 가이드라인 재정비가 필요합니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "[뉴스픽] 당정 \"정년연장 필요성 공감‥'상생고용 추진단' 신설해 추가 논의\"",
+          "source": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84dFRfb1RqamtOY1VlUmhhTVFDRW92UXlkNUFScWw1ejZCQnVjSW9yX2VIOXZfMnlYT3JQdXUybkQzeUZ1eURkNktYWDliM1p0MmpYanY0cWVhVVFIS0FCbmxFMUlUa3JxUVVYTnJxeVpSZl9KaThrd0kwNNIBe0FVX3lxTFBrVDFQTDdpRVFQdHNoZndEODEyQVpYcXNYYlZJSU9wc0xBaFUtRVhqR2I5N05KNEJVYkVhcVhQNW1FWHhRWU91SkNnSDN2cy1FLXVia0t0cXc3UUs0LTc3TUJMNEdMNEJKaUYwZk5xNTREVUJwWEFXbHF2bw?oc=5",
+          "publishedAt": "2026-12-20T21:54:47.000Z",
+          "category": "law",
+          "summary": "정부와 여당이 정년연장 필요성에 공감하며 상생고용 추진단을 신설하기로 합의했습니다. 고령층 고용 안정과 청년 일자리 확보 사이의 균형을 모색하기 위한 취지입니다. 추진단을 통해 향후 청년 고용 확대와 정년 연장 관련 구체적 대책 논의가 본격화될 예정입니다.",
+          "impact": "정년 연장 및 고용 연장 제도화 가능성에 대비해 중장기 인력 구조와 정년 재고용 방안을 사전 검토해야 합니다."
+        },
+        {
+          "title": "정부, 초광역특구 추진 논의…주 52시간제 특례, 노동·경영계 이견차",
+          "source": "헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SQnZvdXBXb2IxSU9IUDl5UEp3b2g1MThDTXJCN0xDV2hWQnk0aDBnS3NzM0o4V3BnNklCY0hGUHhqRVBhdHZFdVRpa0lyQ1g2MTQ1TjBR?oc=5",
+          "publishedAt": "2026-12-20T13:20:51.000Z",
+          "category": "law",
+          "summary": "정부가 초광역특구 추진 방침을 조율하는 과정에서 주 52시간제 특례 적용 여부가 핵심 쟁점으로 떠올랐습니다. 경영계와 노동계 간의 의견 대립이 이어지면서 논의가 진행되고 있습니다. 특구 내 근로시간 규제 완화 논의 결과가 향후 유연근무제 입법 방향에 영향을 미칠 전망입니다.",
+          "impact": "근로시간 규제 완화 관련 법제화 동향을 지속 모니터링하고 자사 유연근무제 운영 기준을 점검할 필요가 있습니다."
+        },
+        {
+          "title": "임금 아닌 복리후생비, 근로소득세 내야 하나요",
+          "source": "매일노동뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rMkhEaXFEQzNxYmdtWThyMTFVYzliZnBCU0o1WERWOE1vY1psT2ZXTXdFMjh6SWo1bElXQ2wxRFZuRDhYRVhVSklwSWhxUmVsYXpwTnA0SG5YTDR6MjJ3QkdQaE9lUlowXzlzVUs0N3o?oc=5",
+          "publishedAt": "2026-12-20T21:30:04.000Z",
+          "category": "law",
+          "summary": "근로자에게 지급되는 복리후생비의 근로소득세 과세 여부 및 처리 기준이 다루어졌습니다. 단순 복지 목적의 지원금이라도 현행법상 비과세 요건을 충족하지 못하면 근로소득세 부과 대상이 됩니다. 따라서 비과세 항목 해당 여부를 엄격히 판단해 급여를 정산해야 합니다.",
+          "impact": "사내 복리후생 항목별 비과세 요건을 재검토하여 원천징수 누락에 따른 세무 리스크를 사전 예방해야 합니다."
+        },
+        {
+          "title": "[노무, 톡!] 직장 내 괴롭힘 신고자, 인사평가 어떻게",
+          "source": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seXVoNnFlc25rMVBBYVdYWjZJeXJVNlRuZFFTUU5QLVJmVzBaMEpkeGFfbXFfY0F2eDhJdG8tRnlwcV9lMEpLZVdheXFGdTlCb1E1SQ?oc=5",
+          "publishedAt": "2026-12-20T21:00:00.000Z",
+          "category": "law",
+          "summary": "직장 내 괴롭힘 신고자에 대한 인사평가 시 주의해야 할 불이익 조치 금지 기준이 제시되었습니다. 신고 이후 진행되는 평가는 불리한 처우로 오인되지 않도록 객관적 성과 지표에 기반해야 합니다. 절차적 정당성을 확보하지 못한 평가는 법적 분쟁으로 이어질 수 있습니다.",
+          "impact": "괴롭힘 신고자에 대한 인사평가 시 불이익 논란이 없도록 평가 기준의 객관성과 관련 기록 관리를 강화해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "육아휴직자 복직 이유 대체근로자 계약종료? 법원 “부당해고”",
+          "source": "매일노동뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tVjllcm91NkhZUzFOSnpaRDZtQzlmbVYza0phWTdIbEJQU2ktVnpIQnBXZ1VFTGp3cHJEWVdJMzd5emRYenhZX2oyQXA3aVVlQndlakJpdkNGNk1EZUN1cWF2TzFSM0c3S0x1OGRyUW0?oc=5",
+          "publishedAt": "2026-12-20T21:30:04.000Z",
+          "category": "case",
+          "summary": "법원이 육아휴직자의 복직을 이유로 대체근로자의 계약을 종료한 조치에 대해 부당해고라고 판결했습니다. 휴직자 대체 목적으로 채용된 계약직이라도 계약 기간과 termination 조건을 명확히 하지 않으면 해고 리스크가 발생합니다. 이번 판결은 대체인력 계약 시 조건 설정의 절차적 정당성을 강조합니다.",
+          "impact": "육아휴직 대체인력 채용 시 근로계약서상 계약 기간과 복직 시 계약 종료 조건을 명확히 명시해야 합니다."
+        },
+        {
+          "title": "크린토피아, 여성 근로자 임금 성차별 인정...시정명령 취소 소송 패소",
+          "source": "이코노미사이언스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1neDBRWGtOckdsWGwtTzZ3aUJwMGtMTWRKbWRueEN6NGpZVEpoVldDZ0pGY1BTdjVqaDZaZUdCd1FEQVI5dUd0X2tCZzRaTDlYY2VzXy1jakNLY2ZxREF2RVFZdG9UWTVBVXN1cW1vdw?oc=5",
+          "publishedAt": "2026-12-18T07:02:07.000Z",
+          "category": "case",
+          "summary": "크린토피아가 여성 근로자에 대한 임금 성차별 시정명령에 불복해 제기한 소송에서 최종 패소했습니다. 법원은 동일한 가치의 노동에 대해 합리적 이유 없이 남녀 간 임금 차별을 둔 점을 인정했습니다. 기업 내 동일가치노동 동일임금 원칙 적용 기준을 재확인한 사례입니다.",
+          "impact": "직무와 역량 중심의 임금체계를 점검하여 성별에 따른 불합리한 임금 차별 요소가 없는지 자체 검증해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "AI 인재는 비껴간 ‘채용한파’…몸값은 일반 개발자의 1.6배",
+          "source": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BTHp1ZW9Sd1ZxSDlfSS12TzE4aFhqZEo1dEhLaXdqYVpsR3JFUi00YVk4N1hhY1pUOG4xdEtpTFJOdmJ3ajJPMGlnQmJWQmREc0tLWHIzYVpEaVdudHpxYnVPUEMwa2dJenhBYTZVc9IBZkFVX3lxTE41WU41R1dITDhVSWpEWDdidUZ1a0tRNzBMQW85c1djcTBROFg5YU1jUmxBelFQeGdMOHdXY0ZjTk9PT3lmTjFteklHSWVmYjhyZHB3UHMzd3VRaEhMSHJrQ1VLLTRSQQ?oc=5",
+          "publishedAt": "2026-12-20T01:00:00.000Z",
+          "category": "market",
+          "summary": "전반적인 채용 한파 속에서도 AI 개발자에 대한 수요와 보수 수준은 크게 상승하고 있습니다. AI 개발자의 평균 연봉은 일반 개발자 대비 약 1.6배 높게 형성된 것으로 나타났습니다. 핵심 AI 인력을 확보하기 위한 기업 간 보상 경쟁이 더욱 심화되는 양상입니다.",
+          "impact": "핵심 AI 및 IT 인력의 이탈을 막기 위해 타깃형 직무 보상 체계와 보상 경쟁력을 재정립해야 합니다."
+        },
+        {
+          "title": "10대 게임사, 인력 효율화 칼바람에도 ‘AI 인재’ 늘린다...R&D부터 아트까지 인력 수혈 박차",
+          "source": "소비자가 만드는 신문",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tWUtGaWhjQUd5Y0JRYlR1MGUwdEc2WHJ3RmxtdFB2UGNZRGw1dy12dTdQeDJqRXBubW1SX3RWOENhZHRNWWRiRGxucHFyS0dzNnFZNVRHUHQtVTVWTHJPZzZ4LTVreFpOUUltSTFnNl8tWjg?oc=5",
+          "publishedAt": "2026-12-20T21:10:00.000Z",
+          "category": "market",
+          "summary": "주요 IT·게임 기업들이 전반적인 인력 효율화를 진행하면서도 AI 인재 채용은 확대하고 있습니다. R&D 영역뿐만 아니라 제품 디자인 및 아트 분야까지 AI 전문 인력 수혈에 박차를 가하고 있습니다. 이는 구조조정 기조 속에서도 미래 핵심 역량 투자는 지속함을 보여줍니다.",
+          "impact": "전사적 인력 효율화 기조 속에서도 핵심 AI 직군에 대해서는 핀포인트 채용 채널을 유지할 필요가 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "AI 시대, 기업은 ‘열정’보다 ‘꼼꼼함’ 본다…15년 새 달라진 인재상",
+          "source": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GUHpsMm52Z1A1eTAyeUxacjdsanl2UWpGZkY4THVNMXpnTHpNdVE2M0dQbzk4ZHNWUnQxRVptR3BhMld3ak5pOW5tNVZLMER2TlpFYlNPSTk4bU5DOE8wSksxMlZ6NU42M29QWVZPYnRldmdWZnfSAWZBVV95cUxOenJ1M3ZHNmI5OTZLc0hYRDhmVXF1dzBWeGZld0RhYnNLYkpvX1UxNkpTV0lka01DR1M0THAzRmZlbmVMQ0puU1l1WFpUSmY4NVRtZzFYZlh1dF9HQ1dnWXFVWVRQWnc?oc=5",
+          "publishedAt": "2026-12-21T00:43:52.000Z",
+          "category": "trend",
+          "summary": "AI 기술 보급으로 기업이 요구하는 인재상이 단순한 열정 중심에서 꼼꼼함과 정밀성 중심으로 변화하고 있습니다. AI 툴의 결과를 검증하고 세밀하게 오류를 잡는 역량이 업무 성과를 좌우하기 때문입니다. 이에 따라 인재 채용과 평가 기준에서도 검증 및 정밀 수행 능력이 중시되고 있습니다.",
+          "impact": "채용 면접 및 직무 평가 기준에 AI 활용 결과물에 대한 검증 역량 평가 항목을 신설하는 방안을 검토해야 합니다."
+        },
+        {
+          "title": "업무 효율 높인 AI, 직장 내 괴롭힘의 새 변수로",
+          "source": ":: 위즈경제 ::",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qWFdfRUw3TDFNVVJzZlhkbzA0LWZ5ekd6UXpJRm5fOW11MTdsZGVzSk50VHMwSko1MF9kbWxCSEo2WEw0YjF6dENvYzNvcHgwcENlNw?oc=5",
+          "publishedAt": "2026-12-18T08:00:00.000Z",
+          "category": "trend",
+          "summary": "업무 현장에 AI 툴 도입이 늘어나면서 AI 활용 능력 격차가 직장 내 괴롭힘의 새로운 원인으로 부각되고 있습니다. 툴 사용에 미숙한 동료를 배척하거나 과도한 생산성을 요구하는 행위가 조직 갈등을 유발할 수 있습니다. 기술 도입과 함께 건강한 조직문화를 유지하기 위한 가이드라인 필요성이 제시됩니다.",
+          "impact": "AI 툴 도입 과정에서 발생할 수 있는 직무 스트레스 및 갈등 예방을 위한 사내 에티켓 가이드라인을 마련해야 합니다."
+        },
+        {
+          "title": "주 4.5일제 금요일 조기 퇴근 운영 기준",
+          "source": "코리아비즈니스리뷰",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVdYRGh0SkFOczRhbzBNUEpDTV9DRVVXX19wYkpXNFhVa3VfbmwzbnkwRUZmaWp6QlpJNWQxUFJ6azJ6MlN0ZzJaTlNwblFwV1A0cW1iU1NLalloekpRcVQzMlcyR3BJZl9RUGF2Q24wLUNOWjM3T21fSDZWcG1jVnZuT0tmckRNMTdPRQ?oc=5",
+          "publishedAt": "2026-12-20T22:25:59.000Z",
+          "category": "trend",
+          "summary": "주 4.5일제 및 조기 퇴근제 운영 시 고려해야 할 근로시간 산정 기준과 협업 가이드라인이 정리되었습니다. 유연근무제 성공을 위해서는 업무 연속성 유지와 명확한 복무 규정 설정이 필수적입니다. 실질적인 근로시간 관리와 효율적인 시공간 활용이 전제되어야 합니다.",
+          "impact": "조기 퇴근 등 유연근무제 도입 시 코워크 업무 가이드라인과 근로시간 기록 관리 절차를 사전에 정비해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "AX 직접 구축, 만들 땐 싸고 유지할 땐 비싸다 - 마케팅 - 정보공유",
+          "source": "아이보스",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hN2djR3RqYmlvZ2NPam1WQkZLalZpOWtKeGZIQUxFbGlxZGhiVGczRkxpNXU4VHJ0S1BKQl9LVmxjdGM5TTJtU1lhZ250a3M?oc=5",
+          "publishedAt": "2026-12-20T23:00:37.000Z",
+          "category": "industry",
+          "summary": "기업의 AX(AI 전환) 추진 시 자체 구축 방식이 초기 비용은 낮지만 장기 유지보수 비용은 더 높다는 분석이 나왔습니다. 구축 이후 데이터 연동과 모델 업데이트 등 지속적인 운영 비용이 핵심 변수로 지목되었습니다. 솔루션 도입 및 개발 시 총소유비용 관점의 접근이 강조됩니다.",
+          "impact": "자사 SaaS 제품의 AI 기능 고도화 시 인하우스 개발과 외부 솔루션 연동 간 유지보수 비용을 추정해 볼 필요가 있습니다."
+        },
+        {
+          "title": "인크로스, 커머스 밖에서 찾은 광고 시장…크리테오 신규 비즈니스 매출 125% 증가",
+          "source": "벤처스퀘어",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VODlYSkhOaDNKUGVON1FyTWNoQlF4TnZ4dFplWVlWeDM5RUh2OGVHcTQzR1dzR3l2TXFLYWItZk9WM25tM29NZHg1WWRyMUU?oc=5",
+          "publishedAt": "2026-12-18T05:08:50.000Z",
+          "category": "industry",
+          "summary": "인크로스가 신규 미디어 및 광고 파트너십 확대를 통해 크리테오 관련 비즈니스 매출이 125% 증가했습니다. 커머스 외 영역으로 광고 매체를 다변화한 전략이 주요 성장 요인으로 분석됩니다. 디지털 마케팅 솔루션 시장에서의 파트너십 체결 중요성이 커지고 있습니다.",
+          "impact": "디지털 마케팅 시장의 파트너십 확대 동향을 모니터링하여 자사 마케팅 SaaS의 신규 기능 연동 전략에 참고해야 합니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "인사기획",
+      "note": "AI 툴 도입 확대에 맞춰 정밀성 중심의 인재상과 평가 기준을 재정립하고, AI 활용 격차로 인한 조직 갈등 예방 가이드라인을 수립할 필요가 있습니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "AI 핵심 개발 직군의 보상 경쟁력을 점검하는 한편, 성별 임금 차별 방지와 복리후생비 비과세 요건 검토를 통해 세무·노무 리스크를 줄여야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "육아휴직 대체인력 채용 시 근로계약 해지 조건을 구체화하고, 핵심 AI 인재 확보를 위한 핀포인트 리크루팅을 강화해야 합니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "AI 툴 적응 미숙에 따른 직무 스트레스를 줄이고 조직 생산성을 높일 수 있도록 사내 AX 활용 역량 교육 체계를 마련해야 합니다."
+    },
+    {
+      "part": "노무",
+      "note": "정년연장 추진단 신설 등 법제도 동향을 주시하면서 직장 내 괴롭힘 신고자 인사평가 시 불이익 처우 논란이 발생하지 않도록 평가 객관성을 담보해야 합니다."
+    }
+  ]
+}
