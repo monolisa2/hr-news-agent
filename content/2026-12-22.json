@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-22",
+  "label": "2026년 12월 22일 (화)",
+  "issue": 80,
+  "generatedAt": "2026-12-22T01:23:10.600Z",
+  "headline": "AI 조직 전환 가속화 속 노무 리스크 점검 및 실무형 인재 확보 부각",
+  "lede": "AI 기술 도입으로 인한 채용 시장 변화와 전사적 AI 내재화 노력이 가속화되는 한편, 단시간 근로자 휴게시간 규정과 장시간 근로에 따른 고발 등 노무 관리 리스크가 고조되고 있습니다. 또한 정년 연장 논의 및 노동법 개정으로 노사 관계 불확실성이 증대됨에 따라 인사팀의 법제도 대응과 실무 역량 중심의 인재 영입 전략이 요구됩니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "1일 4시간 근무자 휴게시간 선택권 시행…HCG ‘제이드’, 맞춤 근태 관리 구현",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TbGVHYmFWRFJ0TXVXSE5uaXNYRGwwZVZxcy1udVdheFRyWG44Vm82cEFYVnllVkdMQjlGMF9PeTVzbXRBaUw0VTRSOE50NmNZMnhvMnJR?oc=5",
+          "publishedAt": "2026-12-22T00:11:52.000Z",
+          "category": "law",
+          "summary": "단시간 근로자인 1일 4시간 근무자의 휴게시간 선택권 관련 제도가 시행됨에 따라 맞춤형 근태 관리 필요성이 대두되었습니다. HR 솔루션 기업 HCG의 근태 관리 시스템 '제이드'는 4시간 근무자의 휴게시간 선택을 유연하게 반영할 수 있도록 전용 기능을 구축했습니다. 이에 따라 기업들은 개정된 휴게시간 규정에 맞춰 소정근로시간 설정 및 근태 시스템 대응 현황을 점검해야 합니다.",
+          "impact": "단시간 근로자의 휴게시간 선택권 적용에 맞춰 사내 근태관리 시스템 규정과 수당 계산 방식이 적절히 반영되어 있는지 즉시 확인해야 합니다."
+        },
+        {
+          "title": "[단독]DL이앤씨 노조 “밤샘 근무로 주 75시간 일하고 수당·휴가도 없어”…근로기준법 위반 고발",
+          "source": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DX0pjcE5wWVk2QjZCOE9zNHg2UUVNVm82cVpDTWNDZDdmSjg3Z1NKWDlvNWc5ZW9zVEpMSXhNNnZGMjhCSnVCV0lub1Uyc3VNYjcxWmVzbHZJUdIBX0FVX3lxTFBXTWs2anNlUlJZNk0xaUU3b3JWY08tOTltd1kwWW9HSmxDMGpzNVhXaWVGeWEza0pEUkRnT2U2WnZnc3JyOXU1TklqYVJhc3I2SXpzdVM1cXMtVzNfTTkw?oc=5",
+          "publishedAt": "2026-12-21T05:00:00.000Z",
+          "category": "law",
+          "summary": "DL이앤씨 노조가 야간 밤샘 근무 강요와 주 75시간 초과 근로, 연장 수당 및 휴가 미제공 등의 혐의로 사측을 고용노동청에 고발했습니다. 노조 측은 현장에서 공기를 맞추기 위해 노동자의 안전과 법정 근로시간 한도를 무시한 무급 혹사가 자행되었다고 주장했습니다. 고용노동부는 중대재해 발생 및 장시간 근로의 구조적 원인에 대한 조사를 진행하고 있습니다.",
+          "impact": "야간 근무나 긴급 프로젝트 진행 시 연장근로 한도 위반 및 수당 미지급 리스크가 발생하지 않도록 전사 출퇴근 기록 및 근태 관리 실태를 긴급 점검해야 합니다."
+        },
+        {
+          "title": "\"노봉법에 정년연장까지… \"노사 관계, 내년이 더 불안\"",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjck9LUFc1RzZ4MlR2X3kyVm1QN2M2RFMxSzF6d2NsLTJEMGhFaS10WWgtamF0QklGZGxTZWJtUXZrUTNkVXNiREdOSnY0Y18zNVJJOFFpVGo5T2lKS3BPcmR0YjZfYXpZVW8zatIBckFVX3lxTFBzTVRvV2dVVVA2SVdmeDQ0QnZqWkF2SV83clpnQl9fd0JsNVpVNzVmRTFzYnFSdWM1NU0wNmc0Tl9IZnVuUVp0U2VIb1ZrU21ma09Tckd3Mzc0RWZadTN1YTNoTGxQNThpTm5BTmNVcU1LQQ?oc=5",
+          "publishedAt": "2026-12-21T19:02:00.000Z",
+          "category": "law",
+          "summary": "국내 기업의 74%가 노조법 개정안과 정년 연장 논의 등 입법 환경 변화로 인해 내년 노사 관계가 한층 더 불안해질 것으로 전망했습니다. 기업들은 관련 법률 통과 시 성과급 지급 요구 증대와 노사 갈등 심화, 인건비 부담 증가를 주요 경영 리스크로 꼽았습니다. 노동 관련 입법 불확실성이 지속되면서 기업의 노무 관리 방안 수립에 부담이 더해지고 있습니다.",
+          "impact": "정년 연장 및 노동 법안 개정 향방을 지속적으로 모니터링하면서 내년도 임금협상 및 노무 관리 시나리오를 미리 검토할 필요가 있을 것으로 예상됩니다."
+        },
+        {
+          "title": "정년은 늘리고, 청년 몫은 사라지나…고용 입법 엇박자",
+          "source": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MTHZDcDNfWVBFR2tNV2RQXzdLRzJXbC1FUXdPMk1MTTZNUVJ3eUdMWkRfeHRPUDFJb2ZtWlV3MFczWG9jT1dvLTRRSVF6V0VOMFHSAVNBVV95cUxOMHFWVGtXYXo4MTNMQzVJbVJxcFlaT0pJSTNnMFVEdWdram5QZm1jZzB0bW04dDlsR0NZUU9aSE02Q3l2OWVoWnd6Y0kta2paR1FjMA?oc=5",
+          "publishedAt": "2026-12-21T01:21:34.000Z",
+          "category": "law",
+          "summary": "법정 정년 연장 추진과 청년 고용 촉진 정책이 충돌하면서 고용 입법 간의 엇박자에 대한 지적이 이어지고 있습니다. 정년 연장이 의무화될 경우 기업의 인건비 부담이 가중되어 신규 청년 채용 여력이 위축될 수 있다는 논란이 커지고 있습니다. 세대 간 고용 갈등을 완화하기 위한 임금체계 개편과 정부 차원의 보완책 마련이 논의되고 있습니다.",
+          "impact": "정년 연장 입법화 가능성에 대비하여 직무급제 전환이나 임금피크제 설계 등 중장기 임금 체계 개편 방안을 미리 검토할 필요가 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "직장 내 괴롭힘 기관마다 결론이 다르다고?",
+          "source": "로톡",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qVjg1Wl9zeVlJUkJuWEhwc0NuTEJsSWpGaV9aOHBpY2FhWllFcENkX191cDFvVEFCYklKTGFHRG5Pc05rS3JHSHZycHUxWlE?oc=5",
+          "publishedAt": "2026-12-21T11:56:07.000Z",
+          "category": "case",
+          "summary": "직장 내 괴롭힘 신고 사안에 대해 사내 조사기관, 노동위원회, 고용노동부 등 관련 기관마다 판단 기준과 결론이 다르게 나타나는 사례가 늘고 있습니다. 행위의 지속성이나 업무상 적정 범위에 대한 판단 기준이 기관별로 상충하면서 조치 이후 법적 분쟁으로 이어지는 경우가 발생합니다. 이로 인해 사내 조사 및 조치 과정에서의 객관성과 명확한 내부 기준 마련이 강조되고 있습니다.",
+          "impact": "사내 직장 내 괴롭힘 고충 접수 시 판례와 노동부 가이드라인에 기반한 객관적인 조사 절차를 준수하고 필요시 외부 전문가를 활용해 리스크를 줄여야 합니다."
+        },
+        {
+          "title": "[노무사 칼럼] 반복적인 직장 내 괴롭힘 신고, 징계사유가 될 수 있을까?",
+          "source": "시사일보",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwZ0p3RE9MbGNYdFRkc21FT0h5SjBBZWQwQjFNVUZwY3hEbXJVOEpGR1ZsLVZpVTRQdFNob1Z4RXNNRkhmN1JsS2xiWE8?oc=5",
+          "publishedAt": "2026-12-21T04:46:00.000Z",
+          "category": "case",
+          "summary": "동일한 사안에 대해 객관적 근거 없이 반복적으로 직장 내 괴롭힘을 신고하는 행위에 대해 사내 징계를 적용할 수 있는지가 노무관리의 이슈로 제기되고 있습니다. 반복적·악의적 신고는 조직 내 갈등을 심화시키고 고충 처리 자원을 남용할 위험이 있습니다. 다만 징계 처분을 진행할 때 고충 처리 권리 침해 논란이 발생할 수 있어 신빙성과 권리 남용 여부를 신중히 검토해야 합니다.",
+          "impact": "악의적이거나 반복적인 허위 신고에 대한 처리 기준과 징계 양형을 취업규칙 및 사내 고충처리 규정에 명확히 반영해 두어야 할 것으로 추측됩니다."
+        },
+        {
+          "title": "[단독] 채용 플랫폼 웍스피어, 근로기준법 위반 시정명령…구조조정 차질 빚나",
+          "source": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80WXE2RU5sWDlJN2lfZDIzUHZnMUFyZkxYX2xNb1REUFE5VEpQMHBIcUVONmVGb1RHY0V6cERBVmJHY29UMVlnNjIwYjg5VGxIcjJOd21yMUhybXNP?oc=5",
+          "publishedAt": "2026-12-21T04:58:00.000Z",
+          "category": "case",
+          "summary": "채용 플랫폼 기업 웍스피어가 인력 구조조정을 추진하는 과정에서 근로기준법 위반 혐의로 고용노동부로부터 시정명령 조치를 받았습니다. 행정 관청의 시정명령으로 인해 회사가 계획했던 구조조정 및 인력 감축 일정에 차질이 발생했습니다. 사업 축소나 구조조정 진행 시 관련 노동 법률상 요건과 절차를 철저히 준수해야 함을 보여줍니다.",
+          "impact": "인력 효율화나 조직 재편 추진 시 근로기준법상 해고 및 권고사직 절차 기준을 철저히 준수하여 법적 시정명령이나 분쟁 위험을 방지해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "AI에 좁아진 취업문…글로벌 기업 기술직 채용 29% 줄었다",
+          "source": "중앙이코노미뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vc2lOQWMtSTRvNW0xNlNjT3pLN0hiNU5sS0pYNjZLNU9TSFNSMUJlVXc1aUoyV2p6MnVmaFRMeDJTQUZHMHlaQkpjcUlhTXREd1prb0lxYTVvTG41cG5HTkZVZ0MzTzMyaXJFN2VvSWk3UQ?oc=5",
+          "publishedAt": "2026-12-22T00:01:29.000Z",
+          "category": "market",
+          "summary": "AI 기술 도입 확산 영향으로 글로벌 기업들의 기술직 신규 채용 규모가 29% 감소한 것으로 나타났습니다. AI가 기존 인력의 업무 생산성을 일정 부분 대체함에 따라 기술 직군에 대한 신규 채용 문호가 좁아지고 있습니다. 이에 따라 단순 기술 개발 능력보다는 AI 활용 능력 및 차별화된 직무 역량을 갖춘 인재 발굴이 중요해지고 있습니다.",
+          "impact": "개발 직군 채용 시 수량적 확대보다는 AI 활용 능력을 기반으로 높은 생산성을 낼 수 있는 인재 중심 채용 전략 체계로 전환할 필요가 있습니다."
+        },
+        {
+          "title": "‘열정’보다 ‘꼼꼼’, 15년 새 달라진 채용공고 속 인재상",
+          "source": "플래텀(Platum)",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HUHdLSklZX0E3ZFhIbVZDem9UMDdqR240ME1ab2JhT1VibXZJZFA3R3JlQnZSVm1JLTkzV3FqWkRtSUdialFXXw?oc=5",
+          "publishedAt": "2026-12-21T06:52:38.000Z",
+          "category": "market",
+          "summary": "지난 15년간 채용 공고를 분석한 결과 기업들이 요구하는 주요 인재상이 '열정' 중심에서 '꼼꼼함'과 '실무 역량' 중심으로 변화했습니다. 과거에 비해 구체적이고 실질적인 업무 수행 능력과 오류 없는 직무 적응력을 선호하는 경향이 강화되었습니다. 이는 기업들이 채용 즉시 현장에 투입 가능한 검증된 실무형 인재 영입을 선호함을 나타냅니다.",
+          "impact": "영입하려는 마케팅 및 개발 직군의 채용 공고 작성 시 추상적 키워드 대신 구체적인 실무 역량 기준과 과업 내용을 명시하도록 공고 양식을 개정해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "지마켓, 임직원 대상 'AI 컨퍼런스'…\"조직문화 혁신\"",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PVDhoS0dESEZLZGc0N2ZTVHJNYzRrZGdYSHBrV180azQ5OVBMOU1IN091bHd5Ri1ELXVMZVZzaUdJRkpiaVpQSF9IOHdkUkgtVWR6SVh3?oc=5",
+          "publishedAt": "2026-12-22T00:57:24.000Z",
+          "category": "trend",
+          "summary": "G마켓이 임직원을 대상으로 AI 컨퍼런스를 개최하며 전사 차원의 AI 기반 업무 혁신과 조직문화 개편에 나섰습니다. 이번 컨퍼런스를 통해 전 직원의 AI 기술 활용 역량을 끌어올리고 'AI 네이티브' 조직 구조를 만들고자 합니다. 유통 및 IT 업계 전반에서 업무 효율성을 높이기 위한 AI 내재화 노력이 점차 활발해지고 있습니다.",
+          "impact": "사내 AI 툴 활용 촉진과 역량 강화를 위해 전사 차원의 AI 체계적 학습 프로그램이나 숏폼 워크숍 도입을 검토할 만합니다."
+        },
+        {
+          "title": "CEO 95% AI 혁신 기대, 실제 달성 7%...2027년 최우선 과제는 AI·사이버보안 대응",
+          "source": "지티티코리아",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91RWdqMzVfREdHZDNpSE1JTUdad2JzaGxlaVFJbUd6ZVg3TUtIT0FGamRQcFEtOVNHSGJHYkNmWFBObnlSR1dIUzFXX01QVlk2bzNqNlRxX082N0JQT013aGpEOHV1cExJOXc?oc=5",
+          "publishedAt": "2026-12-21T15:00:00.000Z",
+          "category": "trend",
+          "summary": "글로벌 CEO의 95%가 AI를 통한 혁신을 기대하고 있지만 실제로 성과를 달성했다고 답한 비율은 7%에 그친 것으로 조사되었습니다. 기업 리더들은 2027년까지의 최우선 과제로 AI 활용의 실질적 성과 창출과 사이버 보안 대응을 꼽았습니다. 기대치와 실질 성과 간의 격차를 줄이기 위한 조직 차원의 실용적 AI 적용 전략이 필요해지고 있습니다.",
+          "impact": "임직원의 AI 툴 도입에 그치지 않고 실제 업무 생산성 향상(KPI)을 측정·평가할 수 있는 평가 체계를 도입할 필요가 있을 것으로 추측됩니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "KT나스미디어, ‘2027년 디지털 미디어 & 마케팅 전망’ 보고서 발간",
+          "source": "이코노뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCSEVyaVA5bTdCRENtX0hYUk1jb2RCa0RGNjBGWlh1eDd3WWExNHdPRjJSMVF3a2F5V29WSGp3UkExX3djYXEzYXExNExsblZQRk8xVk02UC1ZQ2ZNWUVMVkR6eDQzcDhJTFVJcmVoSQ?oc=5",
+          "publishedAt": "2026-12-22T00:30:00.000Z",
+          "category": "industry",
+          "summary": "KT나스미디어가 발간한 보고서에 따르면 내년도 디지털 마케팅의 핵심 키워드는 '크로스오버'와 AI 기반 커머스 전환으로 나타났습니다. AI 에이전트가 생필품 구매부터 결제까지 대행하는 등 마케팅과 기술의 통합 현상이 가속화될 전망입니다. 디지털 미디어 환경의 변화에 따라 마케팅 생태계 및 관련 솔루션 지형의 재편이 예상됩니다.",
+          "impact": "마케팅 SaaS 제품 경쟁력을 유지하기 위해 AI 에이전트 연동 기술을 구현할 전문 개발 인력의 채용 및 내부 배치를 강화해야 할 것으로 예상됩니다."
+        },
+        {
+          "title": "오픈AI, 마케팅 전 과정 지원하는 ChatGPT 플러그인 공개",
+          "source": "아이보스",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oUkUtYldSSjlPMmJ1dXcxUUZTa2xVaDltUEJaSDQ0bTlGOTlneF94MFdIX0ZlWEVZd1c0TzZCRjJmeW9xTkNlaTdrcEFsUFk?oc=5",
+          "publishedAt": "2026-12-21T09:18:33.000Z",
+          "category": "industry",
+          "summary": "오픈AI가 마케팅 계획 수립부터 콘텐츠 제작 및 실행까지 전 과정을 지원하는 새로운 ChatGPT 플러그인을 선보였습니다. 생성형 AI 솔루션이 마케터들의 실무 작업을 직접 자동화하면서 마케팅 소프트웨어 업계의 지형 변화가 빠르게 일어나고 있습니다. 마케팅 솔루션 시장 내 AI 기능 탑재 및 기술 결합 경쟁이 가속화되는 양상입니다.",
+          "impact": "자사 마케팅 SaaS의 AI 기능 개발 가속화를 위해 관련 엔지니어링 인재에 대한 보상 경쟁력과 기술 지원 체계를 점검할 필요가 있을 것으로 전망됩니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "인사기획",
+      "note": "AI 도입 기대 대비 성과 격차를 줄이기 위해 임직원의 AI 툴 활용 실질 성과를 측정하는 평가 요소 도입과 조직 설계를 검토해야 합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "정년 연장 추진 및 노사 관계 불확실성에 대비하여 직무 중심 임금체계 개편 및 인건비 부담 완화를 위한 보상 구조 검토가 요구됩니다."
+    },
+    {
+      "part": "채용",
+      "note": "기술 직군 채용 축소 및 실무 중심 인재상 변화에 맞춰 AI 활용 역량과 꼼꼼함을 객관적으로 검증할 수 있는 채용 공고 및 평가 가이드라인을 정비해야 합니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "사내 AI 기술 내재화를 촉진하기 위해 G마켓 사례와 같이 전사 차원의 AI 활용 교육 체계 및 사내 컨퍼런스 프로그램을 기획할 수 있습니다."
+    },
+    {
+      "part": "노무",
+      "note": "단시간 근로자의 휴게시간 선택권 적용에 따른 근태 관리 점검 및 야간·연장 근로 시 수당 미지급 등 노무 리스크를 예방하기 위한 전사 근태 실태 조사가 필요합니다."
+    }
+  ]
+}
