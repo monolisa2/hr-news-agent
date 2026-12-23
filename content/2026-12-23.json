@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-23",
+  "label": "2026년 12월 23일 (수)",
+  "issue": 81,
+  "generatedAt": "2026-12-23T01:03:03.489Z",
+  "headline": "AI 도입에 따른 채용·평가 변화와 유연근무·노무 이슈 점검",
+  "lede": "AI 기술 활용이 초급 개발자 채용 감소 및 AI 기반 성과 평가 등 HR 실무 현장에 직접적인 영향을 미치고 있습니다. 한편 정년 연장 입법 논의와 모성보호제도 준수, 유연근무제 실질 활용 등 기본 노동법제 및 조직문화 관리 역량도 함께 요구됩니다. 마케팅 SaaS 기업 인사팀은 AI 환경에 맞춘 인재·평가 전략 수립과 노무 리스크 점검을 병행해야 합니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "[2027전망] '65세까지 일하는 시대' 오나…정년연장 입법 분수령",
+          "source": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pQXp2ZE1ma0ZvYm9CdlZrRUVBZ3RWenRXa2RQUkpERWhqcnJvcE9tUWtBZHgtR3VKU095djhUelItZUNtb0VDYklnZk9Ua2RnLWJwNkYwTi1CMTjSAWBBVV95cUxPQmpFZE5DekFjcW9VVTVMTzNjdVNiTk52eURTTkM0NTYyUGNpbHc3M1hYVTlXaWdIemlVYzI5cUJaOFRxOHhseW1QWXE2Ylg1VGdIb2JjSG9yZlVsWjlSbGU?oc=5",
+          "publishedAt": "2026-12-22T22:11:16.000Z",
+          "category": "law",
+          "summary": "2027년을 앞두고 65세 정년 연장 관련 입법 논의가 주요 분수령에 도달했습니다. 정년 연장이 대기업이나 정규직에만 혜택이 집중되지 않도록 고용 상생 방안 마련이 핵심 쟁점으로 떠올랐습니다. 노사 간 협의와 정부 정책 방향에 따라 기업의 중장년 인력 운용 전략 수정이 불가피할 전망입니다.",
+          "impact": "정년 연장 법안 진행 상황을 모니터링하고 중장년 인력의 직무 재설계 및 임금체계 개편안을 선제적으로 검토해야 합니다."
+        },
+        {
+          "title": "육아휴직 쓰기 전 사직서 써야?...노동부, GC녹십자MS 직권조사 착수",
+          "source": "간호사신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtYTMxd0Q3YWVNNGdqa2pCZ2ZqbWZJeVNNWi12bS1uN21kbkwtc3VfSlVyNWFFUFdPcU1YcnVlcmlIbVQ4N1pENDQtMHBsNF9NZFAxa2ozYzc1bkFteEp6ZWZWeVEwVGx3SmJJYzF3?oc=5",
+          "publishedAt": "2026-12-22T08:47:17.000Z",
+          "category": "law",
+          "summary": "고용노동부가 육아휴직 사용 전 사직서 제출을 요구했다는 의혹이 제기된 기업에 대해 직권조사에 나섰습니다. 정부는 모성보호제도 이용을 방해하거나 이로 인해 불이익을 주는 행위에 대해 감독 조치를 한층 강화하고 있습니다. 법적 의무 사항에 대한 기업의 사내 절차 준수가 강조되는 시점입니다.",
+          "impact": "육아휴직 및 모성보호제도 신청 과정에서 법적 위반 요소나 불이익 조항이 없는지 사내 절차를 재점검해야 합니다."
+        },
+        {
+          "title": "[결산] 노란봉투법 타결률 3.6%·성과급 이원화 판결, 2026 노동·노사 7대 이슈",
+          "source": "아웃소싱타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vOFdrVzJYeWVRcXBJR3o4bE1DcVdoUGlFWWRnelpueTdNblZ3Zl85Z0tQV0gzdmpsUmM2WGVQOU14c2F3OXBmcUdaWE1NTUpnSnJVcmN2azlJMXZrbmw5NElmQVh4X0R5dkdEZVNCeGdIUQ?oc=5",
+          "publishedAt": "2026-12-22T21:00:00.000Z",
+          "category": "law",
+          "summary": "2026년 노동 및 노사 관계 7대 이슈 결산에서 노란봉투법 처리와 성과급 판결 등이 주요 항목으로 정리되었습니다. 통상임금 범위와 성과급 산정 방식에 대한 법원 판결이 기업 보상 체계 관리에 지속적인 영향을 주고 있습니다. 법적 불확실성에 대비하여 정교한 노무 체계 마련이 요구됩니다.",
+          "impact": "성과급 관련 주요 법원 판례 및 노동 법제 이슈를 확인하여 사내 취업규칙과 보상 규정의 법적 리스크를 검토해야 합니다."
+        },
+        {
+          "title": "‘이해욱 회장 갑질’ DL이앤씨 사면초가… ‘중대재해 추락사’ 압수수색 강제수사",
+          "source": "한국증권신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Lay1OeXBYOWZycFd4LVg4NGxqdU40RWlILURpZzY4c1NQUmRCWWFZbzRnLXNhc0l2RkhXaThMTU5uNzF1RUJpY0ZFUHlTRGVMekJVa2QzaWpuZ21OSjhKZk9tdFY5UTlQdGo4?oc=5",
+          "publishedAt": "2026-12-22T22:36:21.000Z",
+          "category": "law",
+          "summary": "노동당국이 추락사고 등 중대재해가 발생한 건설사에 대해 압수수색 등 강제수사를 진행했습니다. 최고경영자의 안전보건 확보 의무 이행 여부와 조직 내 안전 관리 상태가 집중 조사를 받고 있습니다. 중대재해처벌법 적용 강화에 따라 사업장의 실질적 안전 관리 체계 구축이 필수적입니다.",
+          "impact": "사내 안전보건 관리 책임 및 관련 이행 실적 문서화 현황을 철저히 점검하여 중대재해 관련 법적 의무를 이행해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "한국장애인개발원, 직장 내 괴롭힘 예방·대응 우수사례 공공기관 중 유일 선정",
+          "source": "배리어프리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16TDIzWE5SNUNSN3BhVGI5ZDIyN24xV3BTa2xfRFJjbmRkRHJXOUtORHlXMWpNWWppM0ZGUHJRMkF6TTZBd0NVSGFhRlVGZ0lvdWZvNGFtRDF2d0Q5dEItakNSSG5FR0Y5cjVheE9LRjIzRHM?oc=5",
+          "publishedAt": "2026-12-22T13:14:30.000Z",
+          "category": "case",
+          "summary": "한국장애인개발원이 직장 내 괴롭힘 예방 및 대응 우수사례로 공공기관 중 유일하게 선정되었습니다. 사건 예방 체계와 피해자 보호 및 철저한 조사 절차를 구축한 점이 긍정적인 평가를 받았습니다. 직장 내 괴롭힘 발생 시 체계적이고 실효성 있는 대응 가이드라인 준수가 중요해지고 있습니다.",
+          "impact": "사내 직장 내 괴롭힘 신고 절차와 피해자 보호 조치 매뉴얼이 실질적으로 작동하는지 재점검할 필요가 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "AI 코딩 도구 도입했더니… 글로벌기업 초급 개발자 채용 40% 줄었다",
+          "source": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EcTBJTXlYWWl1VmdoUEtJazd3UXU5OTYzVlZpZ0FuVXp0ak53RnNNb0h2a2pFUnU4Q1NGcHRPWG9IXzRtWlJlVmRoLThnQlNCOWNKXzZ1c3hFZ0t6NW1nUFoxWEJFSnoxZmhza2dZTnA1ei1CWFHSAWZBVV95cUxQQXRGYWJDcE1iaUtQMVhMNHpSN0ZCYTlkQ1MzaDUtQWc3OXBBMUlicmZERnB0Rzh0ZjNDd2FNa1FwYU1yRnN5OUlQS0pCaTA3bWI4NTAxa1pXQ2tvdmVfdWpYTXUzVFE?oc=5",
+          "publishedAt": "2026-12-22T15:30:00.000Z",
+          "category": "market",
+          "summary": "글로벌 기업들이 AI 코딩 도구를 적극 도입하면서 초급 개발자 채용 규모가 약 40% 감소한 것으로 파악되었습니다. 신입 개발자가 수행하던 기초 업무를 AI가 대체함에 따라 인력 수요가 숙련 개발자 중심으로 이동하고 있습니다. 이에 따라 IT 기업의 인재 채용 및 신입 육성 방식의 변화가 요구됩니다.",
+          "impact": "AI 코딩 도구 보급 수준에 맞춰 초급 개발자의 직무 역량 요건을 재정의하고 채용 및 교육 전략을 재조정해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "유연근무 도입 기업 35%는 이용자 '0명'…제도가 일터에 닿으려면",
+          "source": "토큰포스트",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FSmRmVEJpZ3U1YzlYQmdycm1LSWx2SXUwMnJCR3hNbzVHVFFPYU5hNXcxQ04tRDVYMEF2c1VpUWNCMXdEaGk4WWJPSmwySjU0bGVaaERiQdIBXEFVX3lxTE1mREVtYkhXMjE0U25ISHlfTkppSUM4ak5VTWxvSzNhcUZYU1ZxWHJDUUtLd2I1dmE0S3dINl9URU5sMGM2QTg1SWlGdGlMU0hDa0JFd0s1WWtXYndP?oc=5",
+          "publishedAt": "2026-12-23T00:14:05.000Z",
+          "category": "trend",
+          "summary": "유연근무제를 도입한 기업 중 35%는 실제 제도를 이용하는 직원이 전혀 없는 것으로 조사되었습니다. 제도적 기반은 갖추어졌으나 조직 내 눈치 보기 문화 등으로 인해 활용이 저조한 실정입니다. 유연근무제가 실질적으로 정착하려면 단순 도입을 넘어 조직 문화 개선 노력이 필요합니다.",
+          "impact": "사내 유연근무제 실질 활용률과 장애 요인을 조사하여 직원들이 부담 없이 제도를 활용할 수 있는 조직 문화를 정비해야 합니다."
+        },
+        {
+          "title": "[내궁내정] 당신의 인사고과표(KPI)에 AI가 들어왔다 \"AI가 연봉까지 결정\"…‘일 잘하는 직원’의 기준이 바뀐다",
+          "source": "뉴스스페이스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qRGJFM1paeEpjZnpNNVdvbFlPX0JkM0ZEdFZBRmphY0x2S1lVTFNRQ1dYRmFRVDlkYmowR20xR0VUcVZaSGk3WFRHcDJZZERJVjdJNm5ZUlllNmc?oc=5",
+          "publishedAt": "2026-12-22T16:01:00.000Z",
+          "category": "trend",
+          "summary": "기업의 인사고과 및 KPI 평가 과정에 AI 기술을 도입하는 사례가 늘고 있습니다. AI가 일하는 방식과 업무 데이터를 분석하여 성과 측정과 연봉 결정에 활용되는 흐름이 형성되고 있습니다. 이에 따라 IT 업계 전반에서 일 잘하는 직원에 대한 정의와 평가 기준이 변화하고 있습니다.",
+          "impact": "AI 성과 평가 및 KPI 반영 추이에 맞춰 평가 수용성과 객관성을 높일 수 있는 인사평가 가이드라인을 정립해야 합니다."
+        },
+        {
+          "title": "HRCap, '들쭉날쭉 없는' AI 채용 평가 美 특허",
+          "source": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnFIdnVVVTIxT0RDRXQ3V3JVYTBxVDg2czNDVU1IWURVVy10b3VkYjhJNHU3QWpIVElMUHR1eVZSQTRUSF9vXzFTNjJ5ZHhIa04wMkhVM1NkZGdKaWRrQVhVV21Uckk1VnQzbk81WGlySTA2Nl9VbllFZjVxQUY1dQ?oc=5",
+          "publishedAt": "2026-12-22T23:09:06.000Z",
+          "category": "trend",
+          "summary": "HR 솔루션 기업 HRCap이 평가 주관을 최소화하는 AI 채용 평가 솔루션으로 미국 특허를 획득했습니다. AI 기술을 통해 서류 검토와 면접 평가 시 발생할 수 있는 편향을 줄이고 공정성을 높이는 시도가 늘고 있습니다. 채용 프로세스의 객관성을 높이기 위한 HR 테크 도입이 점차 확산되는 추세입니다.",
+          "impact": "채용 도구 도입 시 평가 편향성 예방 장치를 마련하고 솔루션 도입에 따른 공정성 확보 방안을 검토해야 합니다."
+        },
+        {
+          "title": "HCG 제이드, 중견·중소기업 근태 관리에 ‘휴게시간 선택권’ 대응 기능 탑재",
+          "source": "비즈월드",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxelVoQTBFcGw5SDVzRHhQMnQ1SWxFMlJmSWZFUWxXaktqcV82NVZEQk9mTE1vdElzOXNDY1dfWVVCZjFnaWdUMkRqTjl3MDdXOUFlMnh5enFzUndfcWxqdXlqMGlMVUUyVFlR?oc=5",
+          "publishedAt": "2026-12-22T07:04:00.000Z",
+          "category": "trend",
+          "summary": "HR 솔루션 기업 HCG가 근태 관리 시스템에 근로자 '휴게시간 선택권' 대응 기능을 업데이트했습니다. 유연근무제 확산에 맞춰 근로자가 자신의 근무 패턴에 맞게 휴게시간을 유연하게 설정하도록 지원합니다. 다양한 근무 형태 속에서 법정 근로시간과 휴게시간을 효율적으로 관리할 수 있게 돕습니다.",
+          "impact": "다양한 유연근무제 운용 시 법정 휴게시간이 제대로 준수되고 있는지 근태 관리 솔루션과의 연동 상태를 확인해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "[이슈&논란] \"계약서 없이 시안부터 갖고와\" 광고대행사 5곳에 과징금 1.9억…공정위, HS애드·대홍기획·오리콤·애드쿠아인터렉티브·그랑몬스터 '철퇴'",
+          "source": "뉴스스페이스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TMXNqdUxHSHJxaXNqd3daZnVtbnpPcnE5bUJmd2trdVQ1QmJQcThoMmljOTZuZkRoMlUwTGNTckFIOHRJcWZzdURlZ0RoNHVvRHR5UEtwVnlJUHFzeDIyQQ?oc=5",
+          "publishedAt": "2026-12-23T00:42:46.000Z",
+          "category": "industry",
+          "summary": "공정거래위원회가 서면 계약서 작성 없이 하도급 시안 제작을 먼저 시킨 주요 광고대행사 5곳에 과징금 1.9억 원을 부과했습니다. 광고·마케팅업계 내 관행적인 불공정 거래 행위에 대한 엄정한 법 집행이 이루어졌습니다. 이로 인해 마케팅 생태계 전반의 외주 거래 및 계약 절차 투명성이 강화될 것으로 보입니다.",
+          "impact": "주요 고객사인 광고대행사들의 외주계약 및 과업 관리 절차 변화 추이를 모니터링하여 당사 마케팅 SaaS 관련 협력 체계를 점검할 필요가 있습니다."
+        },
+        {
+          "title": "KT나스미디어 “2027년 디지털 마케팅, AI 에이전트·광고 재편·TV 경쟁 주목”",
+          "source": "바이라인네트워크",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wMVlyTXZDNnF2ekdWYkNCVnBYVmNWMUhweXFLTmh2bVFjQTBHRXBxZTV5UE4tSmltd2Q4VG5jMzdrRHdjRXhfVXd4SV9vYTctQXFr?oc=5",
+          "publishedAt": "2026-12-22T06:15:16.000Z",
+          "category": "industry",
+          "summary": "KT나스미디어가 2027년 디지털 마케팅 키워드로 AI 에이전트 활성화와 광고 생태계 재편을 전망했습니다. AI 기술이 마케팅 기획과 자동 결제 영역까지 확대되면서 관련 기술 경쟁이 치열해질 것으로 예상됩니다. 마케팅 업계 전반의 AI 전환 속도가 빠르게 진행되고 있습니다.",
+          "impact": "마케팅 AI 에이전트화 흐름에 맞춰 당사 제품 고도화를 담당할 AI 개발 및 기획 인력 확보 전략을 선제적으로 검토해야 합니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "인사기획",
+      "note": "AI 성과 평가 기술 도입 흐름에 맞춰 사내 KPI 및 인사평가 체계의 객관성과 수용성을 높이기 위한 평가 가이드라인 정립이 필요합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "성과급 산정 관련 법원 판례 및 법적 이슈를 모니터링하여 사내 성과급 지급 기준과 임금체계의 법적 리스크를 선제적으로 파악해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "AI 코딩 도구 보급으로 인한 초급 개발자 채용 축소 경향을 고려하여 개발 인력 채용 기준과 필수 역량을 현실에 맞게 재정비해야 합니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "AI 도구 활용 확대에 맞춰 신입 및 초급 개발자의 직무 역할을 재정의하고 실무 적응을 돕는 사내 교육·육성 프로그램을 개선해야 합니다."
+    },
+    {
+      "part": "노무",
+      "note": "육아휴직 법적 이행 점검과 유연근무제 실질 활용률 제고, 휴게시간 관리 등 사내 노무 관리 체계의 법적 준수 상태를 점검해야 합니다."
+    }
+  ]
+}
