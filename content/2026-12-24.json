@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-24",
+  "label": "2026년 12월 24일 (목)",
+  "issue": 82,
+  "generatedAt": "2026-12-24T07:19:14.740Z",
+  "headline": "2027년 급여·노무 법제 변화와 AI 시대 인재·조직 개편 대응 전략",
+  "lede": "2027년 적용되는 최저임금 및 장애인 고용부담금 조정 등 노무 법제 변화에 신속한 대응이 필요합니다. 아울러 AI 기술 보급으로 채용 시장과 인재상, 조직문화가 급변함에 따라 직급 체계 단순화와 AI 중심 역량 검증 체계 도입 조치가 요구됩니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "[2027년 달라지는 것. 급여명세서]최저임금은 \"올랐고\" 공제도 \"늘었다\"",
+          "source": "뉴스팟",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE95YS1KZzQ2LWo2X0h4akE5VGxPOEp0RVpyd1BuWFdxclVBNjVjSjJJd2M0cFpTaGFUY1FiSlN2ZGhkcEk?oc=5",
+          "publishedAt": "2026-12-24T06:37:00.000Z",
+          "category": "law",
+          "summary": "2027년부터 급여명세서 관련 제도가 개정되어 최저임금 인상과 공제 항목 변화가 반영됩니다. 이에 따라 사업장은 인상된 최저임금을 반영하고 변경된 공제액을 정확하게 산정해야 합니다. 내년도 급여 계산 및 급여명세서 양식 개정이 필요할 것으로 보입니다.",
+          "impact": "2027년 적용 최저임금과 공제 산정 기준을 사전에 확인하여 급여 시스템과 명세서 서식을 갱신해야 합니다."
+        },
+        {
+          "title": "장애인 고용부담금 한 명당 월 134만 2,000원…민간 의무고용률 3.3%로 올라",
+          "source": "CBC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9teDRiaWJyWUk4bTJwbW1LNW1YazJmdGpmUjhjb191TUh3UHNrdHpIaFY4eUY0WTF3YTdKZURZWUtRbkd6Zlh0QWFJU2VmZDFxVEJxVTFEa3I0eFltMHRLbllzd3lueC12?oc=5",
+          "publishedAt": "2026-12-24T05:18:52.000Z",
+          "category": "law",
+          "summary": "내년도 장애인 고용부담금 부담기초액이 1인당 월 134만 2,000원으로 상향 조정됩니다. 이와 함께 민간 기업의 장애인 의무고용률도 3.3%로 올라갑니다. 의무 고용 비율을 채우지 못할 경우 납부해야 할 부담금 액수가 늘어납니다.",
+          "impact": "자사의 장애인 의무고용률 3.3% 충족 여부를 점검하고 미달 시 추가 발생할 부담금 예산을 편성해야 합니다."
+        },
+        {
+          "title": "[전문가 칼럼] 보상휴가제, 수당 대신 휴가라면 서면합의부터 꼼꼼하게",
+          "source": "조세금융신문",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YYWtGS2RsUkc2OFJ6eU40X0xVT3VWT2pkMWdpaDFvRllfMlkxSFR2dmlTSDlyam1KWmxaLWpQU08zRnRyNjF5VWtyeFprdWlTNWVKUHVwVW14XzY0amQwMzU1NA?oc=5",
+          "publishedAt": "2026-12-24T05:17:02.000Z",
+          "category": "law",
+          "summary": "연장·야간·휴일근로 수당 대신 휴가를 부여하는 보상휴가제 도입 시 서면 합의의 정당성이 중요하게 다뤄지고 있습니다. 적법한 서면 합의가 없으면 수당 미지급 논란 등 노무 리스크가 발생할 수 있습니다. 도입 단계에서 근로자대표와의 합의서 작성과 부여 기준을 명확히 정립해야 합니다.",
+          "impact": "현재 시행 중인 보상휴가제의 노사 서면합의서 작성 상태와 세부 부여 기준을 사전 점검해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "26년 폐업 스타트업 258곳, 100억↑ 투자받은 발란-오픈리서치 등 18개사 폐업",
+          "source": "와우테일",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DTklFblZpY0R5dG1GNXVYVExKSnYyUVlQY3NsSkdsWFNJdmJxdjlvc0x3OG5xOUJFQTdxVndqN2EybS1QZVJ3c0loTDUtUGc?oc=5",
+          "publishedAt": "2026-12-24T02:19:44.000Z",
+          "category": "market",
+          "summary": "2026년 한 해 동안 투자 유치 경험이 있는 스타트업 및 중소기업 258곳이 폐업한 것으로 집계되었습니다. 이 가운데 100억 원 이상의 대규모 투자를 받았던 기업도 18곳 포함되었습니다. 벤처 투자 양극화 속 스타트업 자금난과 사업 정리 현상이 가속화되고 있습니다.",
+          "impact": "스타트업 생태계 재편으로 시장에 나오는 경력직 IT 인재의 채용 가능성을 주시할 필요가 있습니다."
+        },
+        {
+          "title": "엔비디아 개발자 연봉 최대 5.7억…주식 보상·성과급은 별도",
+          "source": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CYl9vel9Na2p6SWtaR0pfNVNDMGw4dXJvcE5oRzZqUTQtTDgyZFJxZkVUQkYzd1l1RW1JNkdVQ0ZXdVJ5WGxPNG52aG5QbnFMblhvSWNPTlJZUQ?oc=5",
+          "publishedAt": "2026-12-24T01:46:34.000Z",
+          "category": "market",
+          "summary": "엔비디아가 개발자 연봉을 최대 5.7억 원 수준으로 제시하며 글로벌 핵심 인재 유치에 힘쓰고 있습니다. 기본급 외에도 스톡옵션 등의 주식 보상과 성과급이 별도로 책정되는 구조입니다. 기술 기업 간 핵심 AI 인재를 확보하기 위한 보상 경쟁이 한층 격화되고 있습니다.",
+          "impact": "핵심 개발 인력 유출을 막기 위해 장기 성과 연동 주식 보상이나 차별화된 인센티브 설계를 고민해야 합니다."
+        },
+        {
+          "title": "AI 시대, 개발자 채용도 달라진다…IT 대표 4인이 꼽은 인재상은",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbkRvdHF2d3N3UWs3UnZ6eUtZWW5pNE1udHFuNUZPaTIyMWp0cVhtR1p5aE9hbk9Uam95Z1lJUGhMV295d2k2UXl3MGlxbC1hc21JYl9R?oc=5",
+          "publishedAt": "2026-12-24T01:38:45.000Z",
+          "category": "market",
+          "summary": "IT 기업 대표 4인이 팟캐스트를 통해 AI 시대에 필요한 개발자 인재상과 채용 변화를 공유했습니다. 단순 코딩 능력보다는 AI 툴을 활용해 문제를 정의하고 해결하는 역량이 핵심 채용 기준으로 부각되고 있습니다. 개발 직군 채용 시 요구되는 평가 기준이 다변화되고 있습니다.",
+          "impact": "개발자 채용 시 단순 코딩 구현 능력 평가 외에 AI 활용 문제 해결력을 검증하는 평가 문항을 추가할 필요가 있습니다."
+        },
+        {
+          "title": "[기획] AI 시대 채용의 양극화… 'AI 네이티브'와 '설계자' 사이, 중간층이 사라진다",
+          "source": "아웃소싱타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xc1JrQ2JwTlpicHI3a0NkVW8xUHZ4Z19XUFF3bGR2aThFMkEtbzF1QV8zQ3J1a0dWa3hOWUFnb0g4cnFERkdsZmZ4WEFwSWtqZ2ZmNlhqV3RnTjN5eFMxbWhackEzVW93LVo5bjhTYTgzQQ?oc=5",
+          "publishedAt": "2026-12-23T21:28:18.000Z",
+          "category": "market",
+          "summary": "AI 시대 채용 시장이 AI 툴을 잘 다루는 인재와 AI 자체를 설계하는 인재 양극으로 갈라지고 있습니다. 이에 따라 어중간한 역량을 가진 중간층 인력의 채용 입지가 줄어드는 양상이 나타나고 있습니다. 기업들의 인재 선별 기준도 실무 응용자 및 최상위 기술자 위주로 재편되는 분위기입니다.",
+          "impact": "중간 연차 구성원의 경쟁력 유지를 위해 실무 AI 활용 교육 체계를 마련하고 직무 역량을 재정의해야 할 것으로 추측됩니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "안국약품, 포괄임금제 폐지 추진…일하는 문화 바꾼다",
+          "source": "이코노미사이언스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lSlNLY2RzMFF2MnpwbG16MmZpUHZ0cjZMS01ldzZEMGZNS1RNRXBlQm5mYWNRQVRCUEpRanJIRGkwdlNrVTJxanBUR1VNTVZLVnVaY1B5ZThncnRyTFE0SWNoWFVXN2FHeFoxeko2bw?oc=5",
+          "publishedAt": "2026-12-24T04:40:06.000Z",
+          "category": "trend",
+          "summary": "안국약품이 포괄임금제 폐지를 추진하며 일하는 방식과 조직문화 혁신에 나섰습니다. 무분별한 야근을 방지하고 실제 일한 시간에 맞춰 보상하는 체계로 전환을 모색하고 있습니다. 성과에 따른 차등 보상을 확대하여 근무 몰입도를 향상시킬 계획입니다.",
+          "impact": "포괄임금제 지양 트렌드에 따라 실근로시간 측정 체계와 성과 연동 보상안의 도입 타당성을 검토해야 합니다."
+        },
+        {
+          "title": "네이버 부스트캠프 종료, 배민은 개편…AI시대 개발자 교육 어디로? [IT클로즈업]",
+          "source": "디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0QV9xeFpsek85ZkxPXzhjYnZ6RnJWN1dOTWpDUUEzajNZU2VXMGgwblBkWUxreGpqWXd2LWdDczh3ZWpNWUJNOTdJV1YyX2FndjFGd1Uwb1YxdzZZMWRCaVhqQ2k?oc=5",
+          "publishedAt": "2026-12-24T02:19:45.000Z",
+          "category": "trend",
+          "summary": "네이버 부스트캠프가 종료되고 배달의민족 교육 과정이 개편되는 등 대기업 중심의 개발자 양성 커리큘럼에 변화가 생기고 있습니다. AI 기술 보급으로 인해 초급 개발자를 교육하는 방식이 재편되고 있습니다. 주요 IT 기업들의 인재 육성 방식이 AI 실무 응용 중심으로 옮겨가는 추세입니다.",
+          "impact": "외부 실무 교육 수료 인재 채용 시 AI 툴 활용 능력을 검증하는 자체 평가 절차 마련이 필요해 보입니다."
+        },
+        {
+          "title": "BGF리테일, '연차 파괴' 직급 간소화…성과주의 반영",
+          "source": "FETV",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MYUhHRjVXaHBobXhzNEY0LURmMk1BelpDWGVlYnVJY1pnbktrc0ZtcTY4cnpBNGJnaXBSbmZXVERkcXk0REV0WkdVSjRtLUM4aGxGclV6RkMyWFF1RWVyeUNUaUl5bUVa?oc=5",
+          "publishedAt": "2026-12-24T01:40:30.000Z",
+          "category": "trend",
+          "summary": "BGF리테일이 기존 연차 중심 체계를 벗어나 직급 간소화를 적극 추진하고 있습니다. 서열 위주의 승진 구조를 다듬어 성과 중심의 인사평가와 보상을 정착시키는 목적입니다. 역량 갖춘 인재 발탁과 수평적 조직문화 조성을 위한 인사제도 개편 조치입니다.",
+          "impact": "수평적 소통과 성과주의 조직문화를 강화하기 위해 직급 단계 축소 및 호칭 단순화 방안을 검토할 필요가 있습니다."
+        },
+        {
+          "title": "한국리서치, 가족친화 선도기업 선정...주 1회 재택근무·장기근속자 안식휴가",
+          "source": "한경매거진",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94aTd6RmpTajlBTGFBOFFQWUw1YnBVT3BHeVJ4Qk1FQkFrUVFkWF9Ma3BzRkVfaHo5aDctdE5MdFo5aVVuRXMwZDFPS2huSF95SXluZ3JlZmVjQmlGSTNnT3FNZVlwdzFMSzB3?oc=5",
+          "publishedAt": "2026-12-24T01:39:00.000Z",
+          "category": "trend",
+          "summary": "한국리서치가 주 1회 재택근무와 장기근속자 대상 안식휴가 제도를 운영하며 가족친화 선도기업으로 선정되었습니다. 일과 가정의 균형을 지원하는 제도가 유연한 근무 환경 조성에 기여한 점이 인정받았습니다. 임직원의 장기 근속을 유도하는 복지 제도로 활용되고 있습니다.",
+          "impact": "우수 인재 유치 및 리텐션을 위해 유연근무제와 안식휴가 등 복리후생 항목의 개편을 검토해볼 필요가 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "지웰애드, 2027년 AI 기반 커머스 마케팅 운영 방향 공개",
+          "source": "테크월드",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZQk9xTjRTS1lfU1k3RXZUOGxxLTlJSjJfZFVKbENkcTZKbmt2Y19FS2hyVFFTcUxLNE50V0d3Ym1Fbm0tTEZIWmtoMWNMQVhyUnVJcDNMQ001a3BNbDcxQmRkS2FIZTZU?oc=5",
+          "publishedAt": "2026-12-24T01:34:37.000Z",
+          "category": "industry",
+          "summary": "지웰애드가 2027년 AI 기반 커머스 마케팅 운영 방향을 공개하며 관련 사업을 지속 확대하고 있습니다. 마케팅 솔루션 내 AI 자동화 기능 적용이 더욱 가속화될 전망입니다. 마케팅 SaaS 시장 전반에 AI 기술과의 접목이 필수로 자리잡고 있습니다.",
+          "impact": "동종 마케팅 SaaS 분야의 AI 기능 확장 흐름에 따라 관련 AI 개발 엔지니어 채용 경쟁이 심화될 것으로 전망됩니다."
+        },
+        {
+          "title": "연말 광고 업계 '전운' 비딩 시즌 총력전…내년 성적표 '바로미터'",
+          "source": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFbzFrNy13UXBHMkFIdDVvb0NzOVJpTDV0T1I5NV9CYWFIOGtlazdYSE1teTBwQUdkN21IOENHVEZCN3ZidzRzblI4OW51OXFiVHBCai1NX3RydjZhYU1GanpCelc?oc=5",
+          "publishedAt": "2026-12-23T22:30:00.000Z",
+          "category": "industry",
+          "summary": "연말을 맞아 주요 광고 대행사들이 내년 실적을 좌우할 비딩 시즌 총력전에 들어갔습니다. 광고주 확보를 위한 경쟁이 치열해지며 내년도 사업 방향의 중요한 이정표가 될 전망입니다. 시장 내 비딩 수주 경쟁이 심화되고 있습니다.",
+          "impact": "광고·마케팅 시장 비딩 경쟁 가열에 발맞추어 자사 영업 및 마케팅 지원 조직의 인력 배치와 역량을 점검해야 합니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "인사기획",
+      "note": "BGF리테일의 직급 간소화 사례에 근거하여 역량 중심의 성과주의 조성을 위한 직급 단계 축소를 검토해야 합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "2027년 최저임금 및 공제액 개정과 장애인 고용부담금 인상에 대비하여 급여 산정 시스템과 관련 예산을 사전 정비해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "AI 시대 채용 시장의 양극화에 맞춰 단순 코딩 능력을 넘어선 AI 활용 문제 해결력을 평가하는 채용 프로세스 개편이 요구됩니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "IT 실무 교육 환경 변화에 발맞추어 기존 구성원들의 AI 실무 응용 역량을 고도화할 내부 교육 프로그램을 마련해야 합니다."
+    },
+    {
+      "part": "노무",
+      "note": "보상휴가제 도입 시 서면합의의 법적 요건 점검과 포괄임금제 개선 흐름에 따른 근로시간 및 보상 리스크 관리가 필요합니다."
+    }
+  ]
+}
