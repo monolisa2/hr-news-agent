@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-25",
+  "label": "2026년 12월 25일 (금)",
+  "issue": 83,
+  "generatedAt": "2026-12-25T01:02:53.072Z",
+  "headline": "포괄임금제·정년연장 이슈 속 IT 성과 중심 인사 및 컴플라이언스 강화",
+  "lede": "포괄임금제 폐지와 정년연장 논의, 주 52시간제 준수 등 근로조건 및 노무 관련 법제도 개편 압박이 지속되고 있습니다. 이에 따라 IT 및 SaaS 업계는 직장 내 괴롭힘 예방 등 조직문화 컴플라이언스를 철저히 챙기는 한편, AI 인재 확보와 교육 체계 개편에 박차를 가해야 합니다. 또한 SaaS 성과 비례 과금 트렌드와 마케팅 기술 변화에 발맞추어 구성원의 직무 스킬을 고도화하고 성과 중심 인사 체계를 다지는 노력이 요구됩니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "안국약품, 포괄임금제 폐지 추진…성과급 차등 확대",
+          "source": "데일리팜",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3M3VRMkN2cURYWWprR3NvMEdMS0hiOHd1WDdiSEFyWDZHOGhwY0QyaHpUS1pIdTc2WUxSN0hHMlFlaDBzbldyNGVjYkNPRTE4UEdZaTl3?oc=5",
+          "publishedAt": "2026-12-24T22:50:53.000Z",
+          "category": "law",
+          "summary": "안국약품이 포괄임금제 폐지를 추진하며 성과급 차등을 확대하기로 했습니다. 고용노동부 주관 임금체계 개선 우수사례로 지정되며 수당 구조 개편에 나선 모습입니다. 기존의 포괄 수당 방식에서 벗어나 성과 기반 보상 체계를 강화하려는 취지입니다.",
+          "impact": "포괄임금제 개편 추진 시 발생할 수 있는 법적 리스크를 사전 검토하고 성과 연동 수당 체계를 명확히 재정비해야 합니다."
+        },
+        {
+          "title": "김정관 “R＆D는 머리 아닌 엉덩이 싸움…주52시간제 유연화 반드시 필요”",
+          "source": "서울신문",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OWEhUNkF1bE1FX3VlM3JBUnpMUWtoZXlfeEwzWGJ6RnRhZFlpM2NMcGNFS1IzelBmamkwTXZkaEV3Tmp2VFRTOS14X0pvYWREVW5TdlRYTzd1Vk95UTFHdGdra0t5dngxc1R0QWJtOA?oc=5",
+          "publishedAt": "2026-12-24T17:04:26.000Z",
+          "category": "law",
+          "summary": "연구개발(R&D) 분야의 경쟁력을 높이기 위해 주 52시간 근로시간제의 유연화가 필요하다는 주장이 나왔습니다. R&D 업무 특성상 몰입 근무가 필수적이라는 점이 강조되었습니다. 현행 근로시간 규제가 기술 혁신의 제약으로 작용한다는 지적도 이어졌습니다.",
+          "impact": "개발 및 R&D 직군의 업무 몰입도를 강화할 수 있도록 유연근무제와 탄력적 근로시간제의 도입 및 법적 적합성을 재점검할 필요가 있습니다."
+        },
+        {
+          "title": "'65세 정년연장' 경영계 우려 확산 \"신규채용 줄 것… 임금체계 개선 필요\" [해 넘기는 경제법안]",
+          "source": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81T1psNERhTjRaYzk4MTJDa0YzNm4yTDRHTHNneVYwSE9oUXZvVTBkb0xUaDktVlQ3bGJBUm5tcmpzdHhLOTU3UTM5THk1amY4SzBxMnQxNkdYdw?oc=5",
+          "publishedAt": "2026-12-24T09:21:33.000Z",
+          "category": "law",
+          "summary": "65세 정년연장 법안 논의와 관련해 경영계의 우려가 확산되고 있습니다. 정년이 연장될 경우 청년층 신규 채용 감소로 이어질 수 있다는 지적입니다. 인력운영 효율화와 신규 채용 여력 확보를 위해 임금체계 개선의 필요성이 제기되고 있습니다.",
+          "impact": "정년연장 입법 동향에 대비해 중장기 인력 구조를 점검하고 성과·직무 중심의 임금체계 개편안을 검토해야 합니다."
+        },
+        {
+          "title": "[단독] 유명무실해지는 ‘주 52시간제’… 위반 적발 4년 새 2.4배 늘었다",
+          "source": "세계일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzX1JHcTgxSXdkbUM1UjJsM3BKNDJ5azRFcXdmYlNFOWlfYl9LeFJLb1ZoQmtpUFZqb2pJMHhjUXZPVEx4cVN4UFFGVURvMjVO?oc=5",
+          "publishedAt": "2026-12-24T08:13:06.000Z",
+          "category": "law",
+          "summary": "주 52시간 근로시간제 위반으로 적발된 건수가 최근 4년 사이 2.4배 늘어난 것으로 나타났습니다. 근로시간 준수에 대한 노동당국의 감독과 집행이 한층 강화되는 추세입니다. 현장 근로시간 관리 체계의 실효성 확보가 시급하다는 조언이 이어집니다.",
+          "impact": "근로시간 초과 위반 리스크를 차단하기 위해 연장근로 승인 절차와 모니터링 시스템을 긴급 점검해야 합니다."
+        },
+        {
+          "title": "[전문가 칼럼] 보상휴가제, 수당 대신 휴가라면 서면합의부터 꼼꼼하게",
+          "source": "조세금융신문",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YYWtGS2RsUkc2OFJ6eU40X0xVT3VWT2pkMWdpaDFvRllfMlkxSFR2dmlTSDlyam1KWmxaLWpQU08zRnRyNjF5VWtyeFprdWlTNWVKUHVwVW14XzY0amQwMzU1NA?oc=5",
+          "publishedAt": "2026-12-24T05:17:02.000Z",
+          "category": "law",
+          "summary": "연장·야간·휴일 근로에 대해 수당 대신 휴가를 부여하는 보상휴가제 운영 시 근로자대표와의 서면합의 절차가 강조되었습니다. 절차적 요건을 제대로 갖추지 못할 경우 제도의 유효성을 인정받기 어렵습니다. 법적 요건을 꼼꼼히 확인하고 운영하는 주의가 필요합니다.",
+          "impact": "보상휴가제를 시행 중이거나 도입할 경우 근로자대표와의 서면합의 작성 및 규정 절차의 법적 적격성을 점검해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "[단독] 신혼여행 간 직원에게 \"경위서 내라\"…'직장 내 괴롭힘' 과태료 받은 한국교육시설안전원 허성우 이사장 해임안 의결",
+          "source": "JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UM21rSmJWZHB3OUFqZGk5MmY0d0s4M1FxOUZtWlhOMkdnQnZZNUZSVUYyemdsdE9QSEdRMHdRdm9RODlrZzBXWWRiNEdSblRaM2RIYw?oc=5",
+          "publishedAt": "2026-12-24T13:40:00.000Z",
+          "category": "case",
+          "summary": "신혼여행을 다녀온 직원에게 경위서 제출을 요구하는 등 직장 내 괴롭힘을 행사한 공공기관 이사장에 대해 과태료 부과 및 해임안이 의결되었습니다. 휴가 사용과 관련한 부당한 이익 침해가 노동당국과 이사회에서 엄중 처벌되었습니다. 직장 내 괴롭힘 인정 기준이 보다 엄격해지고 있음을 보여줍니다.",
+          "impact": "휴가·연차 신청 과정에서 부당한 불이익이나 직권 남용이 발생하지 않도록 관리자 대상 리더십 및 괴롭힘 예방 교육을 강화해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "공공기관 AI 채용 확산…알고리즘 편향 방지 과제",
+          "source": "포쓰저널",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTeGFyLUxLN2V5MzNHdVhaLWFsR1paa0lnQktmNUJxSlRDaU82UGxDbWYxbkpWQWpHd3lLUG9ZdXNWMEVDZ05QUFJ0WGlpbHVGLVNkaTM5bGdaRTVUbmZSUmRlNFQ?oc=5",
+          "publishedAt": "2026-12-24T08:37:24.000Z",
+          "category": "market",
+          "summary": "공공기관을 중심으로 AI 채용 절차가 확산되는 가운데 평가 알고리즘의 편향성 방지가 과제로 떠올랐습니다. AI 채용 도구의 공정성과 객관성을 담보하기 위한 방안이 논의되고 있습니다. 데이터 검증과 기술적 차별 예방장치 마련이 요구되는 상황입니다.",
+          "impact": "AI 채용 도구를 도입할 경우 평가 알고리즘의 편향성 여부를 사전에 검증하고 차별 요소 예방 가이드라인을 수립해야 합니다."
+        },
+        {
+          "title": "네이버 부스트캠프 종료, 배민은 개편…AI시대 개발자 교육 어디로? [IT클로즈업]",
+          "source": "디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0QV9xeFpsek85ZkxPXzhjYnZ6RnJWN1dOTWpDUUEzajNZU2VXMGgwblBkWUxreGpqWXd2LWdDczh3ZWpNWUJNOTdJV1YyX2FndjFGd1Uwb1YxdzZZMWRCaVhqQ2k?oc=5",
+          "publishedAt": "2026-12-24T02:19:45.000Z",
+          "category": "market",
+          "summary": "네이버 부스트캠프가 종료되고 배달의민족 교육 과정이 개편되는 등 IT 기업들의 개발자 교육 체계에 변화가 일어나고 있습니다. AI 시대를 맞아 신입 개발자 육성 및 채용 연계 방식의 전환이 진행 중입니다. 이에 따른 기술 인재 확보 전략 조정이 필요한 시점입니다.",
+          "impact": "외부 인재 공급망 변화에 맞춰 사내 AI 기술 교육 프로그램을 강화하고 주니어 개발자 채용 경로를 다변화해야 합니다."
+        },
+        {
+          "title": "삼성·LG, 실리콘밸리서 ‘로봇 두뇌’ 확보 경쟁",
+          "source": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85bUpMeWduNk9weTJrZTFHQndkUU91Zl9yQlpKWFA4VWprNXlfTTR1SGFENTFyMnJJLWloUzJVQ2pjZlBCN21sVEpaWDB0LXpHVXpPVXpkRzdXTklLV3pjd2wzTTFvMUZoaWItN2FzeU_SAXRBVV95cUxPWmRnVmFGeHVCaEJpQVp2MldIakZ3RktDNGp1ZDlPZjBLZFRiMnlWZ09KVU5NV01abUkwV0g2cl9qV3o4XzEtS1R3eGM4Y3gtamthWkFLQlNyTjFBZklFd2E2dHZ4eXFTc3Fta3dtTlMzUHN3Qw?oc=5",
+          "publishedAt": "2026-12-24T23:00:00.000Z",
+          "category": "market",
+          "summary": "삼성전자와 LG전자 등 주요 기업들이 실리콘밸리 현지에서 로봇 및 AI 핵심 인재 확보 경쟁을 벌이고 있습니다. 차세대 기술 주도권을 잡기 위해 글로벌 인재 유치에 적극적으로 나선 모습입니다. 핵심 인재 유치전이 한층 심화되고 있습니다.",
+          "impact": "핵심 기술 인력의 이탈을 방지하고 경쟁력을 갖추기 위해 보상 체계 및 이직 시장 동향을 지속적으로 파악해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "네이버, 직장 내 괴롭힘 징계 임원 ‘협업상’ 대표자로…내부 반발",
+          "source": "매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DRVBGZkdmSFoxb0tCME9ObDB4UTNyS0R0Z1JlV2hoaVl2LTdjakVOOUFPWWgwSXpyQkhRMFlOVVozb0gzbWYtR0hCTElDcXprT2I2dFZjWEdkZDNvVlcxUjU3RVE?oc=5",
+          "publishedAt": "2026-12-24T10:26:01.000Z",
+          "category": "trend",
+          "summary": "네이버에서 직장 내 괴롭힘으로 징계를 받은 임원이 사내 표창 수상 조직의 대표자로 나서면서 내부 반발이 일어났습니다. 징계 전력이 있는 리더에 대한 후속 인사 및 포상 적절성에 사내 구성원들의 의문이 제기되었습니다. 조직 내 인사 징계 후 사후 관리가 주요 이슈로 떠올랐습니다.",
+          "impact": "괴롭힘 및 윤리 이슈로 징계받은 임직원에 대한 포상·승진 기준을 정비해 인사 공정성 훼손 및 사내 반발 리스크를 방지해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "“직원 수대로 돈 받는 시대는 끝”…‘성과 비례 과금’ 전환하는 스타트업",
+          "source": "위키리크스한국",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12bG85cmVydU9BY19JV0UxU2FNV3VKOElvYjM2MHZfXy0wcVZBNGFkRy1RNXhLNE5uc1MzNGZKMU5Ec25ZZFNEY05TMHVUMmU1cVA3b0hHUGtBanI2Q0VpdWItRjdMX1ZjWl9QY2ZPajg?oc=5",
+          "publishedAt": "2026-12-24T09:12:40.000Z",
+          "category": "industry",
+          "summary": "스타트업 업계에서 직원 수 기준 과금 방식 대신 고객의 성과에 비례해 요금을 부과하는 과금 구조로의 전환이 이뤄지고 있습니다. 소프트웨어가 창출하는 가치에 집중하는 사업 모델 변모의 일환입니다. 서비스 과금 체계 변경이 기업들의 비즈니스 체질 개선으로 연결되고 있습니다.",
+          "impact": "성과 비례 과금 트렌드에 발맞추어 구성원의 KPI 및 부서별 성과 평가 지표를 사업 성과 창출과 밀접하게 재정렬해야 합니다."
+        },
+        {
+          "title": "AI가 SW 시장 잠식한다더니…오히려 성장 빨라졌다",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCNkE5TTBocjhOcGU4ekdQaEV1R242ektuWEd0WU9KekhHalE0U2xyVUptU2kzVzVZQU9QX2I0dEc2Wl9OdGs3ekdiazBQM1lGX2lWaFdn?oc=5",
+          "publishedAt": "2026-12-24T23:53:09.000Z",
+          "category": "industry",
+          "summary": "AI 도입으로 인한 소프트웨어 시장 위축 우려와 달리 SW 시장의 성장에 오히려 속도가 붙고 있습니다. AI 연동 및 작업 자동화 수요가 증가하면서 SW 산업의 확장이 계속되는 양상입니다. 이에 따라 관련 기술과 개발 투자도 활발히 진행 중입니다.",
+          "impact": "SW 시장의 성장에 대응해 사업 확장에 필요한 엔지니어링 및 마케팅 인력 채용 수요를 사전에 예측하고 대비해야 합니다."
+        },
+        {
+          "title": "2027년 검색 마케팅의 변화, SEO를 넘어 AEO·GEO까지 준비해야 하는 이유 - 마케팅 - 정보공유",
+          "source": "아이보스",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5TTlCNng1OVNOb0JacmEtSGhfdkhlSDVRcTh3dlNUVzh3QTQ0RU13c01OaldKazF0Ulc5VlA5UmIyS0xhSjJvSi1tWkxLcFU?oc=5",
+          "publishedAt": "2026-12-24T04:40:20.000Z",
+          "category": "industry",
+          "summary": "2027년 검색 마케팅 시장이 기존 SEO 중심에서 AI 엔진 최적화(AEO) 및 생성형 검색 최적화(GEO)로 이동할 것이라는 예측이 나왔습니다. 검색 알고리즘 변화와 사용자 환경에 맞춘 새로운 마케팅 대응이 요구됩니다. 마케터들의 신기술 직무 역량 강화가 강조되고 있습니다.",
+          "impact": "마케팅 SaaS 제품 경쟁력 향상에 맞춰 사내 마케터 및 기획자의 AI 기반 신규 마케팅 기술(AEO·GEO) 업스킬링을 지원해야 합니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "인사기획",
+      "note": "SaaS 시장의 성과 비례 과금 전환 및 AI 시장 확장에 맞춰 기업 목표에 연동된 부서별 KPI와 성과 평가 기준을 재정비해야 합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "포괄임금제 폐지 추진과 정년연장 이슈에 선제 대응할 수 있도록 수당 체계 점검 및 성과 중심 차등 보상안을 준비해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "AI 인재 확보 경쟁 심화 및 외부 개발자 교육 부트캠프 개편 동향에 맞춰 채용 채널을 다변화하고 AI 채용 도입 시 공정성 검증 절차를 마련해야 합니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "AEO·GEO 등 AI 시대 마케팅 기술 트렌드 변화에 대응해 관련 직무 구성원의 AI 툴 활용 및 역량 업스킬링 교육을 확대해야 합니다."
+    },
+    {
+      "part": "노무",
+      "note": "주 52시간제 위반 적발 증가, 보상휴가제 서면합의 요건, 직장 내 괴롭힘 징계 후 관리 등 노동법 컴플라이언스를 철저히 재점검해야 합니다."
+    }
+  ]
+}
