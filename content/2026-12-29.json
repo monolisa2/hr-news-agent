@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-29",
+  "label": "2026년 12월 29일 (화)",
+  "issue": 85,
+  "generatedAt": "2026-12-29T01:04:01.884Z",
+  "headline": "AI 인재 확보전과 노동제도 변화 속 HR 대응 과제",
+  "lede": "새해를 앞두고 노동·임금 제도 개편과 정년 연장 논의가 구체화되는 한편, AI 기술 확산에 따른 개발·영업 인재 확보 및 보상체계 변화가 가속화되고 있습니다. 인사팀은 노동청의 괴롭힘 조사 감독 강화 등 법적 리스크에 대비하는 동시에 사내 AI 역량 강화 및 유연근무제 효율화를 추진해야 합니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "2027년 새해 달라지는 노동·임금 제도",
+          "source": "용인신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6RWdsekgtMWxEa0dmVGoxNmYxUEV3ODZ0S2J6cUJfTGF3cXJUMzlpdWRPQ1NhQ2tWUExxenE3OC1id3MxYVhXSGEyYjVlbHJGX3lseVl1ZXZVLThRMXdILU5sNkM?oc=5",
+          "publishedAt": "2026-12-29T00:57:52.000Z",
+          "category": "law",
+          "summary": "2027년 새해를 맞아 노동 및 임금 제도 전반에 다양한 변화가 예고되고 있다. 최저임금 개정과 근로시간, 복지 제도 등 기업 운영과 직결된 법적 기준이 재정비된다. 이에 따라 각 사업장은 취업규칙 및 임금 산정 방식에 대한 사전 검토가 필요해진 상황이다.",
+          "impact": "개정되는 노동·임금 법제도 항목을 선제적으로 점검하고 취업규칙 및 급여 테이블 반영 여부를 검토해야 합니다."
+        },
+        {
+          "title": "[기고] 노동청은 왜 기업의 직장 내 괴롭힘 조사를 들여다보기 시작했나",
+          "source": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xY21fa1FGWGx4ak9jM2xGNmNYd0ZTaWpVcVNpZjRhaG0zUGs0ZmpWRHBqeTVhTEQwU3o3QTNsbFo2WFJxSU5ZeU5OemlVLTNJQ1Q4QmRNNTIyVXN1?oc=5",
+          "publishedAt": "2026-12-29T00:00:00.000Z",
+          "category": "law",
+          "summary": "최근 고용노동청이 기업 내부의 직장 내 괴롭힘 자체 조사 과정과 절차를 집중적으로 들여다보기 시작했다. 형식적인 조사나 피해자 보호 조치 미비 시 법적 리스크가 발생할 수 있어 감독이 강화되는 추세다. 이에 따라 기업은 객관적이고 투명한 조사 체계 확립을 요구받고 있다.",
+          "impact": "사내 직장 내 괴롭힘 신고 접수 및 조사 절차가 고용노동부 가이드라인과 절차적 정당성에 부합하는지 즉시 점검해야 합니다."
+        },
+        {
+          "title": "정년 65세, 퇴직급여부채 얼마나 늘까… ‘정년연장 영향 시뮬레이션’ 무료 공개",
+          "source": "스타인뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUOC13NzQ1WEJxN0o1ZXBJY0hIQnZlLTM0MTBFbEhfWkRlVDhtdV9WWm9uM01CNlhEMEtzRkRISDlYQ2dMYkJZM3Zsa1RoZVItYkFoRGVUbF9TSzFPLW8zcFhtQXRqQmd6cms4dlBn?oc=5",
+          "publishedAt": "2026-12-28T13:17:00.000Z",
+          "category": "law",
+          "summary": "정년이 65세로 연장될 경우 기업이 부담해야 할 퇴직급여부채 증가 정도를 추정하는 시뮬레이션 모델이 공개되었다. 정년 연장은 기업의 장기적인 재무적 부담 및 인건비 구조 변동에 직접적인 영향을 미친다. 이에 따라 인건비 충격을 완화할 보상체계 개편 필요성이 제기된다.",
+          "impact": "정년 연장 입법 동향을 주시하면서 자사의 장기 퇴직급여부채 변화를 추산하고 임금피크제 등 대안을 사전 대비해야 합니다."
+        },
+        {
+          "title": "내년 내일배움카드 AI 직업훈련 대폭 확대…비수도권 지원 강화",
+          "source": "대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sYkNDN0h6bmQ3TlhGQmRnMVFoTmR3ZlFNT3hZNi1RdzgtTndjTzJhRS1rNEowMlh1RzRnS3haOGxiYUwxamx5RDZsekxFSmNvbjI2Yk9qd3hidi1WQnlIcWFoQlU3QWNhdGo5Qw?oc=5",
+          "publishedAt": "2026-12-28T13:05:48.000Z",
+          "category": "law",
+          "summary": "고용노동부가 내년 내일배움카드를 통한 AI 직업훈련 과정을 대폭 확대하고 비수도권 지원을 강화한다. 디지털 및 AI 직무 역량 강화에 필요한 국비 지원 교육 프로그램이 대폭 늘어날 예정이다. 기업 차원에서도 정부 지원을 활용한 직원 교육 체계 구축에 유용한 환경이 조성되고 있다.",
+          "impact": "정부의 AI 직업훈련 국비 지원 사업을 활용하여 사내 임직원 AI 역량 강화 교육 비용을 절감하는 방안을 검토해야 합니다."
+        },
+        {
+          "title": "주 1시간 더 일하면 월 18만 6천 원 차이… 새해 최저임금, ‘주 15시간’이 갈림길",
+          "source": "한국글로벌뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XYmJGLWo2cXpuekN4NzgwMER5a0FsYmN5V0Y3LWs1RTdBZFhRWnBJQm5yYUZNYXBNSFVqVHRFQXN4YnVSWWVhSDVyM21lX1RtYUtWWEExT1hDb0dYS0pxTQ?oc=5",
+          "publishedAt": "2026-12-28T08:30:00.000Z",
+          "category": "law",
+          "summary": "새해 최저임금 적용 시 주 15시간 이상 근무 여부에 따라 주휴수당으로 인한 임금 격차가 크게 발생한다. 주 1시간 차이로 월 18만 6천 원 이상의 유급휴일 수당 차이가 생겨 단시간 근로자 관리에 주의가 요구된다. 사업장은 소정근로시간 설정 및 급여 체계를 세밀하게 점검해야 한다.",
+          "impact": "단시간 근로자나 파트타임 인력의 주 15시간 미만·이상 근로시간 설정을 재점검해 법적 수당 리스크에 대비해야 합니다."
+        },
+        {
+          "title": "[52시간제 딜레마] 해외는 R&D 근로시간 유연화…한국은 노사 대립 여전",
+          "source": "아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84M0dTbGI5aVRWQkVhSUduT0RYanM2RWlpQURQR2Z0akhWRGl5Mjgzd0g1VWdNM0lDRjVtQy1USmgtdjF4NDBoTG8tNWxndjUxbUl4NEpxMmVPdw?oc=5",
+          "publishedAt": "2026-12-28T06:41:50.000Z",
+          "category": "law",
+          "summary": "해외 주요국들은 R&D 분야의 근로시간 유연화를 추진하는 반면 한국은 주 52시간제 적용을 둘러싼 노사 대립이 이어지고 있다. 연구개발 직군의 특수성을 고려한 근로시간 유연화 요구가 IT 및 기술 현장에서 지속 제기되는 중이다. 제도적 유연성 부족으로 인한 개발 생산성 저하 우려가 제기된다.",
+          "impact": "R&D 및 개발 직군에 적용 가능한 재량근로제나 탄력근로제 등 현행 유연근무제도의 운영 현황과 한계를 점검해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "AI 천재 밀집한 앤트로픽이 뽑는 인재는",
+          "source": "포춘코리아",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83SXk1emxDTERqVUtjYU16WWVJQ1VhVHdnT2dvNU1wOUhBZ0NvVjhpaHZiUGlNR3ZVeHFlM2VMVmhKT2hQblV5UnlUS082Snlkem1QNENPcFFOcU1hVmZ5amlDZkNDeDdESi1LSVlITzFmQdIBdkFVX3lxTE1sdFVKbDFXVDZVdGQ4ZXpxd19EUnQ0SmRVYTYyNDZwZlhRVzZOMV9YRjNkOWlXZkFFa2s1Y0ZmTVlFYTBUdmFUV2FNV1o5Znd5SnROSnYwc3JCN3UtbkE5VU1GdXZBWWdNNDR1bk5hZWRBbEZTX0E?oc=5",
+          "publishedAt": "2026-12-28T23:32:56.000Z",
+          "category": "market",
+          "summary": "AI 유니콘 기업 앤트로픽이 인공지능 분야 핵심 인재를 채용하는 기준과 역량에 대해 조명받고 있다. 단순히 기술적 역량뿐만 아니라 문제를 자율적으로 해결하고 협업하는 능력이 주요 평가 요소로 작용하고 있다. 치열해진 AI 인재 확보전 속에서 검증 방식의 변화가 확인된다.",
+          "impact": "AI 관련 인재 채용 시 단순 기술 검증을 넘어 실제 문제 해결력과 자율성을 평가할 수 있는 전형 보완이 필요합니다."
+        },
+        {
+          "title": "무신사, 'AI 네이티브' 신입 개발자 '무키즈' 2기 내년 1월 공채 시작··· 프로덕트 엔지니어로 선발",
+          "source": "무신사",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EM2dBOGFuaTFTY3NMWEN3MjNOYW9jbWh1dTlIOXJ6aXRWZGU3aFpidEhvMFdFOE5tcDMxWllZT2VYU0tVSFBqblZ1Y3NveVhRdGRRaTNVUk9tMzN5R1hQTA?oc=5",
+          "publishedAt": "2026-12-28T18:00:16.000Z",
+          "category": "market",
+          "summary": "무신사가 'AI 네이티브' 신입 개발자 채용 프로그램인 '무키즈' 2기 공채를 내년 1월 시작한다. 이번 채용에서는 AI 활용 능력을 적극적으로 갖춘 프로덕트 엔지니어를 주요 대상으로 선발할 예정이다. IT 업계 내 AI 네이티브 영테크 인재 확보 경쟁이 가속화되는 모습이다.",
+          "impact": "자사 개발자 채용 시 AI 도구를 적극 활용하는 우수 신입·경력 개발자 선발 전형을 도입해 볼 필요가 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "핑거, 고용노동부 임금체계 개선 우수사례 선정…직무 중심·AX 결합",
+          "source": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yOF9meG5KUE5YY3pPdnVoWlUzWlY2X0RGWHJzUzQ0cXFYWVpyVmNLRWx2U1BKdTFmbU9ZeUFFRk9MNTkxaEhVOUtyY3UzUk5iaUE?oc=5",
+          "publishedAt": "2026-12-29T00:32:26.000Z",
+          "category": "trend",
+          "summary": "핀테크 기업 핑거가 고용노동부의 임금체계 개선 우수사례로 선정되었다. 핑거는 직무 중심 임금체계에 AX(인공지능 전환)를 결합하여 합리적인 보상 구조를 구축했다. 이는 기존의 연공서열에서 벗어나 직무 가치와 성과를 중심으로 체질을 개선한 대표적 사례로 평가받는다.",
+          "impact": "IT·SaaS 기업 특성에 맞춰 직무 가치 중심의 보상체계 개편 및 AI 연계 성과 평가 방안을 참고할 필요가 있습니다."
+        },
+        {
+          "title": "SK하이닉스 기술전문가 제도로 본 기술 인재의 승진 경로",
+          "source": "코리아비즈니스리뷰",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcG9KbGtXYy1wSnQzbGdsU0J3emFqSGZwdXdFLWRDMGwweE1uUFJzTEhjcDVuSmVRTlRGU0JaRnFiejVtb1o4ZTctZVRKZWRnd3AxaEc0TFZmalQzRWJhd1dIMF9ROHpVLVhHeGdUbTh3R1RoWU56N0ZCaG4xSy11RXRQYldzVnFmNlJ0TU1OclQyRVpGdTFTaVFyNA?oc=5",
+          "publishedAt": "2026-12-29T00:18:36.000Z",
+          "category": "trend",
+          "summary": "SK하이닉스가 운영 중인 기술전문가 제도를 통해 기술 인재의 승진 및 커리어 개발 경로가 조명받고 있다. 해당 제도는 관리직으로 진출하지 않더라도 엔지니어로서 전문성을 유지하며 승진할 수 있는 듀얼 트랙을 제공한다. 이를 통해 핵심 기술 인력의 이탈을 방지하고 장기적인 성장을 지원하고 있다.",
+          "impact": "개발자 및 핵심 기술 인재 이탈을 막기 위해 관리자 트랙과 별도의 전문 기술자 커리어 트랙(Dual Career) 도입을 검토할 필요가 있습니다."
+        },
+        {
+          "title": "[기획] 해외법인 없이 90개국 이상 인력 고용…HR 아웃소싱의 새 시장 ‘글로벌 고용대행(EOR)’",
+          "source": "아웃소싱타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fR3pHVEJVcU5jenlINVQzNWtlLXFfalB4eGJyNjhfTXRXTUNpQTk4RnN5NTA2MkdyMDZGZ2trX0dwMUtIN2pSVEVCeHlWRVRmcWJGRGRrZ1N1R01ISlFWMFdqYlBWLWhoYThlUnFyVlBFQQ?oc=5",
+          "publishedAt": "2026-12-28T21:00:00.000Z",
+          "category": "trend",
+          "summary": "현지 법인 설립 없이 90개국 이상의 해외 인력을 고용할 수 있는 글로벌 고용대행(EOR) 서비스가 HR 시장에서 주목받고 있다. 원격 근무 보편화와 함께 해외 인재 채용 시 발생하는 법적·행정적 복잡성을 줄이는 대안으로 활용되고 있다. 글로벌 인재 채용을 고려하는 기업들에게 효율적인 해법으로 부상하고 있다.",
+          "impact": "해외 원격 인재 채용 시 법인 설립 대신 EOR 서비스를 활용해 노무 리스크와 관리 비용을 절감하는 방안을 검토할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "영업 인력 부담 줄이는 자율형 AI...제품 시연부터 고객 상담까지 자동화",
+          "source": "지티티코리아",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZWVp2Mmg2Nkk0bVJDMllPb25kRVJzU0FyVklMSEdXbmZnUHdpRTloaUF3RlBIblhvRGRzMkQzU29FbzhuRDZXU2lVRkgzM0hVN3FzYVZrWk8wb3Rzb3E0T3hLUjcyR2tsUVE?oc=5",
+          "publishedAt": "2026-12-28T21:00:00.000Z",
+          "category": "industry",
+          "summary": "제품 시연부터 고객 상담까지 자동화하는 자율형 AI 도입으로 영업 인력의 업무 부담이 크게 줄어들고 있다. B2B 영업 환경에서 반복적인 가망 고객 응대 업무를 AI가 대신 수행하는 흐름이다. 이를 통해 영업 조직은 고도화된 전략 수립과 고객 관계 관리에 집중할 수 있게 된다.",
+          "impact": "영업 및 CS 직무에 AI 툴 도입 시 발생할 업무 R&R 재설정 및 인력 재배치 계획을 선제적으로 수립해야 합니다."
+        },
+        {
+          "title": "CJ ENM, AI 광고로 국내외 휩쓸었다…메조미디어·DXE와 시너지",
+          "source": "파이낸셜포스트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BTmtkUi1GaTdqb2h1cnNHSE1Za0xlVHpWcDd1WUFkSUx3N2RiNExHMHFjWU05UWh1OXZPdEstUGNNNXNZVVFoT1V1TVdteEtjUS1taHV6OE9FQV9nLUVwall1YVNEUnlPczZsSDVmUS1KdzlN?oc=5",
+          "publishedAt": "2026-12-28T06:30:19.000Z",
+          "category": "industry",
+          "summary": "CJ ENM이 AI 기반 광고 솔루션을 도입하여 국내외 주요 시상식을 석권하는 성과를 냈다. 메조미디어 등 계열사와의 협력을 통해 AI 마케팅 기술력을 집약하고 효율성을 끌어올렸다. 마케팅 및 광고 업계 내 AI 기술 적용이 급속도로 상용화되는 추세다.",
+          "impact": "마케팅 SaaS 기업으로서 AI 기능 확장에 대응해 마케팅 기획 및 기술 인재의 역량 배치를 강화해야 합니다."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "인사기획",
+      "note": "AI 도구 도입에 따른 영업·CS 직무의 R&R 재설정 및 핵심 개발 인재 이탈 방지를 위한 듀얼 커리어 트랙 도입을 검토해야 합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "정년 연장 시 퇴직급여부채 시뮬레이션을 진행하고, 주 15시간 기준 단시간 근로자의 최저임금 및 주휴수당 리스크를 점검해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "무신사 사례와 같이 AI 네이티브 개발자 선발 전형을 검토하고, 해외 인재 채용 시 EOR 서비스 활용 가능성을 확인해야 합니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "확대되는 내일배움카드 AI 직업훈련 국비 지원 사업을 활용해 임직원 AI 역량 강화 교육 프로세스를 설계할 필요가 있습니다."
+    },
+    {
+      "part": "노무",
+      "note": "노동청의 직장 내 괴롭힘 조사 감독 강화에 맞춰 사내 조사 절차를 재점검하고, R&D 직군의 유연근무제 운영 실태를 확인해야 합니다."
+    }
+  ]
+}
