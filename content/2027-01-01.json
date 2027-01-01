@@ -1,0 +1,170 @@
+{
+  "date": "2027-01-01",
+  "label": "2027년 1월 1일 (금)",
+  "issue": 88,
+  "generatedAt": "2027-01-01T01:13:56.904Z",
+  "headline": "2027년 새해 노동 법제 개편과 AI 중심 직무·보상 시장 변화",
+  "lede": "2027년 새해를 맞아 최저임금 인상과 정년 연장, 5인 미만 근로기준법 확대 등 주요 노무 법제 논의가 본격화되고 있습니다. 동시에 SW 기술자 임금 양극화와 AI 보안 인재 확보전, 업무 위임형 AI 에이전트 트렌드가 IT·SaaS 업계의 채용과 직무 구조 개편을 촉진하고 있습니다.",
+  "categories": [
+    {
+      "key": "law",
+      "name": "법·제도",
+      "items": [
+        {
+          "title": "최저임금 1만700원 시대…구직·산재·출산급여 줄줄이 인상",
+          "source": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyWW9TeUtEZGMzMmZvN2g2dTFWU1o1bXFPTEdWOTJBNjRsLV9KaHJja013eGRlRDFqeWkwd3FfaW41SDdTWnJBNlNHNlNTUHpySUN3VlU2Tk1MeDZsMW0wbtIBeEFVX3lxTE9SZlFhLVFoWmI5dFN0S2c2UHdZZS1hLTFDMkVjSEhTOU81OEU1bUdNbHhSdjJQRTJHR21wQTZhRGQxM1VXb0FVbzVjMElRNUF6SHE5cFAyZHc0OUptREhJQlBGYnA1WmdJanlldnViRzUxVHB1V1VySA?oc=5",
+          "publishedAt": "2027-01-01T00:01:00.000Z",
+          "category": "law",
+          "summary": "2027년을 맞아 최저임금이 시간당 1만 700원 체제로 전환되었습니다. 이에 맞춰 구직급여, 산재급여, 출산급여 등 각종 법정 연계 수당 및 급여액도 줄줄이 인상됩니다. 고용 노동 환경 전반의 연동 수급액 변화를 확인해야 합니다.",
+          "impact": "최저임금 인상에 따라 사내 연동 수당 항목과 단시간 근로자 기본급 테이블을 재점검해야 합니다."
+        },
+        {
+          "title": "김영훈 장관 “정년 연장 미룰 수 없어”…상생 고용 추진단·임금체계 재설계",
+          "source": "공감신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpTkRXSDg4eTRlOWJ5M19mTmlTNUdmMVNxTTA4VEhmdk41RWo4X1FEWll5OFA5c3ZidFVlRkZOZ1JTYThVblV3bGRzcGhhTDVXb0JhXzdhUVNlbG1KVy1MVWhaWlhvcVVF?oc=5",
+          "publishedAt": "2026-12-31T23:16:04.000Z",
+          "category": "law",
+          "summary": "김영훈 고용노동부 장관이 정년 연장 추진을 더 이상 미룰 수 없다는 입장을 밝혔습니다. 정부는 상생고용추진단을 구성하고 임금체계 재설계를 함께 추진할 방침입니다. 노동 시장의 연령 구조 변화와 임금 개편 논의가 본격화되고 있습니다.",
+          "impact": "향후 법정 정년 연장 법안에 대비해 직무·성과 중심 임금체계 개편안 작성을 검토할 필요가 있습니다 (추측)."
+        },
+        {
+          "title": "신년사서 처음 나온 ‘5인 미만 근기법’…단계적 추진 띄운 노동 장관",
+          "source": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBabUJmeXJSNGFWam1rdlZuYXVrZjNQRjVDQ1RicEFmUjhuSktsV1VoZFZGNmFwaFNJaGJnSmZBYmN0MjMzbjY5eXNVRmR2UGFWVXfSAVNBVV95cUxNeVRQYkpwTlpOTGdtYnUxeXh1U2JtMDZPeHNQbkt3cUlBbjMtWkJkc0NKVGJQWVNfYXJvZFVyc2JsX2hxOUY4U3ZXb2tyYlRybi1CTQ?oc=5",
+          "publishedAt": "2026-12-31T15:00:05.000Z",
+          "category": "law",
+          "summary": "고용노동부 장관 신년사에서 5인 미만 사업장에 대한 근로기준법 단계적 적용안이 처음 공식 언급되었습니다. 노동부는 소규모 사업장으로의 근로기준법 확대를 단계적으로 추진할 계획입니다. 향후 근로기준법 적용 범위 변화에 따른 입법 모니터링이 요구됩니다.",
+          "impact": "외주 협력업체 및 파트너사 관리 시 근로기준법 확대 적용에 따른 영향과 유의사항을 파악할 필요가 있습니다."
+        },
+        {
+          "title": "[신년사] 송병준 벤처기업협회장 \"투자 실질화, 근무시간 유연화 이룰 것\"",
+          "source": "월요신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13bTRjSzVRaXVabERrbWxQQzNDaThIR0daZXBhQUJZSG1GM2N5anZ3ZzItbmlFRFpSOF9OY1VIRmJnelVadUZrVmJIUDAyWlJYcXAyYVZhT1FHZUVjTEFtS1pLR19fNFVhX0E?oc=5",
+          "publishedAt": "2026-12-31T08:07:10.000Z",
+          "category": "law",
+          "summary": "송병준 벤처기업협회장이 신년사를 통해 벤처 업계의 투자 실질화와 근무시간 유연화 달성을 강조했습니다. 벤처 및 IT 기업의 경쟁력 확보를 위해 유연한 근로시간제 정착이 필요함을 지적했습니다. IT 업계 환경에 적합한 노동 제도 개선 요구가 이어지고 있습니다.",
+          "impact": "개발 및 제품 출시 일정에 유연하게 대응할 수 있도록 탄력적·선택적 유연근무제 운영 현황을 점검해 볼 수 있습니다 (추측)."
+        }
+      ]
+    },
+    {
+      "key": "case",
+      "name": "판례·노동위",
+      "items": [
+        {
+          "title": "재고용을 거절당했다면 규정·관행·약속부터 확인하라",
+          "source": "로톡",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RNjNvdEp6YTRIaEIxd21rMUNCNnNzOUU2NURaNy1Xa3F0ZlJnTXpnOGt5X00xS1YyeVJSaUJ3WHFqQTFkamJwazdWNmE4WWs?oc=5",
+          "publishedAt": "2026-12-31T22:33:47.000Z",
+          "category": "case",
+          "summary": "정년 후 재고용 거절과 관련된 분쟁 사례 해결 기준이 제시되었습니다. 재고용 거절 당사자는 사내 취업규칙, 기존 관행, 사전 약속 여부를 최우선으로 확인해야 합니다. 노사 간 재고용 기대권 성립 여부가 법적 분쟁의 주요 쟁점이 됩니다.",
+          "impact": "정년퇴직자 대상 재고용 절차 진행 시 취업규칙과 사전 협의 규정을 정비하여 분쟁 리스크를 예방해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "name": "노동시장·채용",
+      "items": [
+        {
+          "title": "AI 보안 시대 여는 2027 인재 확보전, 2027년 1월 보안업계 인재채용 정보",
+          "source": "보안뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vOGJ2YjROQmRyLUNqU09FUGotTU1rX0FCUmlZdDBJWXpYYnpvRzM1aGw1V1paTm9GX3RlTEhlQmlKZnROcTRMT0tqRi1Sa0s1dE5zcVozRjVLenVmRDJlV3ZCQ1pVRWo3bWlN?oc=5",
+          "publishedAt": "2026-12-31T08:07:00.000Z",
+          "category": "market",
+          "summary": "2027년 1월 보안업계를 중심으로 AI 보안 인재 확보전이 본격 시작되었습니다. AI 기술의 확산으로 사이버 보안의 중요성이 커지면서 관련 전문가 채용 수요가 집중되고 있습니다. IT 업계 전반에서 전문 인력 유치 경쟁이 가열되는 양상입니다.",
+          "impact": "사내 보안 인프라 및 마케팅 SaaS 데이터 보호를 담당할 전문 인력 영입 및 이탈 방지 전략을 수립해야 합니다."
+        },
+        {
+          "title": "SW기술자 월평균임금 892만원…평균의 함정과 직무 양극화",
+          "source": "굿모닝경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IMUdnUllJVm5Pa3p3VXBBVWlZejltb1phZEdmdTB5Uzl3SDFZajRYeXBPUG9CS2ZrRDlqMWd0b2wyZ21oU1BUTVVneXNFTU5MX1pUQ2tQTE96SzNrZ0czNWlGcW1rek1WYjk2MA?oc=5",
+          "publishedAt": "2026-12-31T06:08:12.000Z",
+          "category": "market",
+          "summary": "소프트웨어(SW) 기술자의 월평균 임금이 892만 원을 기록했으나 평균의 함정과 직무 간 양극화가 심화되고 있습니다. 고급 인력의 몸값은 상승하는 반면 직무별 임금 격차가 크게 나타나고 있습니다. 개발직 인력 시장 내 보상 불균형 현상이 지적됩니다.",
+          "impact": "개발자 및 엔지니어 직무의 보상 경쟁력을 핵심 직무별로 정밀하게 재분석하고 보상 밴드를 조정해야 합니다."
+        }
+      ]
+    },
+    {
+      "key": "trend",
+      "name": "HR 트렌드",
+      "items": [
+        {
+          "title": "해 넘긴 정년연장·성과급 갈등…새해 노사관계 '긴장 고조'",
+          "source": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00Vk5PMTg0dFo2amVoV3Z1WmNTcXpvYTRjUmRvR0ZqOVRlOERFWmRvT2hKUkFYeU9iWFhTRk9nclNHOFFYVXVlZC1CcVF3QUJqOThzOXB3QnFSZw?oc=5",
+          "publishedAt": "2026-12-31T22:08:10.000Z",
+          "category": "trend",
+          "summary": "새해 들어 정년 연장과 성과급 지급 기준을 둘러싼 노사 간 갈등이 지속되고 있습니다. 해를 넘겨 이어진 이견으로 인해 노사 관계의 긴장감이 고조되는 양상입니다. 고용 연장과 보상 체계 개편이 기업 노사 관계의 핵심 화두로 부상했습니다.",
+          "impact": "성과급 산정 기준의 투명성을 높이고 노사 간 지속적인 소통 채널을 유지해 갈등 요인을 사전 관리해야 합니다 (추측)."
+        },
+        {
+          "title": "[단독]정년 연장에도 여전한 조기퇴직…“40대부터 전직 준비 지원해야”[어쩔 수 없이, 자영업]",
+          "source": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LRlROaFJ4TWR6T0JoN3lKT2ozWXlyM2lUUlBZSnF5dFprTERVbUFVeWdnd2VGa2ppYmlfazBuOVFqQ1JaaWxSUHNhYUxRZjRNM0taeGZvUXUwZ9IBX0FVX3lxTE1IR193NUJQWmY2T3hLdGhjSW9oUjJRYVZQaFhxeFVzdUpzckpNLWI0MHdzRjRWeEx0YnExMzVYa3ZLZUFxU0hiUjdURHZ4eE9UeXlWekozR2QyWFhwNWlF?oc=5",
+          "publishedAt": "2026-12-31T22:00:00.000Z",
+          "category": "trend",
+          "summary": "정년 연장 논의가 이어지는 가운데 현장에서는 40대부터 조기퇴직이 늘어나는 현상이 지속되고 있습니다. 이에 따라 중장년 재직자의 전직 및 재취업 준비 지원이 필요하다는 목소리가 커집니다. 단순 고용 연장을 넘어 전직 지원 제도의 중요성이 부각되고 있습니다.",
+          "impact": "사내 40대 이상 경력직 인재의 지속 성장을 돕는 생애주기 교육 및 전직 지원 프로그램을 검토해야 합니다 (추측)."
+        },
+        {
+          "title": "[2027 AI 대전환] AI가 일하고 사람이 승인…SW 활용법 바뀐다",
+          "source": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tVk1MSTlncE9oNTJ6c2x3NVE5QWk2a3gwOWZZTWtHRVdwLUpKU2E4enI2STA0WTR2YU5YdjRTMGhrR1dOaC1CRGhwWkVZNF9sdjYyMElHRzNmYm1HODVCQVJoLWdJdTE4QVNHdGctdE3SAXRBVV95cUxPam9OeGVhYXVPeE1uRWxRRUpiMzA1MFdibjc3anhNdC1TczJWLTVUaTg3SnByRXh1RHN5Qi14bVYzaFBRRG9jYnN2Ml93MEZIT1pqTFI4dF93d25JMXlWTWVfNklWaW1BS1ZWTkU4eG1hQUxKdQ?oc=5",
+          "publishedAt": "2026-12-31T15:00:00.000Z",
+          "category": "trend",
+          "summary": "2027년 AI 대전환기를 맞아 AI가 실무를 수행하고 사람이 승인하는 방식으로 소프트웨어 활용법이 바뀌고 있습니다. AI가 업무 실행의 주체가 됨에 따라 직무 역할과 프로세스가 재정의되고 있습니다. 이에 따라 기업 내 업무 방식의 변화가 본격화될 전망입니다.",
+          "impact": "AI 툴 도입에 맞춰 직원들의 역량을 실무 집행에서 AI 결과물 검수 및 승인으로 재정의하는 직무 교육이 필요합니다."
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "name": "IT·마케팅 산업",
+      "items": [
+        {
+          "title": "NIA, 내년 12대 AI·디지털 트렌드 제시…AI 에이전트가 일과 일상 바꾼다",
+          "source": "지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjS3JTbHRPdGRvWXg1TnhzV1lGWVE0OTVRdHByT3NLYkxnak9MbEFIcGZjeDlhdXFMOUI0UVpzU0NrV1pnZ0tlZUJ6MHNNMXVDbTdiZjJB?oc=5",
+          "publishedAt": "2026-12-31T06:30:18.000Z",
+          "category": "industry",
+          "summary": "한국지능정보사회진흥원(NIA)이 제시한 12대 AI·디지털 트렌드 중 절반이 AI 에이전트로 나타났습니다. 단순 검색 중심에서 업무를 위임하는 AI 에이전트로 산업 트렌드가 이동하고 있습니다. 이에 따라 일과 일상의 디지털 전환 방식이 변하고 있습니다.",
+          "impact": "SaaS 기반 서비스 및 업무 환경 변화에 맞춰 사내 AI 에이전트 도입을 검토해 업무 생산성을 높여야 합니다 (추측)."
+        },
+        {
+          "title": "시원마케팅, ‘5대 AI 시스템’ 2027년 로드맵 공개… 구글 AI 울트라·클로드 지원",
+          "source": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWVURIM2dFWnVDQXdaOGVETGRpQUVpaXQ3eDVvamJrdUVPTE0yS3dQQkpDa3MyVmhtSzJQUUZoZDJrNzdUQnRiR0RZSHN3WXhkczhhOFl6bjFPdw?oc=5",
+          "publishedAt": "2026-12-31T06:05:14.000Z",
+          "category": "industry",
+          "summary": "시원마케팅이 2027년 로드맵을 통해 구글 AI 울트라 및 클로드를 지원하는 5대 AI 시스템을 공개했습니다. 마케팅 솔루션 시장 내 글로벌 AI 모델 탑재와 기술 경쟁이 가속화되고 있습니다. 마케팅 SaaS 분야의 AI 기능 고도화 추세가 이어지고 있습니다.",
+          "impact": "경쟁 마케팅 SaaS의 AI 기능 확장으로 인한 개발 엔지니어 채용 경쟁과 필요 스킬셋 변화에 대비해야 합니다 (추측)."
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "part": "인사기획",
+      "note": "AI 에이전트 트렌드 및 시퀀스 변화(105, 41)에 따라 직무별 역할과 승인 프로세스를 재정의하고 조직 배치를 점검해야 합니다."
+    },
+    {
+      "part": "급여·보상",
+      "note": "최저임금 인상(5) 및 SW 기술자 임금 양극화 현상(114)을 반영하여 핵심 직무별 보상 경쟁력과 테이블을 정비해야 합니다."
+    },
+    {
+      "part": "채용",
+      "note": "AI 보안 인재 확보전(80) 및 개발직 인력 시장 동향(114)에 발맞추어 타겟팅 채용 제안과 유치 전략을 강화해야 합니다."
+    },
+    {
+      "part": "교육·육성",
+      "note": "AI 실무 수행 및 승인형 업무 구조 변화(41)와 40대 전직 준비(18)에 맞춰 AI 검수 역량 교육과 생애주기 커리어 지원을 강화해야 합니다."
+    },
+    {
+      "part": "노무",
+      "note": "정년 연장 추진(11), 재고용 분쟁(15), 벤처 유연근무 확대 요구(79)에 대비해 취업규칙과 유연근무 운영 규정을 종합 점검해야 합니다."
+    }
+  ]
+}
